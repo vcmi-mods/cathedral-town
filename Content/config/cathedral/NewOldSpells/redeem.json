@@ -39,7 +39,7 @@
 				"rebirth" : {
 					"type" : "bonus",
 					"mode" : "absolute",
-					"bonusType" : "COMBAT_EVENT_TRIGGER",
+					"bonusType" : "BATTLE_EVENT_TRIGGER",
 					"bonusSubtype" : "rebirth"
 				},
 				//				"bonus.REBIRTH" : "absolute",
