@@ -1,0 +1,2 @@
+# PDF manuals are binary documents; never apply text whitespace or line-ending rules.
+*.pdf binary

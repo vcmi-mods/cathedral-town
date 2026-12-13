@@ -3,10 +3,10 @@
 		"class" : "cthbishop",
 		"female" : true,
 		"images" : {
-			"specialtySmall" : "cathedral/heroes/sveneld/spec-small.bmp",
-			"specialtyLarge" : "cathedral/heroes/sveneld/spec-large.bmp",
-			"large" : "cathedral/heroes/sveneld/portrait-large.bmp",
-			"small" : "cathedral/heroes/sveneld/portrait-small.bmp"
+			"specialtySmall" : "cathedral/heroes/sveneld/spec-small.png",
+			"specialtyLarge" : "cathedral/heroes/sveneld/spec-large.png",
+			"large" : "cathedral/heroes/sveneld/portrait-large.png",
+			"small" : "cathedral/heroes/sveneld/portrait-small.png"
 		},
 
 		"army" : [

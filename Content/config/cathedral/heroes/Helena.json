@@ -3,10 +3,10 @@
 		"class" : "redtemplar",
 		"female" : true,
 		"images" : {
-			"specialtySmall" : "cathedral/heroes/helena/spec-small.bmp",
-			"specialtyLarge" : "cathedral/heroes/helena/spec-large.bmp",
-			"large" : "cathedral/heroes/helena/portrait-large.bmp",
-			"small" : "cathedral/heroes/helena/portrait-small.bmp"
+			"specialtySmall" : "cathedral/heroes/helena/spec-small.png",
+			"specialtyLarge" : "cathedral/heroes/helena/spec-large.png",
+			"large" : "cathedral/heroes/helena/portrait-large.png",
+			"small" : "cathedral/heroes/helena/portrait-small.png"
 		},
 
 		"army" : [

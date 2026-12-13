@@ -1,5 +1,6 @@
 {
 	"cthSlayer" : {
+		"description" : "{green|Slayer}\n\n{gold|Special abilities: Defense reduction.}\nIgnores 5% of the attacked enemy's Defense.\n\n{gold|Stack Experience (if enabled)}\nAt rank 10: +4 Attack, +4 Defense, +3/+4 minimum/maximum damage, +50% base HP, +2 Speed. Double damage chance increases by 4 percentage points per rank, to 40%.",
 		"name" : {
 			"plural" : "Slayers",
 			"singular" : "Slayer"
@@ -24,15 +25,15 @@
 		"speed" : 5,
 		"horde" : 6,
 		"fightValue" : 143,
-		"aiValue" : 136,
+		"aiValue" : 140,
 		"cost" : {
 			"gold" : 110
 		},
 		"graphics" : {
 			"animation" : "cathedral/creatures/battle/CATHL2L.def",
 			"map" : "cathedral/creatures/map/AVWCATH03.def",
-			"iconSmall" : "cathedral/creatures/iconsSmall/CRCT003S.bmp",
-			"iconLarge" : "cathedral/creatures/iconsBig/CRCT003.bmp",
+			"iconSmall" : "cathedral/creatures/iconsSmall/CRCT003S.png",
+			"iconLarge" : "cathedral/creatures/iconsBig/CRCT003.png",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
 				"walk" : 1,

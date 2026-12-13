@@ -18,6 +18,12 @@ mapfile -d '' KEEP < <(find . -mindepth 1 -maxdepth 1 \
 	\( -iname mod.json -o -iname content.zip -o -iname mods -o -iname screenshots \) -print0)
 cp -a "${KEEP[@]}" ".pack/${WRAP}/"
 
+# Ship the illustrated player guide, but keep technical QA evidence in the source repository.
+if [[ -f docs/Cathedral_Players_Guide_EN.pdf ]]; then
+	mkdir -p ".pack/${WRAP}/docs"
+	cp docs/Cathedral_Players_Guide_EN.pdf ".pack/${WRAP}/docs/"
+fi
+
 # Drop every description/ dir in submods (any case, any depth): its per-language .md
 # is folded into mod.json at release time.
 find ".pack/${WRAP}" -type d -iname description -prune -exec rm -rf {} +

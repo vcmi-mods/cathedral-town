@@ -3,10 +3,10 @@
 		"class" : "cthbishop",
 		"female" : false,
 		"images" : {
-			"specialtySmall" : "cathedral/heroes/salvirana/spec-small.bmp",
-			"specialtyLarge" : "cathedral/heroes/salvirana/spec-large.bmp",
-			"large" : "cathedral/heroes/salvirana/portrait-large.bmp",
-			"small" : "cathedral/heroes/salvirana/portrait-small.bmp"
+			"specialtySmall" : "cathedral/heroes/salvirana/spec-small.png",
+			"specialtyLarge" : "cathedral/heroes/salvirana/spec-large.png",
+			"large" : "cathedral/heroes/salvirana/portrait-large.png",
+			"small" : "cathedral/heroes/salvirana/portrait-small.png"
 		},
 
 		"army" : [

@@ -7,142 +7,142 @@
 					"x" : 0,
 					"y" : 0,
 					"z" : 1,
-					"border" : "cathedral/town-screen/buildings-border/TOCTMAGE.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTMAGE.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTMAGE.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTMAGE.png"
 				},
 				"mageGuild2" : {
 					"animation" : "cathedral/town-screen/buildings/TBCTMAG2.def",
 					"x" : 0,
 					"y" : 0,
 					"z" : 1,
-					"border" : "cathedral/town-screen/buildings-border/TOCTMAG2.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTMAG2.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTMAG2.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTMAG2.png"
 				},
 				"mageGuild3" : {
 					"animation" : "cathedral/town-screen/buildings/TBCTMAG3.def",
 					"x" : 0,
 					"y" : 0,
 					"z" : 1,
-					"border" : "cathedral/town-screen/buildings-border/TOCTMAG3.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTMAG3.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTMAG3.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTMAG3.png"
 				},
 				"mageGuild4" : {
 					"animation" : "cathedral/town-screen/buildings/TBCTMAG4.def",
 					"x" : 0,
 					"y" : 0,
 					"z" : 1,
-					"border" : "cathedral/town-screen/buildings-border/TOCTMAG4.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTMAG4.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTMAG4.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTMAG4.png"
 				},
 				"mageGuild5" : {
 					"animation" : "cathedral/town-screen/buildings/TBCTMAG5.def",
 					"x" : 0,
 					"y" : 0,
 					"z" : 1,
-					"border" : "cathedral/town-screen/buildings-border/TOCTMAG5.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTMAG5.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTMAG5.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTMAG5.png"
 				},
 				"tavern" : {
 					"animation" : "cathedral/town-screen/buildings/TBCTTVRN.def",
 					"x" : 0,
 					"y" : 0,
 					"z" : 5,
-					"border" : "cathedral/town-screen/buildings-border/TOCTTVRN.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTTVRN.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTTVRN.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTTVRN.png"
 				},
 				"fort" : {
 					"animation" : "cathedral/town-screen/buildings/TBCTCSTL.def",
 					"x" : 0,
 					"y" : 0,
-					"border" : "cathedral/town-screen/buildings-border/TOCTCSTL.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTCSTL.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTCSTL.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTCSTL.png"
 				},
 				"citadel" : {
 					"animation" : "cathedral/town-screen/buildings/TBCTCAS2.def",
 					"x" : 0,
 					"y" : 0,
 					"z" : -2,
-					"border" : "cathedral/town-screen/buildings-border/TOCTCAS2.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTCAS2.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTCAS2.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTCAS2.png"
 				},
 				"castle" : {
 					"animation" : "cathedral/town-screen/buildings/TBCTCAS3.def",
 					"x" : 0,
 					"y" : 0,
 					"z" : -2,
-					"border" : "cathedral/town-screen/buildings-border/TOCTCAS3.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTCAS3.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTCAS3.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTCAS3.png"
 				},
 				"villageHall" : {
 					"animation" : "cathedral/town-screen/buildings/TBCTHALL.def",
 					"x" : 0,
 					"y" : 0,
 					"z" : 3,
-					"border" : "cathedral/town-screen/buildings-border/TOCTHALL.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTHALL.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTHALL.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTHALL.png"
 				},
 				"townHall" : {
 					"animation" : "cathedral/town-screen/buildings/TBCTHAL2.def",
 					"x" : 0,
 					"y" : 0,
 					"z" : 3,
-					"border" : "cathedral/town-screen/buildings-border/TOCTHAL2.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTHAL2.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTHAL2.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTHAL2.png"
 				},
 				"cityHall" : {
 					"animation" : "cathedral/town-screen/buildings/TBCTHAL3.def",
 					"x" : 0,
 					"y" : 0,
 					"z" : 3,
-					"border" : "cathedral/town-screen/buildings-border/TOCTHAL3.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTHAL3.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTHAL3.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTHAL3.png"
 				},
 				"capitol" : {
 					"animation" : "cathedral/town-screen/buildings/TBCTHAL4.def",
 					"x" : 0,
 					"y" : 0,
 					"z" : 3,
-					"border" : "cathedral/town-screen/buildings-border/TOCTHAL4.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTHAL4.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTHAL4.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTHAL4.png"
 				},
 				"marketplace" : {
 					"animation" : "cathedral/town-screen/buildings/TBCTMARK.def",
 					"x" : 0,
 					"y" : 0,
 					"z" : 3,
-					"border" : "cathedral/town-screen/buildings-border/TOCTMARK.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTMARK.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTMARK.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTMARK.png"
 				},
 				"resourceSilo" : {
 					"animation" : "cathedral/town-screen/buildings/TBCTSILO.def",
 					"x" : 0,
 					"y" : 0,
 					"z" : 6,
-					"border" : "cathedral/town-screen/buildings-border/TOCTSILO.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTSILO.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTSILO.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTSILO.png"
 				},
 				"blacksmith" : {
 					"animation" : "cathedral/town-screen/buildings/TBCTBLAK.def",
 					"x" : 0,
 					"y" : 0,
-					"border" : "cathedral/town-screen/buildings-border/TOCTBLAK.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTBLAK.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTBLAK.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTBLAK.png"
 				},
 				"special3" : {
 					"animation" : "cathedral/town-screen/buildings/TBCTSPE3.def",
 					"x" : 0,
 					"y" : 0,
 					"z" : 0,
-					"border" : "cathedral/town-screen/buildings-border/TOCTSPE3.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTSPE3.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTSPE3.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTSPE3.png"
 				},
 				"horde1" : {
 					"animation" : "cathedral/town-screen/buildings/TBCTHRD1.def",
 					"x" : 0,
 					"y" : 0,
 					"z" : 7,
-					"border" : "cathedral/town-screen/buildings-border/TOCTHRD1.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTHRD1.bmp",
+					"border" : "cathedral/town-screen/buildings-border/TOCTHRD1.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTHRD1.png",
 					"hidden" : true,
 					"builds" : "horde1"
 				},
@@ -151,8 +151,8 @@
 					"x" : 0,
 					"y" : 0,
 					"z" : 7,
-					"border" : "cathedral/town-screen/buildings-border/TOCTHRD2.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTHRD2.bmp",
+					"border" : "cathedral/town-screen/buildings-border/TOCTHRD2.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTHRD2.png",
 					"hidden" : true,
 					"builds" : "horde1"
 				},
@@ -161,8 +161,8 @@
 					"x" : 0,
 					"y" : 0,
 					"z" : 1,
-					"border" : "cathedral/town-screen/buildings-border/TOCTHRD3.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTHRD3.bmp",
+					"border" : "cathedral/town-screen/buildings-border/TOCTHRD3.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTHRD3.png",
 					"hidden" : true,
 					"builds" : "horde2"
 				},
@@ -171,8 +171,8 @@
 					"x" : 0,
 					"y" : 0,
 					"z" : 1,
-					"border" : "cathedral/town-screen/buildings-border/TOCTHRD4.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTHRD4.bmp",
+					"border" : "cathedral/town-screen/buildings-border/TOCTHRD4.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTHRD4.png",
 					"hidden" : true,
 					"builds" : "horde2"
 				},
@@ -181,128 +181,128 @@
 					"x" : 0,
 					"y" : 0,
 					"z" : 1,
-					"border" : "cathedral/town-screen/buildings-border/TOCTSPEC.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTSPEC.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTSPEC.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTSPEC.png"
 				},
 				"special2" : {
 					"animation" : "cathedral/town-screen/buildings/TBCTSPE2.def",
 					"x" : 0,
 					"y" : 0,
 					"z" : 1,
-					"border" : "cathedral/town-screen/buildings-border/TOCTSPE2.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTSPE2.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTSPE2.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTSPE2.png"
 				},
 				"grail" : {
 					"animation" : "cathedral/town-screen/buildings/TBCTHOLY.def",
 					"x" : 0,
 					"y" : 0,
 					"z" : 1,
-					"border" : "cathedral/town-screen/buildings-border/TOCTHOLY.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTHOLY.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTHOLY.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTHOLY.png"
 				},
 				"dwellingLvl1" : {
 					"animation" : "cathedral/town-screen/buildings/TBCTDW_0.def",
 					"x" : 0,
 					"y" : 0,
 					"z" : 7,
-					"border" : "cathedral/town-screen/buildings-border/TOCTDW_0.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTDW_0.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTDW_0.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTDW_0.png"
 				},
 				"dwellingLvl2" : {
 					"animation" : "cathedral/town-screen/buildings/TBCTDW_1.def",
 					"x" : 0,
 					"y" : 0,
 					"z" : 6,
-					"border" : "cathedral/town-screen/buildings-border/TOCTDW_1.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTDW_1.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTDW_1.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTDW_1.png"
 				},
 				"dwellingLvl3" : {
 					"animation" : "cathedral/town-screen/buildings/TBCTDW_2.def",
 					"x" : 0,
 					"y" : 0,
-					"border" : "cathedral/town-screen/buildings-border/TOCTDW_2.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTDW_2.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTDW_2.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTDW_2.png"
 				},
 				"dwellingLvl4" : {
 					"animation" : "cathedral/town-screen/buildings/TBCTDW_3.def",
 					"x" : 0,
 					"y" : 0,
 					"z" : 3,
-					"border" : "cathedral/town-screen/buildings-border/TOCTDW_3.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTDW_3.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTDW_3.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTDW_3.png"
 				},
 				"dwellingLvl5" : {
 					"animation" : "cathedral/town-screen/buildings/TBCTDW_4.def",
 					"x" : 0,
 					"y" : 0,
-					"border" : "cathedral/town-screen/buildings-border/TOCTDW_4.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTDW_4.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTDW_4.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTDW_4.png"
 				},
 				"dwellingLvl6" : {
 					"animation" : "cathedral/town-screen/buildings/TBCTDW_5.def",
 					"x" : 0,
 					"y" : 0,
-					"border" : "cathedral/town-screen/buildings-border/TOCTDW_5.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTDW_5.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTDW_5.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTDW_5.png"
 				},
 				"dwellingLvl7" : {
 					"animation" : "cathedral/town-screen/buildings/TBCTDW_6.def",
 					"x" : 0,
 					"y" : 0,
-					"border" : "cathedral/town-screen/buildings-border/TOCTDW_6.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTDW_6.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTDW_6.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTDW_6.png"
 				},
 				"dwellingUpLvl1" : {
 					"animation" : "cathedral/town-screen/buildings/TBCTUP_0.def",
 					"x" : 0,
 					"y" : 0,
 					"z" : 7,
-					"border" : "cathedral/town-screen/buildings-border/TOCTUP_0.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTUP_0.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTUP_0.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTUP_0.png"
 				},
 				"dwellingUpLvl2" : {
 					"animation" : "cathedral/town-screen/buildings/TBCTUP_1.def",
 					"x" : 0,
 					"y" : 0,
 					"z" : 6,
-					"border" : "cathedral/town-screen/buildings-border/TOCTUP_1.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTUP_1.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTUP_1.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTUP_1.png"
 				},
 				"dwellingUpLvl3" : {
 					"animation" : "cathedral/town-screen/buildings/TBCTUP_2.def",
 					"x" : 0,
 					"y" : 0,
-					"border" : "cathedral/town-screen/buildings-border/TOCTUP_2.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTUP_2.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTUP_2.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTUP_2.png"
 				},
 				"dwellingUpLvl4" : {
 					"animation" : "cathedral/town-screen/buildings/TBCTUP_3.def",
 					"x" : 0,
 					"y" : 0,
 					"z" : 3,
-					"border" : "cathedral/town-screen/buildings-border/TOCTUP_3.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTUP_3.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTUP_3.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTUP_3.png"
 				},
 				"dwellingUpLvl5" : {
 					"animation" : "cathedral/town-screen/buildings/TBCTUP_4.def",
 					"x" : 0,
 					"y" : 0,
-					"border" : "cathedral/town-screen/buildings-border/TOCTUP_4.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTUP_4.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTUP_4.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTUP_4.png"
 				},
 				"dwellingUpLvl6" : {
 					"animation" : "cathedral/town-screen/buildings/TBCTUP_5.def",
 					"x" : 0,
 					"y" : 0,
-					"border" : "cathedral/town-screen/buildings-border/TOCTUP_5.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTUP_5.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTUP_5.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTUP_5.png"
 				},
 				"dwellingUpLvl7" : {
 					"animation" : "cathedral/town-screen/buildings/TBCTUP_6.def",
 					"x" : 0,
 					"y" : 0,
-					"border" : "cathedral/town-screen/buildings-border/TOCTUP_6.bmp",
-					"area" : "cathedral/town-screen/buildings-area/TZCTUP_6.bmp"
+					"border" : "cathedral/town-screen/buildings-border/TOCTUP_6.png",
+					"area" : "cathedral/town-screen/buildings-area/TZCTUP_6.png"
 				}
 			}
 		}

@@ -1,5 +1,6 @@
 {
 	"cthSexton" : {
+		"description" : "{green|Sexton}\n\n{gold|Special abilities: Shooter; no melee penalty.}\nA shooter that deals normal damage in melee. Starts with 8 shots.\n\n{gold|Stack Experience (if enabled)}\nAt rank 10: +8 Attack, +8 Defense, +7/+7 minimum/maximum damage, +50% base HP, +1 Speed. Mind immunity from rank 3; regeneration of up to 50 HP from rank 5. Spell damage reduction rises to 33%.",
 		"name" : {
 			"plural" : "Sextons",
 			"singular" : "Sexton"
@@ -25,15 +26,15 @@
 		"shots" : 8,
 		"horde" : 2,
 		"fightValue" : 924,
-		"aiValue" : 1009,
+		"aiValue" : 775,
 		"cost" : {
 			"gold" : 425
 		},
 		"graphics" : {
 			"animation" : "cathedral/creatures/battle/CATHL5L.def",
 			"map" : "cathedral/creatures/map/AVWCATH09.def",
-			"iconSmall" : "cathedral/creatures/iconsSmall/CRCT009S.bmp",
-			"iconLarge" : "cathedral/creatures/iconsBig/CRCT009.bmp",
+			"iconSmall" : "cathedral/creatures/iconsSmall/CRCT009S.png",
+			"iconLarge" : "cathedral/creatures/iconsBig/CRCT009.png",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
 				"walk" : 1,
@@ -227,7 +228,8 @@
 			},
 			{
 				"bonus" : {
-					"type" : "SPELL_DAMAGE_REDUCTION"
+					"type" : "SPELL_DAMAGE_REDUCTION",
+					"subtype" : "any"
 				},
 				"values" : [
 					3,

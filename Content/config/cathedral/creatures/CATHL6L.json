@@ -1,5 +1,6 @@
 {
 	"cthTemplar" : {
+		"description" : "{green|Templar}\n\n{gold|Special abilities: Automatic Prayer.}\nAutomatically reapplies Advanced Prayer to itself at round start: +4 Attack, Defense and Speed.\n\n{gold|Stack Experience (if enabled)}\nAt rank 10: +9 Attack, +9 Defense, +8/+9 minimum/maximum damage, +50% base HP, +2 Speed. Fear immunity at rank 5; automatic Prayer becomes Expert at rank 8 but remains self-only.",
 		"name" : {
 			"plural" : "Templars",
 			"singular" : "Templar"
@@ -23,15 +24,15 @@
 		"hitPoints" : 70,
 		"speed" : 6,
 		"fightValue" : 1133,
-		"aiValue" : 1260,
+		"aiValue" : 1950,
 		"cost" : {
 			"gold" : 900
 		},
 		"graphics" : {
 			"animation" : "cathedral/creatures/battle/CATHL6L.def",
 			"map" : "cathedral/creatures/map/AVWCATH11.def",
-			"iconSmall" : "cathedral/creatures/iconsSmall/CRCT011S.bmp",
-			"iconLarge" : "cathedral/creatures/iconsBig/CRCT011.bmp",
+			"iconSmall" : "cathedral/creatures/iconsSmall/CRCT011S.png",
+			"iconLarge" : "cathedral/creatures/iconsBig/CRCT011.png",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
 				"walk" : 1,
@@ -50,9 +51,10 @@
 			"enchanted" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "enchanted",
+				"stacking" : "cathedral-templar-prayer",
 				"val" : 2,
 				"addInfo" : {
-					"spell" : "prayer"
+					"spell" : "core:prayer"
 				}
 			}
 		},
@@ -151,6 +153,7 @@
 				"bonus" : {
 					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "enchanted",
+					"stacking" : "cathedral-templar-prayer",
 					"addInfo" : {
 						"spell" : "core:prayer"
 					}

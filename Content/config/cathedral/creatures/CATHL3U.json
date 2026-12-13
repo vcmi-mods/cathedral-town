@@ -1,5 +1,6 @@
 {
 	"cthEvilHunter" : {
+		"description" : "{green|Evil Hunter}\n\n{gold|Special abilities: Ranged retaliation; no melee penalty; hatred.}\nA shooter with ranged retaliation and no melee penalty. Deals 50% extra damage to Harpies, Harpy Hags, Medusas and Medusa Queens. Starts with 16 shots.\n\n{gold|Stack Experience (if enabled)}\nAt rank 10: +5 Attack, +5 Defense, +5/+5 minimum/maximum damage, +50% base HP, +2 Speed. Gains up to 5 extra shots; no long-range penalty at rank 10 (wall penalties still apply).",
 		"name" : {
 			"plural" : "Evil Hunters",
 			"singular" : "Evil Hunter"
@@ -10,7 +11,7 @@
 		},
 		"faction" : "cathedral",
 		"hasDoubleWeek" : true,
-		"aiValue" : 697,
+		"aiValue" : 400,
 		"attack" : 9,
 		"cost" : {
 			"gold" : 220
@@ -29,8 +30,8 @@
 			},
 			"animation" : "cathedral/creatures/battle/CATHL3U.def",
 			"map" : "cathedral/creatures/map/AVWCATH06.def",
-			"iconSmall" : "cathedral/creatures/iconsSmall/CRCT006S.bmp",
-			"iconLarge" : "cathedral/creatures/iconsBig/CRCT006.bmp",
+			"iconSmall" : "cathedral/creatures/iconsSmall/CRCT006S.png",
+			"iconLarge" : "cathedral/creatures/iconsBig/CRCT006.png",
 
 			"timeBetweenFidgets" : 1,
 			"missile" : {

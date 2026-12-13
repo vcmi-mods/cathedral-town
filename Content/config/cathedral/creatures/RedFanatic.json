@@ -1,51 +1,51 @@
 {
-	"saRedFanatic" : {
-		"name" : {
-			"plural" : "Red Fanatics",
-			"singular" : "Red Fanatic"
+	"saRedFanatic": {
+		"name": {
+			"plural": "Red Fanatics",
+			"singular": "Red Fanatic"
 		},
-		"faction" : "cathedral",
-		"doubleWide" : false,
-		"level" : 0,
-		"special" : true,
-		"attack" : 5,
-		"defense" : 5,
-		"cost" : {
-			"gold" : 2000
+		"faction": "cathedral",
+		"doubleWide": false,
+		"level": 0,
+		"special": true,
+		"attack": 5,
+		"defense": 5,
+		"cost": {
+			"gold": 140
 		},
-		"damage" : {
-			"min" : 6,
-			"max" : 12
+		"damage": {
+			"min": 6,
+			"max": 12
 		},
-		"growth" : 9,
-		"hitPoints" : 40,
-		"speed" : 4,
-		"shots" : 24,
-		"aiValue" : 156,
-		"fightValue" : 130,
-		"graphics" : {
-			"animation" : "cathedral/creatures/battle/zealot.def",
-			"map" : "cathedral/creatures/map/zealot.def",
-			"iconSmall" : "cathedral/creatures/iconsSmall/zealot.bmp",
-			"iconLarge" : "cathedral/creatures/iconsBig/zealot.bmp",
-			"timeBetweenFidgets" : 1,
-			"animationTime" : {
-				"walk" : 1,
-				"attack" : 1,
-				"idle" : 10
+		"growth": 9,
+		"hitPoints": 40,
+		"speed": 4,
+		"shots": 24,
+		"aiValue": 156,
+		"fightValue": 130,
+		"graphics": {
+			"animation": "cathedral/creatures/battle/zealot.def",
+			"map": "cathedral/creatures/map/zealot.def",
+			"iconSmall": "cathedral/creatures/iconsSmall/zealot.png",
+			"iconLarge": "cathedral/creatures/iconsBig/zealot.png",
+			"timeBetweenFidgets": 1,
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
 			},
-			"missile" : {
-				"projectile" : "CPRZEAX.DEF",
-				"attackClimaxFrame" : 7,
-				"offset" : {
-					"upperX" : 38,
-					"upperY" : -65,
-					"middleX" : 36,
-					"middleY" : -59,
-					"lowerX" : 21,
-					"lowerY" : -50
+			"missile": {
+				"projectile": "CPRZEAX.DEF",
+				"attackClimaxFrame": 7,
+				"offset": {
+					"upperX": 38,
+					"upperY": -65,
+					"middleX": 36,
+					"middleY": -59,
+					"lowerX": 21,
+					"lowerY": -50
 				},
-				"frameAngles" : [
+				"frameAngles": [
 					90,
 					72,
 					45,
@@ -61,40 +61,42 @@
 				]
 			}
 		},
-		"sound" : {
-			"attack" : "ZELTATTK.wav",
-			"defend" : "ZELTDFND.wav",
-			"killed" : "ZELTKILL.wav",
-			"move" : "ZELTMOVE.wav",
-			"shoot" : "ZELTSHOT.wav",
-			"wince" : "ZELTWNCE.wav"
+		"sound": {
+			"attack": "ZELTATTK.wav",
+			"defend": "ZELTDFND.wav",
+			"killed": "ZELTKILL.wav",
+			"move": "ZELTMOVE.wav",
+			"shoot": "ZELTSHOT.wav",
+			"wince": "ZELTWNCE.wav"
 		},
-		"abilities" : {
-			"magicResistance" : {
-				"type" : "SPELL_DAMAGE_REDUCTION",
-				"subtype" : "any",
-				"val" : 5
+		"abilities": {
+			"magicResistance": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "any",
+				"val": 5
 			},
-			"castsAmount" : {
-				"type" : "CASTS",
-				"val" : 1
+			"castsAmount": {
+				"type": "CASTS",
+				"val": 1
 			},
-			"enchant" : {
-				"type" : "CREATURE_ENCHANT_POWER",
-				"val" : 1
+			"enchant": {
+				"type": "CREATURE_ENCHANT_POWER",
+				"val": 1
 			},
-			"spellpower" : {
-				"type" : "CREATURE_SPELL_POWER",
-				"val" : 100
+			"spellpower": {
+				"type": "CREATURE_SPELL_POWER",
+				"val": 100
 			},
-			"canCast" : {
-				"type" : "SPELLCASTER",
-				"subtype" : "prayer",
-				"val" : 3
+			"canCast": {
+				"type": "SPELLCASTER",
+				"subtype": "prayer",
+				"val": 1
 			},
-			"noMind" : {
-				"type" : "MIND_IMMUNITY"
+			"noMind": {
+				"type": "MIND_IMMUNITY"
 			}
-		}
+		},
+		"hasDoubleWeek": false,
+		"description": "{green|Red Fanatic}\n\n{gold|Special abilities: Prayer; mind immunity; spell damage reduction.}\nStarts with Basic Prayer (+2 Attack, Defense and Speed to one eligible friendly stack), one cast per battle, 5% spell damage reduction and immunity to mind spells. Uses the shared commander advancement system when enabled; further skills can increase casts, spell duration and damage resistance or unlock shooting and other abilities. Commander advancement is separate from Stack Experience."
 	}
 }
