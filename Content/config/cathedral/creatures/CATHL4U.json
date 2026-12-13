@@ -1,5 +1,6 @@
 {
 	"cthBloodyCouatl" : {
+		"description" : "{green|Glutton}\n\n{gold|Special abilities: Flying; fearless; mind immunity; Disease; dispel.}\nA two-hex flyer immune to fear and mind spells. Has a 10% chance to inflict Disease and attempts to remove beneficial spells from the surviving target after an attack.\n\n{gold|Stack Experience (if enabled)}\nAt rank 10: +8 Attack, +8 Defense, +4/+5 minimum/maximum damage, +50% base HP, +3 Speed.",
 		"name" : {
 			"plural" : "Gluttons",
 			"singular" : "Glutton"
@@ -21,15 +22,15 @@
 		"speed" : 11,
 		"doubleWide" : true,
 		"fightValue" : 611,
-		"aiValue" : 748,
+		"aiValue" : 850,
 		"cost" : {
 			"gold" : 450
 		},
 		"graphics" : {
 			"animation" : "cathedral/creatures/battle/CATHL4U.def",
 			"map" : "cathedral/creatures/map/AVWCATH08.def",
-			"iconSmall" : "cathedral/creatures/iconsSmall/CRCT008S.bmp",
-			"iconLarge" : "cathedral/creatures/iconsBig/CRCT008.bmp",
+			"iconSmall" : "cathedral/creatures/iconsSmall/CRCT008S.png",
+			"iconLarge" : "cathedral/creatures/iconsBig/CRCT008.png",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
 				"walk" : 1,

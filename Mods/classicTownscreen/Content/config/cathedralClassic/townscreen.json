@@ -1,0 +1,358 @@
+{
+	"cathedral-town:cathedral": {
+		"town": {
+			"townBackground": "cathedralClassic/town-screen/TBCTBACK.png",
+			"guildBackground": "cathedralClassic/town-screen/TPMAGECTH.png",
+			"guildWindow": "cathedralClassic/town-screen/TPMAGECT.png",
+			"buildingsIcons": "cathedralClassic/town-hall.def",
+			"hallBackground": "TPTHBKRM",
+			"structures": {
+				"mageGuild1": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTMAGE.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTMAGE.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTMAGE.png",
+					"z": 1,
+					"x": 0,
+					"y": 0
+				},
+				"mageGuild2": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTMAG2.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTMAG2.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTMAG2.png",
+					"z": 1,
+					"x": 0,
+					"y": 0
+				},
+				"mageGuild3": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTMAG3.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTMAG3.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTMAG3.png",
+					"z": 1,
+					"x": 0,
+					"y": 0
+				},
+				"mageGuild4": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTMAG4.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTMAG4.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTMAG4.png",
+					"z": 1,
+					"x": 0,
+					"y": 0
+				},
+				"mageGuild5": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTMAG5.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTMAG5.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTMAG5.png",
+					"z": 1,
+					"x": 0,
+					"y": 0
+				},
+				"tavern": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTTVRN.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTTVRN.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTTVRN.png",
+					"z": 1,
+					"x": 0,
+					"y": 0
+				},
+				"fort": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTCSTL.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTCSTL.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTCSTL.png",
+					"z": 0,
+					"x": 0,
+					"y": 0
+				},
+				"citadel": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTCAS2.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTCAS2.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTCAS2.png",
+					"z": -2,
+					"x": 0,
+					"y": 0
+				},
+				"castle": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTCAS3.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTCAS3.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTCAS3.png",
+					"z": -2,
+					"x": 0,
+					"y": 0
+				},
+				"villageHall": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTHALL.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTHALL.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTHALL.png",
+					"z": 0,
+					"x": 0,
+					"y": 0
+				},
+				"townHall": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTHAL2.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTHAL2.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTHAL2.png",
+					"z": 0,
+					"x": 0,
+					"y": 0
+				},
+				"cityHall": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTHAL3.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTHAL3.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTHAL3.png",
+					"z": 0,
+					"x": 0,
+					"y": 0
+				},
+				"capitol": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTHAL4.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTHAL4.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTHAL4.png",
+					"z": 0,
+					"x": 0,
+					"y": 0
+				},
+				"marketplace": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTMARK.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTMARK.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTMARK.png",
+					"z": 0,
+					"x": 0,
+					"y": 0
+				},
+				"resourceSilo": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTSILO.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTSILO.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTSILO.png",
+					"z": 0,
+					"x": 0,
+					"y": 0
+				},
+				"blacksmith": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTBLAK.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTBLAK.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTBLAK.png",
+					"z": 0,
+					"x": 0,
+					"y": 0
+				},
+				"special3": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTSPE3.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTSPE3.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTSPE3.png",
+					"z": 0,
+					"x": 0,
+					"y": 0
+				},
+				"horde1": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTHRD1.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTHRD1.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTHRD1.png",
+					"z": 1,
+					"x": 0,
+					"y": 0
+				},
+				"horde1Upgr": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTHRD2.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTHRD2.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTHRD2.png",
+					"z": 1,
+					"x": 0,
+					"y": 0
+				},
+				"horde2": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTHRD3.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTHRD3.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTHRD3.png",
+					"z": 1,
+					"x": 0,
+					"y": 0
+				},
+				"horde2Upgr": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTHRD4.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTHRD4.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTHRD4.png",
+					"z": 1,
+					"x": 0,
+					"y": 0
+				},
+				"special1": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTSPEC.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTSPEC.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTSPEC.png",
+					"z": 1,
+					"x": 0,
+					"y": 0
+				},
+				"special2": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTSPE2.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTSPE2.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTSPE2.png",
+					"z": 2,
+					"x": 0,
+					"y": 0
+				},
+				"grail": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTHOLY.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTHOLY.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTHOLY.png",
+					"z": 1,
+					"x": 0,
+					"y": 0
+				},
+				"dwellingLvl1": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTdw_0.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTDW_0.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTDW_0.png",
+					"z": 0,
+					"x": 0,
+					"y": 0
+				},
+				"dwellingLvl2": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTdw_1.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTdw_1.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTdw_1.png",
+					"z": 0,
+					"x": 0,
+					"y": 0
+				},
+				"dwellingLvl3": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTdw_2.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTdw_2.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTdw_2.png",
+					"z": 0,
+					"x": 0,
+					"y": 0
+				},
+				"dwellingLvl4": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTdw_3.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTdw_3.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTdw_3.png",
+					"z": 0,
+					"x": 0,
+					"y": 0
+				},
+				"dwellingLvl5": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTdw_4.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTdw_4.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTdw_4.png",
+					"z": 0,
+					"x": 0,
+					"y": 0
+				},
+				"dwellingLvl6": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTdw_5.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTdw_5.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTdw_5.png",
+					"z": 0,
+					"x": 0,
+					"y": 0
+				},
+				"dwellingLvl7": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTdw_6.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTdw_6.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTdw_6.png",
+					"z": 0,
+					"x": 0,
+					"y": 0
+				},
+				"dwellingUpLvl1": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTup_0.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTup_0.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTup_0.png",
+					"z": 0,
+					"x": 0,
+					"y": 0
+				},
+				"dwellingUpLvl2": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTup_1.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTup_1.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTup_1.png",
+					"z": 0,
+					"x": 0,
+					"y": 0
+				},
+				"dwellingUpLvl3": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTup_2.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTup_2.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTup_2.png",
+					"z": 0,
+					"x": 0,
+					"y": 0
+				},
+				"dwellingUpLvl4": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTup_3.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTup_3.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTup_3.png",
+					"z": 0,
+					"x": 0,
+					"y": 0
+				},
+				"dwellingUpLvl5": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTup_4.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTup_4.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTup_4.png",
+					"z": 0,
+					"x": 0,
+					"y": 0
+				},
+				"dwellingUpLvl6": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTup_5.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTup_5.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTup_5.png",
+					"z": 0,
+					"x": 0,
+					"y": 0
+				},
+				"dwellingUpLvl7": {
+					"animation": "cathedralClassic/town-screen/buildings/TBCTup_6.def",
+					"border": "cathedralClassic/town-screen/buildings-border/TOCTup_6.png",
+					"area": "cathedralClassic/town-screen/buildings-area/TZCTup_6.png",
+					"z": 0,
+					"x": 0,
+					"y": 0
+				}
+			},
+			"mapObject": {
+				"templates": {
+					"castle": {
+						"animation": "cathedralClassic/adventure-map/town/town-castle.def"
+					},
+					"citadel": {
+						"animation": "cathedralClassic/adventure-map/town/town-citadel.def"
+					},
+					"fort": {
+						"animation": "cathedralClassic/adventure-map/town/town-fort.def"
+					},
+					"village": {
+						"animation": "cathedralClassic/adventure-map/town/town-village.def"
+					},
+					"capitol": {
+						"animation": "cathedralClassic/adventure-map/town/town-capitol.def"
+					}
+				}
+			},
+			"icons": {
+				"fort": {
+					"built": {
+						"large": "cathedralClassic/icons/fort-builded-big.png",
+						"small": "cathedralClassic/icons/fort-builded-small.png"
+					},
+					"normal": {
+						"large": "cathedralClassic/icons/fort-big.png",
+						"small": "cathedralClassic/icons/fort-small.png"
+					}
+				},
+				"village": {
+					"built": {
+						"large": "cathedralClassic/icons/hall-builded-big.png",
+						"small": "cathedralClassic/icons/hall-builded-small.png"
+					},
+					"normal": {
+						"large": "cathedralClassic/icons/hall-big.png",
+						"small": "cathedralClassic/icons/hall-small.png"
+					}
+				}
+			}
+		}
+	}
+}

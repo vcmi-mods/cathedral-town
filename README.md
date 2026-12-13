@@ -1,3 +1,9 @@
+# Cathedral Legacy Collection
+
+Cathedral for VCMI 1.8. Modern artwork is the default; enable **The Old Order – Classic Visuals** for the pre-2025 townscreen, town hall, all five adventure-map town appearances and matching town icons without changing gameplay. **HotA Game Balance Compatibility** is optional and requires `hota.gamebalance.heroes`.
+
+[Illustrated Player’s Guide (English)](docs/Cathedral_Players_Guide_EN.pdf)
+
 # How to contribute
 
 1. Discuss your contributions with the author

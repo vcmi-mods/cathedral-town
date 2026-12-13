@@ -1,5 +1,6 @@
 {
 	"cthPaladin" : {
+		"description" : "{green|Dark Templar}\n\n{gold|Special abilities: First Strike; automatic Prayer; spell immunities.}\nStrikes first when defending in applicable melee exchanges. Reapplies its own non-magical Prayer (+4 Attack, Defense and Speed). Immune to standard Prayer and Dispel Helpful; its own Prayer is a distinct effect.\n\n{gold|Stack Experience (if enabled)}\nAt rank 10: +9 Attack, +9 Defense, +8/+9 minimum/maximum damage, +50% base HP, +2 Speed. Fear immunity at rank 5. Automatic self-only Bless: Basic at rank 4, Advanced at rank 6, Expert at rank 8.",
 		"name" : {
 			"plural" : "Dark Templars",
 			"singular" : "Dark Templar"
@@ -9,7 +10,7 @@
 			"min" : 5
 		},
 		"faction" : "cathedral",
-		"aiValue" : 1261,
+		"aiValue" : 2850,
 		"attack" : 18,
 		"cost" : {
 			"gold" : 1100
@@ -28,8 +29,8 @@
 			},
 			"animation" : "cathedral/creatures/battle/CATHL6U.def",
 			"map" : "cathedral/creatures/map/AVWCATH12.def",
-			"iconSmall" : "cathedral/creatures/iconsSmall/CRCT012S.bmp",
-			"iconLarge" : "cathedral/creatures/iconsBig/CRCT012.bmp",
+			"iconSmall" : "cathedral/creatures/iconsSmall/CRCT012S.png",
+			"iconLarge" : "cathedral/creatures/iconsBig/CRCT012.png",
 			"timeBetweenFidgets" : 1
 		},
 		"growth" : 2,

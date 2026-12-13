@@ -1,5 +1,6 @@
 {
 	"cthExecutioner" : {
+		"description" : "{green|Executioner}\n\n{gold|Special abilities: Defense reduction; Scratch.}\nIgnores 10% of the attacked enemy's Defense. A melee attack has a 20% chance to inflict Scratch: -10% maximum health and -2 Defense.\n\n{gold|Stack Experience (if enabled)}\nAt rank 10: +4 Attack, +4 Defense, +3/+4 minimum/maximum damage, +50% base HP, +2 Speed. Double damage chance increases by 5 percentage points per rank, to 50%.",
 		"name" : {
 			"plural" : "Executioners",
 			"singular" : "Executioner"
@@ -21,15 +22,15 @@
 		"hitPoints" : 20,
 		"speed" : 5,
 		"fightValue" : 433,
-		"aiValue" : 460,
+		"aiValue" : 205,
 		"cost" : {
 			"gold" : 140
 		},
 		"graphics" : {
 			"animation" : "cathedral/creatures/battle/CATHL2U.def",
 			"map" : "cathedral/creatures/map/AVWCATH04.def",
-			"iconSmall" : "cathedral/creatures/iconsSmall/CRCT004S.bmp",
-			"iconLarge" : "cathedral/creatures/iconsBig/CRCT004.bmp",
+			"iconSmall" : "cathedral/creatures/iconsSmall/CRCT004S.png",
+			"iconLarge" : "cathedral/creatures/iconsBig/CRCT004.png",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
 				"walk" : 1,

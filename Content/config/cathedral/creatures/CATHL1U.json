@@ -1,5 +1,6 @@
 {
 	"cthHound" : {
+		"description" : "{green|Patrol}\n\n{gold|Special abilities: Mind immunity; Disease.}\nA two-hex melee unit immune to mind spells. Has a 20% chance to inflict Disease after a melee attack.\n\n{gold|Stack Experience (if enabled)}\nAt rank 10: +3 Attack, +3 Defense, +2/+2 minimum/maximum damage, +50% base HP.",
 		"name" : {
 			"plural" : "Patrols",
 			"singular" : "Patrol"
@@ -21,15 +22,15 @@
 		"speed" : 6,
 		"doubleWide" : true,
 		"fightValue" : 118,
-		"aiValue" : 116,
+		"aiValue" : 120,
 		"cost" : {
 			"gold" : 65
 		},
 		"graphics" : {
 			"animation" : "cathedral/creatures/battle/CATHL1U.def",
 			"map" : "cathedral/creatures/map/AVWCATH02.def",
-			"iconSmall" : "cathedral/creatures/iconsSmall/CRCT002S.bmp",
-			"iconLarge" : "cathedral/creatures/iconsBig/CRCT002.bmp",
+			"iconSmall" : "cathedral/creatures/iconsSmall/CRCT002S.png",
+			"iconLarge" : "cathedral/creatures/iconsBig/CRCT002.png",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
 				"walk" : 1,

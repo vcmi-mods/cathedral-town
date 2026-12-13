@@ -7,8 +7,8 @@
 		"alignment" : "evil",
 		"boat" : "boatNecropolis",
 		"creatureBackground" : {
-			"120px" : "cathedral/TPCASCTH.bmp",
-			"130px" : "cathedral/CRBKGCTH.bmp"
+			"120px" : "cathedral/TPCASCTH.png",
+			"130px" : "cathedral/CRBKGCTH.png"
 		},
 		"town" : {
 			"mapObject" : {
@@ -96,7 +96,7 @@
 				"redtemplar" : 5
 			},
 			"tavernVideo" : "TAVERN.BIK",
-			"guildBackground" : "cathedral/town-screen/TPMAGECTH.bmp",
+			"guildBackground" : "cathedral/town-screen/TPMAGECTH.png",
 			"guildSpells" : {
 				"airShield" : 2,
 				"antiMagic" : 10,
@@ -162,10 +162,10 @@
 				"sacrifice" : 11,
 				"waterElemental" : 5
 			},
-			"townBackground" : "cathedral/town-screen/TBCTBACK.bmp",
-			"guildWindow" : "cathedral/town-screen/TPMAGECT.bmp",
+			"townBackground" : "cathedral/town-screen/TBCTBACK.png",
+			"guildWindow" : "cathedral/town-screen/TPMAGECT.png",
 			"buildingsIcons" : "cathedral/town-hall.def",
-			"hallBackground" : "cathedral/town-screen/hallBackground.bmp",
+			"hallBackground" : "cathedral/town-screen/hallBackground.png",
 			"primaryResource" : "sulfur",
 			"hallSlots" : [
 				[
@@ -288,22 +288,22 @@
 			"icons" : {
 				"fort" : {
 					"built" : {
-						"large" : "cathedral/icons/fort-builded-big.bmp",
-						"small" : "cathedral/icons/fort-builded-small.bmp"
+						"large" : "cathedral/icons/fort-builded-big.png",
+						"small" : "cathedral/icons/fort-builded-small.png"
 					},
 					"normal" : {
-						"large" : "cathedral/icons/fort-big.bmp",
-						"small" : "cathedral/icons/fort-small.bmp"
+						"large" : "cathedral/icons/fort-big.png",
+						"small" : "cathedral/icons/fort-small.png"
 					}
 				},
 				"village" : {
 					"built" : {
-						"large" : "cathedral/icons/hall-builded-big.bmp",
-						"small" : "cathedral/icons/hall-builded-small.bmp"
+						"large" : "cathedral/icons/hall-builded-big.png",
+						"small" : "cathedral/icons/hall-builded-small.png"
 					},
 					"normal" : {
-						"large" : "cathedral/icons/hall-big.bmp",
-						"small" : "cathedral/icons/hall-small.bmp"
+						"large" : "cathedral/icons/hall-big.png",
+						"small" : "cathedral/icons/hall-small.png"
 					}
 				}
 			},

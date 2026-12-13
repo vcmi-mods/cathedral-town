@@ -1,5 +1,6 @@
 {
 	"cthAttackDog" : {
+		"description" : "{green|Sleuthhound}\n\n{gold|Special abilities: Mind immunity.}\nA two-hex melee unit immune to mind spells.\n\n{gold|Stack Experience (if enabled)}\nAt rank 10: +3 Attack, +3 Defense, +2/+2 minimum/maximum damage, +50% base HP.",
 		"name" : {
 			"plural" : "Sleuthhounds",
 			"singular" : "Sleuthhound"
@@ -24,15 +25,15 @@
 		"speed" : 5,
 		"doubleWide" : true,
 		"fightValue" : 108,
-		"aiValue" : 106,
+		"aiValue" : 85,
 		"cost" : {
 			"gold" : 50
 		},
 		"graphics" : {
 			"animation" : "cathedral/creatures/battle/CATHL1L.def",
 			"map" : "cathedral/creatures/map/AVWCATH01.def",
-			"iconSmall" : "cathedral/creatures/iconsSmall/CRCT001S.bmp",
-			"iconLarge" : "cathedral/creatures/iconsBig/CRCT001.bmp",
+			"iconSmall" : "cathedral/creatures/iconsSmall/CRCT001S.png",
+			"iconLarge" : "cathedral/creatures/iconsBig/CRCT001.png",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
 				"walk" : 1,

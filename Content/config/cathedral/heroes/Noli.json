@@ -1,53 +1,51 @@
 {
-	"noli" : {
-		"class" : "redtemplar",
-		"female" : false,
-		"images" : {
-			"specialtySmall" : "cathedral/heroes/noli/spec-small.bmp",
-			"specialtyLarge" : "cathedral/heroes/noli/spec-large.bmp",
-			"large" : "cathedral/heroes/noli/portrait-large.bmp",
-			"small" : "cathedral/heroes/noli/portrait-small.bmp"
+	"noli": {
+		"class": "redtemplar",
+		"female": false,
+		"images": {
+			"specialtySmall": "cathedral/heroes/noli/spec-small.png",
+			"specialtyLarge": "cathedral/heroes/noli/spec-large.png",
+			"large": "cathedral/heroes/noli/portrait-large.png",
+			"small": "cathedral/heroes/noli/portrait-small.png"
 		},
-
-		"army" : [
+		"army": [
 			{
-				"creature" : "cthAttackDog",
-				"min" : 9,
-				"max" : 15
+				"creature": "cthAttackDog",
+				"min": 9,
+				"max": 15
 			},
 			{
-				"creature" : "cthSlayer",
-				"min" : 6,
-				"max" : 9
+				"creature": "cthSlayer",
+				"min": 6,
+				"max": 9
 			},
 			{
-				"creature" : "cthWitchHunter",
-				"min" : 3,
-				"max" : 6
+				"creature": "cthWitchHunter",
+				"min": 3,
+				"max": 6
 			}
 		],
-
-		"skills" : [
+		"skills": [
 			{
-				"level" : "basic",
-				"skill" : "armorer"
+				"level": "basic",
+				"skill": "armorer"
 			},
 			{
-				"level" : "basic",
-				"skill" : "leadership"
+				"level": "basic",
+				"skill": "leadership"
 			}
 		],
-		"texts" : {
-			"name" : "Nathaniel",
-			"biography" : "Nathaniel is well-known from his arrogance. He joint the church while he was defeated by necromancers in defending the board of Erathia. Now it is the time for revenge!",
-			"specialty" : {
-				"description" : "Receives a 5% per level bonus to Armorer skill.",
-				"tooltip" : "Secondary Skill Bonus: Armorer",
-				"name" : "Armorer"
+		"texts": {
+			"name": "Nathaniel",
+			"biography": "Nathaniel is well-known from his arrogance. He joint the church while he was defeated by necromancers in defending the board of Erathia. Now it is the time for revenge!",
+			"specialty": {
+				"description": "Increases the effect of Armorer by 5% of its normal value per hero level with standard game balance (the percentage follows the active game balance settings).",
+				"tooltip": "Secondary Skill Bonus: Armorer",
+				"name": "Armorer"
 			}
 		},
-		"specialty" : {
-			"secondary" : "armorer"
+		"specialty": {
+			"secondary": "armorer"
 		}
 	}
 }

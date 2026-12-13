@@ -1,5 +1,6 @@
 {
 	"cthPunisher" : {
+		"description" : "{green|Punisher}\n\n{gold|Special abilities: Teleportation; hatred; Slayer vulnerability.}\nTeleports across obstacles in battle. Deals 50% extra damage to Angels and Archangels. Can be affected by the anti-creature attack bonus of Advanced or Expert Slayer.\n\n{gold|Stack Experience (if enabled)}\nAt rank 10: +10 Attack, +10 Defense, +10/+10 minimum/maximum damage, +50% base HP.",
 		"name" : {
 			"plural" : "Punishers",
 			"singular" : "Punisher"
@@ -23,7 +24,7 @@
 		"hitPoints" : 150,
 		"speed" : 14,
 		"fightValue" : 4133,
-		"aiValue" : 5260,
+		"aiValue" : 4100,
 		"cost" : {
 			"gold" : 2800,
 			"sulfur" : 1
@@ -31,8 +32,8 @@
 		"graphics" : {
 			"animation" : "cathedral/creatures/battle/CATHL7L.def",
 			"map" : "cathedral/creatures/map/AVWCATH13.def",
-			"iconSmall" : "cathedral/creatures/iconsSmall/CRCT013S.bmp",
-			"iconLarge" : "cathedral/creatures/iconsBig/CRCT013.bmp",
+			"iconSmall" : "cathedral/creatures/iconsSmall/CRCT013S.png",
+			"iconLarge" : "cathedral/creatures/iconsBig/CRCT013.png",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
 				"walk" : 1.25,

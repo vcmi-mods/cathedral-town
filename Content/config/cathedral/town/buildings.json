@@ -65,7 +65,7 @@
 				},
 				"tavern" : {
 					"name" : "Tavern",
-					"description" : "The Tavern increases increases morale for troops defending the city.",
+					"description" : "The Tavern increases the morale of troops defending the city.",
 					"cost" : {
 						"wood" : 5,
 						"gold" : 500
@@ -151,7 +151,7 @@
 					"warMachine" : "firstAidTent"
 				},
 				"horde1" : {
-					"description" : "Torture Chamber increases weekly production of Slayers by 6 per week.",
+					"description" : "The Torture Chamber increases weekly production of Slayers by 6.",
 					"name" : "Torture Chamber",
 					"cost" : {
 						"gold" : 1000
@@ -160,7 +160,7 @@
 					"upgrades" : "dwellingLvl2"
 				},
 				"horde1Upgr" : {
-					"description" : "Torture Chamber increases weekly production of Executioners by 6 per week.",
+					"description" : "The Torture Chamber increases weekly production of Executioners by 6.",
 					"name" : "Torture Chamber",
 					"cost" : {
 						"gold" : 1000
@@ -172,7 +172,7 @@
 					"upgrades" : "dwellingUpLvl2"
 				},
 				"horde2" : {
-					"description" : "Choir Section increases weekly production of Sextons by 2 per week.",
+					"description" : "The Choir Section increases weekly production of Sextons by 2.",
 					"name" : "Choir Section",
 					"cost" : {
 						"crystal" : 2,
@@ -183,7 +183,7 @@
 					"upgrades" : "dwellingLvl5"
 				},
 				"horde2Upgr" : {
-					"description" : "Choir Section increases weekly production of Cantors by 2 per week.",
+					"description" : "The Choir Section increases weekly production of Cantors by 2.",
 					"name" : "Choir Section",
 					"cost" : {
 						"crystal" : 2,
@@ -225,7 +225,7 @@
 					}
 				},
 				"special2" : {
-					"description" : "Salvation Station increases the luck of the garrison hero by +2 when defending against a siege.",
+					"description" : "The Salvation Station retains the Donation Station’s income of 350 gold per day and grants +2 luck to troops defending the town.",
 					"name" : "Salvation Station",
 					"cost" : {
 						"gold" : 1000
@@ -243,7 +243,7 @@
 				},
 
 				"grail" : {
-					"description" : "Light of Judgement increases weekly creature generation by 50 percent and adds 5000 gold per day. It allows every fire magic spells to become expert, and provides extra 10 attack and spellpower for defending heroes.",
+					"description" : "The Light of Judgement increases weekly creature growth by 50% and provides 5000 additional gold per day. All heroes under your control cast Fire Magic spells at Expert mastery. Heroes defending the town gain +10 Attack and +10 Spell Power.",
 					"name" : "Light of Judgement",
 					"bonuses" : [
 						{
@@ -418,7 +418,7 @@
 				},
 				"dwellingUpLvl2" : {
 					"description" : "Upg. Execution Ground allows you to recruit Executioners.",
-					"name" : "Upg. Execution Gound",
+					"name" : "Upg. Execution Ground",
 					"cost" : {
 						"gold" : 1000,
 						"sulfur" : 3,

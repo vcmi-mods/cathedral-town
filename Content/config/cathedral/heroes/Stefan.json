@@ -1,56 +1,54 @@
 {
-	"stefan" : {
-		"class" : "cthbishop",
-		"female" : false,
-		"images" : {
-			"specialtySmall" : "cathedral/heroes/stefan/spec-small.bmp",
-			"specialtyLarge" : "cathedral/heroes/stefan/spec-large.bmp",
-			"large" : "cathedral/heroes/stefan/portrait-large.bmp",
-			"small" : "cathedral/heroes/stefan/portrait-small.bmp"
+	"stefan": {
+		"class": "cthbishop",
+		"female": false,
+		"images": {
+			"specialtySmall": "cathedral/heroes/stefan/spec-small.png",
+			"specialtyLarge": "cathedral/heroes/stefan/spec-large.png",
+			"large": "cathedral/heroes/stefan/portrait-large.png",
+			"small": "cathedral/heroes/stefan/portrait-small.png"
 		},
-
-		"army" : [
+		"army": [
 			{
-				"creature" : "cthAttackDog",
-				"min" : 9,
-				"max" : 15
+				"creature": "cthAttackDog",
+				"min": 9,
+				"max": 15
 			},
 			{
-				"creature" : "cthSlayer",
-				"min" : 6,
-				"max" : 9
+				"creature": "cthSlayer",
+				"min": 6,
+				"max": 9
 			},
 			{
-				"creature" : "cthWitchHunter",
-				"min" : 3,
-				"max" : 6
+				"creature": "cthWitchHunter",
+				"min": 3,
+				"max": 6
 			}
 		],
-
-		"skills" : [
+		"skills": [
 			{
-				"level" : "basic",
-				"skill" : "intelligence"
+				"level": "basic",
+				"skill": "intelligence"
 			},
 			{
-				"level" : "basic",
-				"skill" : "wisdom"
+				"level": "basic",
+				"skill": "wisdom"
 			}
 		],
-		"texts" : {
-			"name" : "Franco J",
-			"biography" : "Franco J was the city's bishop and saved many people when disaster struck. But now he believes punishment is more effective than redemption. He believes that the disaster of that year could have been God's punishment for the blasphemers. Therefore, he is determined to protect the rebuilt Church and will no longer show mercy to anyone he deems sinful.",
-			"specialty" : {
-				"description" : "Receives a 5% per level bonus to Intelligence skill.",
-				"tooltip" : "Secondary Skill Bonus: Intelligence",
-				"name" : "Intelligence"
+		"texts": {
+			"name": "Franco J",
+			"biography": "Franco J was the city's bishop and saved many people when disaster struck. But now he believes punishment is more effective than redemption. He believes that the disaster of that year could have been God's punishment for the blasphemers. Therefore, he is determined to protect the rebuilt Church and will no longer show mercy to anyone he deems sinful.",
+			"specialty": {
+				"description": "Increases the effect of Intelligence by 5% of its normal value per hero level with standard game balance (the percentage follows the active game balance settings).",
+				"tooltip": "Secondary Skill Bonus: Intelligence",
+				"name": "Intelligence"
 			}
 		},
-		"spellbook" : [
+		"spellbook": [
 			"stoneSkin"
 		],
-		"specialty" : {
-			"secondary" : "intelligence"
+		"specialty": {
+			"secondary": "intelligence"
 		}
 	}
 }

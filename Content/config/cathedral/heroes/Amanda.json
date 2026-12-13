@@ -3,8 +3,8 @@
 		"class" : "cthbishop",
 		"female" : true,
 		"images" : {
-			"specialtySmall" : "cathedral/heroes/amanda/spec-small.bmp",
-			"specialtyLarge" : "cathedral/heroes/amanda/spec-large.bmp",
+			"specialtySmall" : "cathedral/heroes/amanda/spec-small.png",
+			"specialtyLarge" : "cathedral/heroes/amanda/spec-large.png",
 			"large" : "cathedral/heroes/amanda/portrait-large.png",
 			"small" : "cathedral/heroes/amanda/portrait-small.png"
 		},

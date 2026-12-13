@@ -3,10 +3,10 @@
 		"class" : "cthbishop",
 		"female" : true,
 		"images" : {
-			"specialtySmall" : "cathedral/heroes/vseglas/spec-small.bmp",
-			"specialtyLarge" : "cathedral/heroes/vseglas/spec-large.bmp",
-			"large" : "cathedral/heroes/vseglas/portrait-large.bmp",
-			"small" : "cathedral/heroes/vseglas/portrait-small.bmp"
+			"specialtySmall" : "cathedral/heroes/vseglas/spec-small.png",
+			"specialtyLarge" : "cathedral/heroes/vseglas/spec-large.png",
+			"large" : "cathedral/heroes/vseglas/portrait-large.png",
+			"small" : "cathedral/heroes/vseglas/portrait-small.png"
 		},
 
 		"army" : [

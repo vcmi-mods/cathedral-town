@@ -1,0 +1,7661 @@
+{
+  "base": "Cathedral_Legacy_Collection_1.3.9_DEV04.zip",
+  "historicalCommit": "63611a1bec73afb3325114e922116b1f556acd4a",
+  "decisions": {
+    "CAT-BAL01": "A",
+    "CAT-BAL02": "A",
+    "CAT-SE01": "preserve historical speed table pending runtime evidence"
+  },
+  "tables": 90,
+  "historicalTables": 94,
+  "booleanTables": 4,
+  "numericTables": 86,
+  "rankValues": 900,
+  "semanticRankSeriesMatch": true,
+  "units": [
+    {
+      "id": "CATHL1L",
+      "name": "Sleuthhound",
+      "entries": [
+        {
+          "bonus": {
+            "type": "PRIMARY_SKILL",
+            "subtype": "attack"
+          },
+          "values": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            3
+          ]
+        },
+        {
+          "bonus": {
+            "type": "PRIMARY_SKILL",
+            "subtype": "defence"
+          },
+          "values": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3
+          ]
+        },
+        {
+          "bonus": {
+            "type": "CREATURE_DAMAGE",
+            "subtype": "creatureDamageMin"
+          },
+          "values": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "bonus": {
+            "type": "CREATURE_DAMAGE",
+            "subtype": "creatureDamageMax"
+          },
+          "values": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "bonus": {
+            "valueType": "PERCENT_TO_BASE",
+            "type": "STACK_HEALTH"
+          },
+          "values": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30,
+            35,
+            40,
+            45,
+            50
+          ]
+        }
+      ],
+      "ranks": [
+        {
+          "rank": 0,
+          "attack": 3,
+          "defense": 3,
+          "minDamage": 1,
+          "maxDamage": 3,
+          "speed": 5,
+          "nominalHPBeforeRounding": 8.0,
+          "experienceBonuses": []
+        },
+        {
+          "rank": 1,
+          "attack": 3,
+          "defense": 4,
+          "minDamage": 1,
+          "maxDamage": 3,
+          "speed": 5,
+          "nominalHPBeforeRounding": 8.4,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "attack": 4,
+          "defense": 4,
+          "minDamage": 1,
+          "maxDamage": 3,
+          "speed": 5,
+          "nominalHPBeforeRounding": 8.8,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 1
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 10
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "attack": 4,
+          "defense": 4,
+          "minDamage": 1,
+          "maxDamage": 4,
+          "speed": 5,
+          "nominalHPBeforeRounding": 9.2,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 1
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 15
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "attack": 4,
+          "defense": 4,
+          "minDamage": 2,
+          "maxDamage": 4,
+          "speed": 5,
+          "nominalHPBeforeRounding": 9.6,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 1
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 20
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "attack": 4,
+          "defense": 5,
+          "minDamage": 2,
+          "maxDamage": 4,
+          "speed": 5,
+          "nominalHPBeforeRounding": 10.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 1
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 25
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "attack": 5,
+          "defense": 5,
+          "minDamage": 2,
+          "maxDamage": 4,
+          "speed": 5,
+          "nominalHPBeforeRounding": 10.4,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 2
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 30
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "attack": 5,
+          "defense": 5,
+          "minDamage": 2,
+          "maxDamage": 5,
+          "speed": 5,
+          "nominalHPBeforeRounding": 10.8,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 2
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 2
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 35
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "attack": 5,
+          "defense": 5,
+          "minDamage": 3,
+          "maxDamage": 5,
+          "speed": 5,
+          "nominalHPBeforeRounding": 11.2,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 2
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 2
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "attack": 5,
+          "defense": 6,
+          "minDamage": 3,
+          "maxDamage": 5,
+          "speed": 5,
+          "nominalHPBeforeRounding": 11.6,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 2
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 2
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 45
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "attack": 6,
+          "defense": 6,
+          "minDamage": 3,
+          "maxDamage": 5,
+          "speed": 5,
+          "nominalHPBeforeRounding": 12.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 3
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 2
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CATHL1U",
+      "name": "Patrol",
+      "entries": [
+        {
+          "bonus": {
+            "type": "PRIMARY_SKILL",
+            "subtype": "attack"
+          },
+          "values": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            3
+          ]
+        },
+        {
+          "bonus": {
+            "type": "PRIMARY_SKILL",
+            "subtype": "defence"
+          },
+          "values": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3
+          ]
+        },
+        {
+          "bonus": {
+            "type": "CREATURE_DAMAGE",
+            "subtype": "creatureDamageMin"
+          },
+          "values": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "bonus": {
+            "type": "CREATURE_DAMAGE",
+            "subtype": "creatureDamageMax"
+          },
+          "values": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "bonus": {
+            "valueType": "PERCENT_TO_BASE",
+            "type": "STACK_HEALTH"
+          },
+          "values": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30,
+            35,
+            40,
+            45,
+            50
+          ]
+        }
+      ],
+      "ranks": [
+        {
+          "rank": 0,
+          "attack": 4,
+          "defense": 4,
+          "minDamage": 1,
+          "maxDamage": 3,
+          "speed": 6,
+          "nominalHPBeforeRounding": 10.0,
+          "experienceBonuses": []
+        },
+        {
+          "rank": 1,
+          "attack": 4,
+          "defense": 5,
+          "minDamage": 1,
+          "maxDamage": 3,
+          "speed": 6,
+          "nominalHPBeforeRounding": 10.5,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "attack": 5,
+          "defense": 5,
+          "minDamage": 1,
+          "maxDamage": 3,
+          "speed": 6,
+          "nominalHPBeforeRounding": 11.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 1
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 10
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "attack": 5,
+          "defense": 5,
+          "minDamage": 1,
+          "maxDamage": 4,
+          "speed": 6,
+          "nominalHPBeforeRounding": 11.5,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 1
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 15
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "attack": 5,
+          "defense": 5,
+          "minDamage": 2,
+          "maxDamage": 4,
+          "speed": 6,
+          "nominalHPBeforeRounding": 12.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 1
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 20
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "attack": 5,
+          "defense": 6,
+          "minDamage": 2,
+          "maxDamage": 4,
+          "speed": 6,
+          "nominalHPBeforeRounding": 12.5,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 1
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 25
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "attack": 6,
+          "defense": 6,
+          "minDamage": 2,
+          "maxDamage": 4,
+          "speed": 6,
+          "nominalHPBeforeRounding": 13.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 2
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 30
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "attack": 6,
+          "defense": 6,
+          "minDamage": 2,
+          "maxDamage": 5,
+          "speed": 6,
+          "nominalHPBeforeRounding": 13.5,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 2
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 2
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 35
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "attack": 6,
+          "defense": 6,
+          "minDamage": 3,
+          "maxDamage": 5,
+          "speed": 6,
+          "nominalHPBeforeRounding": 14.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 2
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 2
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "attack": 6,
+          "defense": 7,
+          "minDamage": 3,
+          "maxDamage": 5,
+          "speed": 6,
+          "nominalHPBeforeRounding": 14.5,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 2
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 2
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 45
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "attack": 7,
+          "defense": 7,
+          "minDamage": 3,
+          "maxDamage": 5,
+          "speed": 6,
+          "nominalHPBeforeRounding": 15.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 3
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 2
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CATHL2L",
+      "name": "Slayer",
+      "entries": [
+        {
+          "bonus": {
+            "type": "PRIMARY_SKILL",
+            "subtype": "attack"
+          },
+          "values": [
+            0,
+            1,
+            1,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            4
+          ]
+        },
+        {
+          "bonus": {
+            "type": "PRIMARY_SKILL",
+            "subtype": "defence"
+          },
+          "values": [
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            4,
+            4
+          ]
+        },
+        {
+          "bonus": {
+            "type": "CREATURE_DAMAGE",
+            "subtype": "creatureDamageMax"
+          },
+          "values": [
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            3,
+            3,
+            4
+          ]
+        },
+        {
+          "bonus": {
+            "type": "CREATURE_DAMAGE",
+            "subtype": "creatureDamageMin"
+          },
+          "values": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "bonus": {
+            "valueType": "PERCENT_TO_BASE",
+            "type": "STACK_HEALTH"
+          },
+          "values": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30,
+            35,
+            40,
+            45,
+            50
+          ]
+        },
+        {
+          "bonus": {
+            "type": "STACKS_SPEED"
+          },
+          "values": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        },
+        {
+          "bonus": {
+            "type": "DOUBLE_DAMAGE_CHANCE"
+          },
+          "values": [
+            4,
+            8,
+            12,
+            16,
+            20,
+            24,
+            28,
+            32,
+            36,
+            40
+          ]
+        }
+      ],
+      "ranks": [
+        {
+          "rank": 0,
+          "attack": 5,
+          "defense": 5,
+          "minDamage": 2,
+          "maxDamage": 4,
+          "speed": 5,
+          "nominalHPBeforeRounding": 15.0,
+          "experienceBonuses": []
+        },
+        {
+          "rank": 1,
+          "attack": 5,
+          "defense": 6,
+          "minDamage": 2,
+          "maxDamage": 4,
+          "speed": 5,
+          "nominalHPBeforeRounding": 15.75,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 5
+            },
+            {
+              "type": "DOUBLE_DAMAGE_CHANCE",
+              "subtype": "",
+              "value": 4
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "attack": 6,
+          "defense": 6,
+          "minDamage": 2,
+          "maxDamage": 5,
+          "speed": 5,
+          "nominalHPBeforeRounding": 16.5,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 1
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 10
+            },
+            {
+              "type": "DOUBLE_DAMAGE_CHANCE",
+              "subtype": "",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "attack": 6,
+          "defense": 6,
+          "minDamage": 3,
+          "maxDamage": 5,
+          "speed": 5,
+          "nominalHPBeforeRounding": 17.25,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 1
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 15
+            },
+            {
+              "type": "DOUBLE_DAMAGE_CHANCE",
+              "subtype": "",
+              "value": 12
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "attack": 7,
+          "defense": 7,
+          "minDamage": 3,
+          "maxDamage": 5,
+          "speed": 6,
+          "nominalHPBeforeRounding": 18.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 2
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 20
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "DOUBLE_DAMAGE_CHANCE",
+              "subtype": "",
+              "value": 16
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "attack": 7,
+          "defense": 7,
+          "minDamage": 3,
+          "maxDamage": 6,
+          "speed": 6,
+          "nominalHPBeforeRounding": 18.75,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 2
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 25
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "DOUBLE_DAMAGE_CHANCE",
+              "subtype": "",
+              "value": 20
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "attack": 7,
+          "defense": 8,
+          "minDamage": 4,
+          "maxDamage": 6,
+          "speed": 6,
+          "nominalHPBeforeRounding": 19.5,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 2
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 2
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 30
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "DOUBLE_DAMAGE_CHANCE",
+              "subtype": "",
+              "value": 24
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "attack": 8,
+          "defense": 8,
+          "minDamage": 4,
+          "maxDamage": 6,
+          "speed": 6,
+          "nominalHPBeforeRounding": 20.25,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 3
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 2
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 35
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "DOUBLE_DAMAGE_CHANCE",
+              "subtype": "",
+              "value": 28
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "attack": 8,
+          "defense": 8,
+          "minDamage": 5,
+          "maxDamage": 7,
+          "speed": 6,
+          "nominalHPBeforeRounding": 21.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 3
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 3
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 40
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "DOUBLE_DAMAGE_CHANCE",
+              "subtype": "",
+              "value": 32
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "attack": 8,
+          "defense": 9,
+          "minDamage": 5,
+          "maxDamage": 7,
+          "speed": 6,
+          "nominalHPBeforeRounding": 21.75,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 3
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 3
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 45
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "DOUBLE_DAMAGE_CHANCE",
+              "subtype": "",
+              "value": 36
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "attack": 9,
+          "defense": 9,
+          "minDamage": 5,
+          "maxDamage": 8,
+          "speed": 7,
+          "nominalHPBeforeRounding": 22.5,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 4
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 3
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 50
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 2
+            },
+            {
+              "type": "DOUBLE_DAMAGE_CHANCE",
+              "subtype": "",
+              "value": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CATHL2U",
+      "name": "Executioner",
+      "entries": [
+        {
+          "bonus": {
+            "type": "PRIMARY_SKILL",
+            "subtype": "attack"
+          },
+          "values": [
+            0,
+            1,
+            1,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            4
+          ]
+        },
+        {
+          "bonus": {
+            "type": "PRIMARY_SKILL",
+            "subtype": "defence"
+          },
+          "values": [
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            4,
+            4
+          ]
+        },
+        {
+          "bonus": {
+            "type": "CREATURE_DAMAGE",
+            "subtype": "creatureDamageMax"
+          },
+          "values": [
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            3,
+            3,
+            4
+          ]
+        },
+        {
+          "bonus": {
+            "type": "CREATURE_DAMAGE",
+            "subtype": "creatureDamageMin"
+          },
+          "values": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "bonus": {
+            "valueType": "PERCENT_TO_BASE",
+            "type": "STACK_HEALTH"
+          },
+          "values": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30,
+            35,
+            40,
+            45,
+            50
+          ]
+        },
+        {
+          "bonus": {
+            "type": "STACKS_SPEED"
+          },
+          "values": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        },
+        {
+          "bonus": {
+            "type": "DOUBLE_DAMAGE_CHANCE"
+          },
+          "values": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30,
+            35,
+            40,
+            45,
+            50
+          ]
+        }
+      ],
+      "ranks": [
+        {
+          "rank": 0,
+          "attack": 6,
+          "defense": 6,
+          "minDamage": 3,
+          "maxDamage": 4,
+          "speed": 5,
+          "nominalHPBeforeRounding": 20.0,
+          "experienceBonuses": []
+        },
+        {
+          "rank": 1,
+          "attack": 6,
+          "defense": 7,
+          "minDamage": 3,
+          "maxDamage": 4,
+          "speed": 5,
+          "nominalHPBeforeRounding": 21.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 5
+            },
+            {
+              "type": "DOUBLE_DAMAGE_CHANCE",
+              "subtype": "",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "attack": 7,
+          "defense": 7,
+          "minDamage": 3,
+          "maxDamage": 5,
+          "speed": 5,
+          "nominalHPBeforeRounding": 22.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 1
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 10
+            },
+            {
+              "type": "DOUBLE_DAMAGE_CHANCE",
+              "subtype": "",
+              "value": 10
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "attack": 7,
+          "defense": 7,
+          "minDamage": 4,
+          "maxDamage": 5,
+          "speed": 5,
+          "nominalHPBeforeRounding": 23.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 1
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 15
+            },
+            {
+              "type": "DOUBLE_DAMAGE_CHANCE",
+              "subtype": "",
+              "value": 15
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "attack": 8,
+          "defense": 8,
+          "minDamage": 4,
+          "maxDamage": 5,
+          "speed": 6,
+          "nominalHPBeforeRounding": 24.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 2
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 20
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "DOUBLE_DAMAGE_CHANCE",
+              "subtype": "",
+              "value": 20
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "attack": 8,
+          "defense": 8,
+          "minDamage": 4,
+          "maxDamage": 6,
+          "speed": 6,
+          "nominalHPBeforeRounding": 25.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 2
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 25
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "DOUBLE_DAMAGE_CHANCE",
+              "subtype": "",
+              "value": 25
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "attack": 8,
+          "defense": 9,
+          "minDamage": 5,
+          "maxDamage": 6,
+          "speed": 6,
+          "nominalHPBeforeRounding": 26.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 2
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 2
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 30
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "DOUBLE_DAMAGE_CHANCE",
+              "subtype": "",
+              "value": 30
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "attack": 9,
+          "defense": 9,
+          "minDamage": 5,
+          "maxDamage": 6,
+          "speed": 6,
+          "nominalHPBeforeRounding": 27.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 3
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 2
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 35
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "DOUBLE_DAMAGE_CHANCE",
+              "subtype": "",
+              "value": 35
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "attack": 9,
+          "defense": 9,
+          "minDamage": 6,
+          "maxDamage": 7,
+          "speed": 6,
+          "nominalHPBeforeRounding": 28.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 3
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 3
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 40
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "DOUBLE_DAMAGE_CHANCE",
+              "subtype": "",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "attack": 9,
+          "defense": 10,
+          "minDamage": 6,
+          "maxDamage": 7,
+          "speed": 6,
+          "nominalHPBeforeRounding": 29.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 3
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 3
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 45
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "DOUBLE_DAMAGE_CHANCE",
+              "subtype": "",
+              "value": 45
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "attack": 10,
+          "defense": 10,
+          "minDamage": 6,
+          "maxDamage": 8,
+          "speed": 7,
+          "nominalHPBeforeRounding": 30.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 4
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 3
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 50
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 2
+            },
+            {
+              "type": "DOUBLE_DAMAGE_CHANCE",
+              "subtype": "",
+              "value": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CATHL3L",
+      "name": "Witch Hunter",
+      "entries": [
+        {
+          "bonus": {
+            "type": "PRIMARY_SKILL",
+            "subtype": "attack"
+          },
+          "values": [
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            4,
+            4,
+            5,
+            5
+          ]
+        },
+        {
+          "bonus": {
+            "type": "PRIMARY_SKILL",
+            "subtype": "defence"
+          },
+          "values": [
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            4,
+            4,
+            5,
+            5
+          ]
+        },
+        {
+          "bonus": {
+            "type": "CREATURE_DAMAGE",
+            "subtype": "creatureDamageBoth"
+          },
+          "values": [
+            0,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            4,
+            4,
+            5
+          ]
+        },
+        {
+          "bonus": {
+            "valueType": "PERCENT_TO_BASE",
+            "type": "STACK_HEALTH"
+          },
+          "values": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30,
+            35,
+            40,
+            45,
+            50
+          ]
+        },
+        {
+          "bonus": {
+            "type": "STACKS_SPEED"
+          },
+          "values": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            3
+          ]
+        },
+        {
+          "bonus": {
+            "type": "SHOTS"
+          },
+          "values": [
+            1,
+            1,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            4,
+            4
+          ]
+        }
+      ],
+      "ranks": [
+        {
+          "rank": 0,
+          "attack": 7,
+          "defense": 7,
+          "minDamage": 2,
+          "maxDamage": 6,
+          "speed": 6,
+          "nominalHPBeforeRounding": 15.0,
+          "experienceBonuses": []
+        },
+        {
+          "rank": 1,
+          "attack": 8,
+          "defense": 8,
+          "minDamage": 2,
+          "maxDamage": 6,
+          "speed": 6,
+          "nominalHPBeforeRounding": 15.75,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 1
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 5
+            },
+            {
+              "type": "SHOTS",
+              "subtype": "",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "attack": 8,
+          "defense": 8,
+          "minDamage": 3,
+          "maxDamage": 7,
+          "speed": 6,
+          "nominalHPBeforeRounding": 16.5,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 1
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 10
+            },
+            {
+              "type": "SHOTS",
+              "subtype": "",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "attack": 9,
+          "defense": 9,
+          "minDamage": 3,
+          "maxDamage": 7,
+          "speed": 6,
+          "nominalHPBeforeRounding": 17.25,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 2
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 15
+            },
+            {
+              "type": "SHOTS",
+              "subtype": "",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "attack": 9,
+          "defense": 9,
+          "minDamage": 4,
+          "maxDamage": 8,
+          "speed": 7,
+          "nominalHPBeforeRounding": 18.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 2
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 2
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 20
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "SHOTS",
+              "subtype": "",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "attack": 10,
+          "defense": 10,
+          "minDamage": 4,
+          "maxDamage": 8,
+          "speed": 7,
+          "nominalHPBeforeRounding": 18.75,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 3
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 2
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 25
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "SHOTS",
+              "subtype": "",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "attack": 10,
+          "defense": 10,
+          "minDamage": 5,
+          "maxDamage": 9,
+          "speed": 7,
+          "nominalHPBeforeRounding": 19.5,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 3
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 3
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 30
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "SHOTS",
+              "subtype": "",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "attack": 11,
+          "defense": 11,
+          "minDamage": 5,
+          "maxDamage": 9,
+          "speed": 8,
+          "nominalHPBeforeRounding": 20.25,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 4
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 3
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 35
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 2
+            },
+            {
+              "type": "SHOTS",
+              "subtype": "",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "attack": 11,
+          "defense": 11,
+          "minDamage": 6,
+          "maxDamage": 10,
+          "speed": 8,
+          "nominalHPBeforeRounding": 21.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 4
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 4
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 40
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 2
+            },
+            {
+              "type": "SHOTS",
+              "subtype": "",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "attack": 12,
+          "defense": 12,
+          "minDamage": 6,
+          "maxDamage": 10,
+          "speed": 8,
+          "nominalHPBeforeRounding": 21.75,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 5
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 5
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 4
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 45
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 2
+            },
+            {
+              "type": "SHOTS",
+              "subtype": "",
+              "value": 4
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "attack": 12,
+          "defense": 12,
+          "minDamage": 7,
+          "maxDamage": 11,
+          "speed": 9,
+          "nominalHPBeforeRounding": 22.5,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 5
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 5
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 5
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 5
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 50
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 3
+            },
+            {
+              "type": "SHOTS",
+              "subtype": "",
+              "value": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CATHL3U",
+      "name": "Evil Hunter",
+      "entries": [
+        {
+          "bonus": {
+            "type": "PRIMARY_SKILL",
+            "subtype": "attack"
+          },
+          "values": [
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            4,
+            4,
+            5,
+            5
+          ]
+        },
+        {
+          "bonus": {
+            "type": "PRIMARY_SKILL",
+            "subtype": "defence"
+          },
+          "values": [
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            4,
+            4,
+            5,
+            5
+          ]
+        },
+        {
+          "bonus": {
+            "type": "CREATURE_DAMAGE",
+            "subtype": "creatureDamageBoth"
+          },
+          "values": [
+            0,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            4,
+            4,
+            5
+          ]
+        },
+        {
+          "bonus": {
+            "valueType": "PERCENT_TO_BASE",
+            "type": "STACK_HEALTH"
+          },
+          "values": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30,
+            35,
+            40,
+            45,
+            50
+          ]
+        },
+        {
+          "bonus": {
+            "type": "STACKS_SPEED"
+          },
+          "values": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        },
+        {
+          "bonus": {
+            "type": "SHOTS"
+          },
+          "values": [
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            4,
+            4,
+            5,
+            5
+          ]
+        },
+        {
+          "bonus": {
+            "type": "NO_DISTANCE_PENALTY"
+          },
+          "values": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true
+          ]
+        }
+      ],
+      "ranks": [
+        {
+          "rank": 0,
+          "attack": 9,
+          "defense": 7,
+          "minDamage": 3,
+          "maxDamage": 6,
+          "speed": 6,
+          "nominalHPBeforeRounding": 20.0,
+          "experienceBonuses": []
+        },
+        {
+          "rank": 1,
+          "attack": 10,
+          "defense": 8,
+          "minDamage": 3,
+          "maxDamage": 6,
+          "speed": 6,
+          "nominalHPBeforeRounding": 21.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 1
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 5
+            },
+            {
+              "type": "SHOTS",
+              "subtype": "",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "attack": 10,
+          "defense": 8,
+          "minDamage": 4,
+          "maxDamage": 7,
+          "speed": 6,
+          "nominalHPBeforeRounding": 22.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 1
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 10
+            },
+            {
+              "type": "SHOTS",
+              "subtype": "",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "attack": 11,
+          "defense": 9,
+          "minDamage": 4,
+          "maxDamage": 7,
+          "speed": 6,
+          "nominalHPBeforeRounding": 23.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 2
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 15
+            },
+            {
+              "type": "SHOTS",
+              "subtype": "",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "attack": 11,
+          "defense": 9,
+          "minDamage": 5,
+          "maxDamage": 8,
+          "speed": 7,
+          "nominalHPBeforeRounding": 24.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 2
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 2
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 20
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "SHOTS",
+              "subtype": "",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "attack": 12,
+          "defense": 10,
+          "minDamage": 5,
+          "maxDamage": 8,
+          "speed": 7,
+          "nominalHPBeforeRounding": 25.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 3
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 2
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 25
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "SHOTS",
+              "subtype": "",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "attack": 12,
+          "defense": 10,
+          "minDamage": 6,
+          "maxDamage": 9,
+          "speed": 7,
+          "nominalHPBeforeRounding": 26.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 3
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 3
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 30
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "SHOTS",
+              "subtype": "",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "attack": 13,
+          "defense": 11,
+          "minDamage": 6,
+          "maxDamage": 9,
+          "speed": 7,
+          "nominalHPBeforeRounding": 27.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 4
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 3
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 35
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "SHOTS",
+              "subtype": "",
+              "value": 4
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "attack": 13,
+          "defense": 11,
+          "minDamage": 7,
+          "maxDamage": 10,
+          "speed": 7,
+          "nominalHPBeforeRounding": 28.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 4
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 4
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 40
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "SHOTS",
+              "subtype": "",
+              "value": 4
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "attack": 14,
+          "defense": 12,
+          "minDamage": 7,
+          "maxDamage": 10,
+          "speed": 7,
+          "nominalHPBeforeRounding": 29.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 5
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 5
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 4
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 45
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "SHOTS",
+              "subtype": "",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "attack": 14,
+          "defense": 12,
+          "minDamage": 8,
+          "maxDamage": 11,
+          "speed": 8,
+          "nominalHPBeforeRounding": 30.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 5
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 5
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 5
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 5
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 50
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 2
+            },
+            {
+              "type": "SHOTS",
+              "subtype": "",
+              "value": 5
+            },
+            {
+              "type": "NO_DISTANCE_PENALTY",
+              "subtype": "",
+              "value": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CATHL4L",
+      "name": "Gourmand",
+      "entries": [
+        {
+          "bonus": {
+            "type": "PRIMARY_SKILL",
+            "subtype": "attack"
+          },
+          "values": [
+            1,
+            2,
+            2,
+            3,
+            4,
+            5,
+            6,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "bonus": {
+            "type": "PRIMARY_SKILL",
+            "subtype": "defence"
+          },
+          "values": [
+            1,
+            2,
+            2,
+            3,
+            4,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "bonus": {
+            "type": "CREATURE_DAMAGE",
+            "subtype": "creatureDamageMax"
+          },
+          "values": [
+            0,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            4,
+            4,
+            5
+          ]
+        },
+        {
+          "bonus": {
+            "type": "CREATURE_DAMAGE",
+            "subtype": "creatureDamageMin"
+          },
+          "values": [
+            0,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "bonus": {
+            "valueType": "PERCENT_TO_BASE",
+            "type": "STACK_HEALTH"
+          },
+          "values": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30,
+            35,
+            40,
+            45,
+            50
+          ]
+        },
+        {
+          "bonus": {
+            "type": "STACKS_SPEED"
+          },
+          "values": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            3
+          ]
+        }
+      ],
+      "ranks": [
+        {
+          "rank": 0,
+          "attack": 10,
+          "defense": 12,
+          "minDamage": 6,
+          "maxDamage": 8,
+          "speed": 9,
+          "nominalHPBeforeRounding": 45.0,
+          "experienceBonuses": []
+        },
+        {
+          "rank": 1,
+          "attack": 11,
+          "defense": 13,
+          "minDamage": 6,
+          "maxDamage": 8,
+          "speed": 9,
+          "nominalHPBeforeRounding": 47.25,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 1
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "attack": 12,
+          "defense": 14,
+          "minDamage": 7,
+          "maxDamage": 9,
+          "speed": 9,
+          "nominalHPBeforeRounding": 49.5,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 2
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 10
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "attack": 12,
+          "defense": 14,
+          "minDamage": 7,
+          "maxDamage": 9,
+          "speed": 9,
+          "nominalHPBeforeRounding": 51.75,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 2
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 15
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "attack": 13,
+          "defense": 15,
+          "minDamage": 8,
+          "maxDamage": 10,
+          "speed": 10,
+          "nominalHPBeforeRounding": 54.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 3
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 2
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 20
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "attack": 14,
+          "defense": 16,
+          "minDamage": 8,
+          "maxDamage": 10,
+          "speed": 10,
+          "nominalHPBeforeRounding": 56.25,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 4
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 2
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 25
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "attack": 15,
+          "defense": 16,
+          "minDamage": 9,
+          "maxDamage": 11,
+          "speed": 10,
+          "nominalHPBeforeRounding": 58.5,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 5
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 3
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 30
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "attack": 16,
+          "defense": 17,
+          "minDamage": 9,
+          "maxDamage": 11,
+          "speed": 11,
+          "nominalHPBeforeRounding": 60.75,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 6
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 5
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 3
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 35
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "attack": 16,
+          "defense": 18,
+          "minDamage": 10,
+          "maxDamage": 12,
+          "speed": 11,
+          "nominalHPBeforeRounding": 63.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 6
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 6
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 4
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 40
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "attack": 17,
+          "defense": 19,
+          "minDamage": 10,
+          "maxDamage": 12,
+          "speed": 11,
+          "nominalHPBeforeRounding": 65.25,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 7
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 7
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 4
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 45
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "attack": 18,
+          "defense": 20,
+          "minDamage": 10,
+          "maxDamage": 13,
+          "speed": 12,
+          "nominalHPBeforeRounding": 67.5,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 8
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 8
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 5
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 4
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 50
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CATHL4U",
+      "name": "Glutton",
+      "entries": [
+        {
+          "bonus": {
+            "type": "PRIMARY_SKILL",
+            "subtype": "attack"
+          },
+          "values": [
+            1,
+            2,
+            2,
+            3,
+            4,
+            5,
+            6,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "bonus": {
+            "type": "PRIMARY_SKILL",
+            "subtype": "defence"
+          },
+          "values": [
+            1,
+            2,
+            2,
+            3,
+            4,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "bonus": {
+            "type": "CREATURE_DAMAGE",
+            "subtype": "creatureDamageMax"
+          },
+          "values": [
+            0,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            4,
+            4,
+            5
+          ]
+        },
+        {
+          "bonus": {
+            "type": "CREATURE_DAMAGE",
+            "subtype": "creatureDamageMin"
+          },
+          "values": [
+            0,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "bonus": {
+            "valueType": "PERCENT_TO_BASE",
+            "type": "STACK_HEALTH"
+          },
+          "values": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30,
+            35,
+            40,
+            45,
+            50
+          ]
+        },
+        {
+          "bonus": {
+            "type": "STACKS_SPEED"
+          },
+          "values": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            3
+          ]
+        }
+      ],
+      "ranks": [
+        {
+          "rank": 0,
+          "attack": 12,
+          "defense": 12,
+          "minDamage": 7,
+          "maxDamage": 9,
+          "speed": 11,
+          "nominalHPBeforeRounding": 45.0,
+          "experienceBonuses": []
+        },
+        {
+          "rank": 1,
+          "attack": 13,
+          "defense": 13,
+          "minDamage": 7,
+          "maxDamage": 9,
+          "speed": 11,
+          "nominalHPBeforeRounding": 47.25,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 1
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "attack": 14,
+          "defense": 14,
+          "minDamage": 8,
+          "maxDamage": 10,
+          "speed": 11,
+          "nominalHPBeforeRounding": 49.5,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 2
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 10
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "attack": 14,
+          "defense": 14,
+          "minDamage": 8,
+          "maxDamage": 10,
+          "speed": 11,
+          "nominalHPBeforeRounding": 51.75,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 2
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 15
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "attack": 15,
+          "defense": 15,
+          "minDamage": 9,
+          "maxDamage": 11,
+          "speed": 12,
+          "nominalHPBeforeRounding": 54.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 3
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 2
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 20
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "attack": 16,
+          "defense": 16,
+          "minDamage": 9,
+          "maxDamage": 11,
+          "speed": 12,
+          "nominalHPBeforeRounding": 56.25,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 4
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 2
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 25
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "attack": 17,
+          "defense": 16,
+          "minDamage": 10,
+          "maxDamage": 12,
+          "speed": 13,
+          "nominalHPBeforeRounding": 58.5,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 5
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 3
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 30
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "attack": 18,
+          "defense": 17,
+          "minDamage": 10,
+          "maxDamage": 12,
+          "speed": 13,
+          "nominalHPBeforeRounding": 60.75,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 6
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 5
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 3
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 35
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "attack": 18,
+          "defense": 18,
+          "minDamage": 11,
+          "maxDamage": 13,
+          "speed": 13,
+          "nominalHPBeforeRounding": 63.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 6
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 6
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 4
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 40
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "attack": 19,
+          "defense": 19,
+          "minDamage": 11,
+          "maxDamage": 13,
+          "speed": 13,
+          "nominalHPBeforeRounding": 65.25,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 7
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 7
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 4
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 45
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "attack": 20,
+          "defense": 20,
+          "minDamage": 11,
+          "maxDamage": 14,
+          "speed": 14,
+          "nominalHPBeforeRounding": 67.5,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 8
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 8
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 5
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 4
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 50
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CATHL5L",
+      "name": "Sexton",
+      "entries": [
+        {
+          "bonus": {
+            "type": "PRIMARY_SKILL",
+            "subtype": "attack"
+          },
+          "values": [
+            1,
+            1,
+            2,
+            3,
+            4,
+            5,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "bonus": {
+            "type": "PRIMARY_SKILL",
+            "subtype": "defence"
+          },
+          "values": [
+            1,
+            2,
+            3,
+            3,
+            4,
+            4,
+            6,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "bonus": {
+            "subtype": "creatureDamageMax",
+            "type": "CREATURE_DAMAGE"
+          },
+          "values": [
+            1,
+            2,
+            2,
+            3,
+            4,
+            4,
+            5,
+            6,
+            7,
+            7
+          ]
+        },
+        {
+          "bonus": {
+            "subtype": "creatureDamageMin",
+            "type": "CREATURE_DAMAGE"
+          },
+          "values": [
+            0,
+            1,
+            2,
+            3,
+            3,
+            4,
+            5,
+            6,
+            6,
+            7
+          ]
+        },
+        {
+          "bonus": {
+            "type": "STACKS_SPEED"
+          },
+          "values": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "bonus": {
+            "valueType": "PERCENT_TO_BASE",
+            "type": "STACK_HEALTH"
+          },
+          "values": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30,
+            35,
+            40,
+            45,
+            50
+          ]
+        },
+        {
+          "bonus": {
+            "type": "MIND_IMMUNITY"
+          },
+          "values": [
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "bonus": {
+            "type": "HP_REGENERATION"
+          },
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            50,
+            50,
+            50,
+            50,
+            50,
+            50
+          ]
+        },
+        {
+          "bonus": {
+            "type": "SPELL_DAMAGE_REDUCTION",
+            "subtype": "any"
+          },
+          "values": [
+            3,
+            6,
+            9,
+            12,
+            15,
+            21,
+            24,
+            27,
+            30,
+            33
+          ]
+        }
+      ],
+      "ranks": [
+        {
+          "rank": 0,
+          "attack": 10,
+          "defense": 10,
+          "minDamage": 9,
+          "maxDamage": 11,
+          "speed": 6,
+          "nominalHPBeforeRounding": 40.0,
+          "experienceBonuses": []
+        },
+        {
+          "rank": 1,
+          "attack": 11,
+          "defense": 11,
+          "minDamage": 9,
+          "maxDamage": 12,
+          "speed": 6,
+          "nominalHPBeforeRounding": 42.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 1
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 5
+            },
+            {
+              "type": "SPELL_DAMAGE_REDUCTION",
+              "subtype": "any",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "attack": 11,
+          "defense": 12,
+          "minDamage": 10,
+          "maxDamage": 13,
+          "speed": 6,
+          "nominalHPBeforeRounding": 44.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 1
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 10
+            },
+            {
+              "type": "SPELL_DAMAGE_REDUCTION",
+              "subtype": "any",
+              "value": 6
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "attack": 12,
+          "defense": 13,
+          "minDamage": 11,
+          "maxDamage": 13,
+          "speed": 6,
+          "nominalHPBeforeRounding": 46.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 2
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 2
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 15
+            },
+            {
+              "type": "MIND_IMMUNITY",
+              "subtype": "",
+              "value": true
+            },
+            {
+              "type": "SPELL_DAMAGE_REDUCTION",
+              "subtype": "any",
+              "value": 9
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "attack": 13,
+          "defense": 13,
+          "minDamage": 12,
+          "maxDamage": 14,
+          "speed": 7,
+          "nominalHPBeforeRounding": 48.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 3
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 3
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 20
+            },
+            {
+              "type": "MIND_IMMUNITY",
+              "subtype": "",
+              "value": true
+            },
+            {
+              "type": "SPELL_DAMAGE_REDUCTION",
+              "subtype": "any",
+              "value": 12
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "attack": 14,
+          "defense": 14,
+          "minDamage": 12,
+          "maxDamage": 15,
+          "speed": 7,
+          "nominalHPBeforeRounding": 50.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 4
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 3
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 25
+            },
+            {
+              "type": "MIND_IMMUNITY",
+              "subtype": "",
+              "value": true
+            },
+            {
+              "type": "HP_REGENERATION",
+              "subtype": "",
+              "value": 50
+            },
+            {
+              "type": "SPELL_DAMAGE_REDUCTION",
+              "subtype": "any",
+              "value": 15
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "attack": 15,
+          "defense": 14,
+          "minDamage": 13,
+          "maxDamage": 15,
+          "speed": 7,
+          "nominalHPBeforeRounding": 52.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 5
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 4
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 30
+            },
+            {
+              "type": "MIND_IMMUNITY",
+              "subtype": "",
+              "value": true
+            },
+            {
+              "type": "HP_REGENERATION",
+              "subtype": "",
+              "value": 50
+            },
+            {
+              "type": "SPELL_DAMAGE_REDUCTION",
+              "subtype": "any",
+              "value": 21
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "attack": 15,
+          "defense": 16,
+          "minDamage": 14,
+          "maxDamage": 16,
+          "speed": 7,
+          "nominalHPBeforeRounding": 54.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 5
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 6
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 5
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 5
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 35
+            },
+            {
+              "type": "MIND_IMMUNITY",
+              "subtype": "",
+              "value": true
+            },
+            {
+              "type": "HP_REGENERATION",
+              "subtype": "",
+              "value": 50
+            },
+            {
+              "type": "SPELL_DAMAGE_REDUCTION",
+              "subtype": "any",
+              "value": 24
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "attack": 16,
+          "defense": 16,
+          "minDamage": 15,
+          "maxDamage": 17,
+          "speed": 7,
+          "nominalHPBeforeRounding": 56.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 6
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 6
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 6
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 6
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 40
+            },
+            {
+              "type": "MIND_IMMUNITY",
+              "subtype": "",
+              "value": true
+            },
+            {
+              "type": "HP_REGENERATION",
+              "subtype": "",
+              "value": 50
+            },
+            {
+              "type": "SPELL_DAMAGE_REDUCTION",
+              "subtype": "any",
+              "value": 27
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "attack": 17,
+          "defense": 17,
+          "minDamage": 15,
+          "maxDamage": 18,
+          "speed": 7,
+          "nominalHPBeforeRounding": 58.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 7
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 7
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 7
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 6
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 45
+            },
+            {
+              "type": "MIND_IMMUNITY",
+              "subtype": "",
+              "value": true
+            },
+            {
+              "type": "HP_REGENERATION",
+              "subtype": "",
+              "value": 50
+            },
+            {
+              "type": "SPELL_DAMAGE_REDUCTION",
+              "subtype": "any",
+              "value": 30
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "attack": 18,
+          "defense": 18,
+          "minDamage": 16,
+          "maxDamage": 18,
+          "speed": 7,
+          "nominalHPBeforeRounding": 60.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 8
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 8
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 7
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 7
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 50
+            },
+            {
+              "type": "MIND_IMMUNITY",
+              "subtype": "",
+              "value": true
+            },
+            {
+              "type": "HP_REGENERATION",
+              "subtype": "",
+              "value": 50
+            },
+            {
+              "type": "SPELL_DAMAGE_REDUCTION",
+              "subtype": "any",
+              "value": 33
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CATHL5U",
+      "name": "Cantor",
+      "entries": [
+        {
+          "bonus": {
+            "type": "PRIMARY_SKILL",
+            "subtype": "attack"
+          },
+          "values": [
+            1,
+            1,
+            2,
+            3,
+            4,
+            5,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "bonus": {
+            "type": "PRIMARY_SKILL",
+            "subtype": "defence"
+          },
+          "values": [
+            1,
+            2,
+            3,
+            3,
+            4,
+            4,
+            6,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "bonus": {
+            "subtype": "creatureDamageMax",
+            "type": "CREATURE_DAMAGE"
+          },
+          "values": [
+            1,
+            2,
+            2,
+            3,
+            4,
+            4,
+            5,
+            6,
+            7,
+            7
+          ]
+        },
+        {
+          "bonus": {
+            "subtype": "creatureDamageMin",
+            "type": "CREATURE_DAMAGE"
+          },
+          "values": [
+            0,
+            1,
+            2,
+            3,
+            3,
+            4,
+            5,
+            6,
+            6,
+            7
+          ]
+        },
+        {
+          "bonus": {
+            "type": "STACKS_SPEED"
+          },
+          "values": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "bonus": {
+            "valueType": "PERCENT_TO_BASE",
+            "type": "STACK_HEALTH"
+          },
+          "values": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30,
+            35,
+            40,
+            45,
+            50
+          ]
+        },
+        {
+          "bonus": {
+            "type": "HP_REGENERATION"
+          },
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            50,
+            50,
+            50,
+            50,
+            50,
+            50
+          ]
+        },
+        {
+          "bonus": {
+            "type": "SPELL_DAMAGE_REDUCTION",
+            "subtype": "any"
+          },
+          "values": [
+            3,
+            6,
+            9,
+            12,
+            15,
+            21,
+            24,
+            27,
+            30,
+            33
+          ]
+        }
+      ],
+      "ranks": [
+        {
+          "rank": 0,
+          "attack": 12,
+          "defense": 10,
+          "minDamage": 11,
+          "maxDamage": 11,
+          "speed": 6,
+          "nominalHPBeforeRounding": 40.0,
+          "experienceBonuses": []
+        },
+        {
+          "rank": 1,
+          "attack": 13,
+          "defense": 11,
+          "minDamage": 11,
+          "maxDamage": 12,
+          "speed": 6,
+          "nominalHPBeforeRounding": 42.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 1
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 5
+            },
+            {
+              "type": "SPELL_DAMAGE_REDUCTION",
+              "subtype": "any",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "attack": 13,
+          "defense": 12,
+          "minDamage": 12,
+          "maxDamage": 13,
+          "speed": 6,
+          "nominalHPBeforeRounding": 44.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 1
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 10
+            },
+            {
+              "type": "SPELL_DAMAGE_REDUCTION",
+              "subtype": "any",
+              "value": 6
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "attack": 14,
+          "defense": 13,
+          "minDamage": 13,
+          "maxDamage": 13,
+          "speed": 6,
+          "nominalHPBeforeRounding": 46.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 2
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 2
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 15
+            },
+            {
+              "type": "SPELL_DAMAGE_REDUCTION",
+              "subtype": "any",
+              "value": 9
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "attack": 15,
+          "defense": 13,
+          "minDamage": 14,
+          "maxDamage": 14,
+          "speed": 7,
+          "nominalHPBeforeRounding": 48.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 3
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 3
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 20
+            },
+            {
+              "type": "SPELL_DAMAGE_REDUCTION",
+              "subtype": "any",
+              "value": 12
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "attack": 16,
+          "defense": 14,
+          "minDamage": 14,
+          "maxDamage": 15,
+          "speed": 7,
+          "nominalHPBeforeRounding": 50.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 4
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 3
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 25
+            },
+            {
+              "type": "HP_REGENERATION",
+              "subtype": "",
+              "value": 50
+            },
+            {
+              "type": "SPELL_DAMAGE_REDUCTION",
+              "subtype": "any",
+              "value": 15
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "attack": 17,
+          "defense": 14,
+          "minDamage": 15,
+          "maxDamage": 15,
+          "speed": 7,
+          "nominalHPBeforeRounding": 52.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 5
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 4
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 30
+            },
+            {
+              "type": "HP_REGENERATION",
+              "subtype": "",
+              "value": 50
+            },
+            {
+              "type": "SPELL_DAMAGE_REDUCTION",
+              "subtype": "any",
+              "value": 21
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "attack": 17,
+          "defense": 16,
+          "minDamage": 16,
+          "maxDamage": 16,
+          "speed": 7,
+          "nominalHPBeforeRounding": 54.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 5
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 6
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 5
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 5
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 35
+            },
+            {
+              "type": "HP_REGENERATION",
+              "subtype": "",
+              "value": 50
+            },
+            {
+              "type": "SPELL_DAMAGE_REDUCTION",
+              "subtype": "any",
+              "value": 24
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "attack": 18,
+          "defense": 16,
+          "minDamage": 17,
+          "maxDamage": 17,
+          "speed": 7,
+          "nominalHPBeforeRounding": 56.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 6
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 6
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 6
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 6
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 40
+            },
+            {
+              "type": "HP_REGENERATION",
+              "subtype": "",
+              "value": 50
+            },
+            {
+              "type": "SPELL_DAMAGE_REDUCTION",
+              "subtype": "any",
+              "value": 27
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "attack": 19,
+          "defense": 17,
+          "minDamage": 17,
+          "maxDamage": 18,
+          "speed": 7,
+          "nominalHPBeforeRounding": 58.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 7
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 7
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 7
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 6
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 45
+            },
+            {
+              "type": "HP_REGENERATION",
+              "subtype": "",
+              "value": 50
+            },
+            {
+              "type": "SPELL_DAMAGE_REDUCTION",
+              "subtype": "any",
+              "value": 30
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "attack": 20,
+          "defense": 18,
+          "minDamage": 18,
+          "maxDamage": 18,
+          "speed": 7,
+          "nominalHPBeforeRounding": 60.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 8
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 8
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 7
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 7
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 50
+            },
+            {
+              "type": "HP_REGENERATION",
+              "subtype": "",
+              "value": 50
+            },
+            {
+              "type": "SPELL_DAMAGE_REDUCTION",
+              "subtype": "any",
+              "value": 33
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CATHL6L",
+      "name": "Templar",
+      "entries": [
+        {
+          "bonus": {
+            "type": "PRIMARY_SKILL",
+            "subtype": "attack"
+          },
+          "values": [
+            1,
+            2,
+            3,
+            4,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "bonus": {
+            "type": "PRIMARY_SKILL",
+            "subtype": "defence"
+          },
+          "values": [
+            1,
+            2,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "bonus": {
+            "type": "CREATURE_DAMAGE",
+            "subtype": "creatureDamageMax"
+          },
+          "values": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            8,
+            9
+          ]
+        },
+        {
+          "bonus": {
+            "type": "CREATURE_DAMAGE",
+            "subtype": "creatureDamageMin"
+          },
+          "values": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "bonus": {
+            "valueType": "PERCENT_TO_BASE",
+            "type": "STACK_HEALTH"
+          },
+          "values": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30,
+            35,
+            40,
+            45,
+            50
+          ]
+        },
+        {
+          "bonus": {
+            "type": "BATTLE_EVENT_TRIGGER",
+            "subtype": "enchanted",
+            "stacking": "cathedral-templar-prayer",
+            "addInfo": {
+              "spell": "core:prayer"
+            }
+          },
+          "values": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "bonus": {
+            "type": "FEARFUL",
+            "valueType": "AT_MOST",
+            "val": 0
+          },
+          "values": [
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "bonus": {
+            "type": "STACKS_SPEED"
+          },
+          "values": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "ranks": [
+        {
+          "rank": 0,
+          "attack": 16,
+          "defense": 20,
+          "minDamage": 15,
+          "maxDamage": 25,
+          "speed": 6,
+          "nominalHPBeforeRounding": 70.0,
+          "experienceBonuses": []
+        },
+        {
+          "rank": 1,
+          "attack": 17,
+          "defense": 21,
+          "minDamage": 15,
+          "maxDamage": 26,
+          "speed": 6,
+          "nominalHPBeforeRounding": 73.5,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 1
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 5
+            },
+            {
+              "type": "ENCHANTED_SEMANTIC",
+              "subtype": "prayer",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "attack": 18,
+          "defense": 22,
+          "minDamage": 16,
+          "maxDamage": 27,
+          "speed": 6,
+          "nominalHPBeforeRounding": 77.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 2
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 10
+            },
+            {
+              "type": "ENCHANTED_SEMANTIC",
+              "subtype": "prayer",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "attack": 19,
+          "defense": 22,
+          "minDamage": 17,
+          "maxDamage": 28,
+          "speed": 6,
+          "nominalHPBeforeRounding": 80.5,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 3
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 2
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 15
+            },
+            {
+              "type": "ENCHANTED_SEMANTIC",
+              "subtype": "prayer",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "attack": 20,
+          "defense": 23,
+          "minDamage": 18,
+          "maxDamage": 29,
+          "speed": 7,
+          "nominalHPBeforeRounding": 84.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 4
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 3
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 20
+            },
+            {
+              "type": "ENCHANTED_SEMANTIC",
+              "subtype": "prayer",
+              "value": 2
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "attack": 20,
+          "defense": 24,
+          "minDamage": 19,
+          "maxDamage": 30,
+          "speed": 7,
+          "nominalHPBeforeRounding": 87.5,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 4
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 5
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 4
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 25
+            },
+            {
+              "type": "ENCHANTED_SEMANTIC",
+              "subtype": "prayer",
+              "value": 2
+            },
+            {
+              "type": "FEARLESS",
+              "subtype": "",
+              "value": true
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "attack": 21,
+          "defense": 25,
+          "minDamage": 20,
+          "maxDamage": 31,
+          "speed": 7,
+          "nominalHPBeforeRounding": 91.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 5
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 5
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 6
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 5
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 30
+            },
+            {
+              "type": "ENCHANTED_SEMANTIC",
+              "subtype": "prayer",
+              "value": 2
+            },
+            {
+              "type": "FEARLESS",
+              "subtype": "",
+              "value": true
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "attack": 22,
+          "defense": 26,
+          "minDamage": 20,
+          "maxDamage": 32,
+          "speed": 7,
+          "nominalHPBeforeRounding": 94.5,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 6
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 6
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 7
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 5
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 35
+            },
+            {
+              "type": "ENCHANTED_SEMANTIC",
+              "subtype": "prayer",
+              "value": 2
+            },
+            {
+              "type": "FEARLESS",
+              "subtype": "",
+              "value": true
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "attack": 23,
+          "defense": 27,
+          "minDamage": 21,
+          "maxDamage": 33,
+          "speed": 7,
+          "nominalHPBeforeRounding": 98.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 7
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 7
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 8
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 6
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 40
+            },
+            {
+              "type": "ENCHANTED_SEMANTIC",
+              "subtype": "prayer",
+              "value": 3
+            },
+            {
+              "type": "FEARLESS",
+              "subtype": "",
+              "value": true
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "attack": 24,
+          "defense": 28,
+          "minDamage": 22,
+          "maxDamage": 33,
+          "speed": 7,
+          "nominalHPBeforeRounding": 101.5,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 8
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 8
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 8
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 7
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 45
+            },
+            {
+              "type": "ENCHANTED_SEMANTIC",
+              "subtype": "prayer",
+              "value": 3
+            },
+            {
+              "type": "FEARLESS",
+              "subtype": "",
+              "value": true
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "attack": 25,
+          "defense": 29,
+          "minDamage": 23,
+          "maxDamage": 34,
+          "speed": 8,
+          "nominalHPBeforeRounding": 105.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 9
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 9
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 9
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 8
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 50
+            },
+            {
+              "type": "ENCHANTED_SEMANTIC",
+              "subtype": "prayer",
+              "value": 3
+            },
+            {
+              "type": "FEARLESS",
+              "subtype": "",
+              "value": true
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CATHL6U",
+      "name": "Dark Templar",
+      "entries": [
+        {
+          "bonus": {
+            "type": "PRIMARY_SKILL",
+            "subtype": "attack"
+          },
+          "values": [
+            1,
+            2,
+            3,
+            4,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "bonus": {
+            "type": "PRIMARY_SKILL",
+            "subtype": "defence"
+          },
+          "values": [
+            1,
+            2,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "bonus": {
+            "type": "CREATURE_DAMAGE",
+            "subtype": "creatureDamageMax"
+          },
+          "values": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            8,
+            9
+          ]
+        },
+        {
+          "bonus": {
+            "type": "CREATURE_DAMAGE",
+            "subtype": "creatureDamageMin"
+          },
+          "values": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "bonus": {
+            "valueType": "PERCENT_TO_BASE",
+            "type": "STACK_HEALTH"
+          },
+          "values": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30,
+            35,
+            40,
+            45,
+            50
+          ]
+        },
+        {
+          "bonus": {
+            "type": "BATTLE_EVENT_TRIGGER",
+            "subtype": "enchanted",
+            "addInfo": {
+              "spell": "core:bless"
+            }
+          },
+          "values": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "bonus": {
+            "type": "FEARFUL",
+            "valueType": "AT_MOST",
+            "val": 0
+          },
+          "values": [
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "bonus": {
+            "type": "STACKS_SPEED"
+          },
+          "values": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "ranks": [
+        {
+          "rank": 0,
+          "attack": 18,
+          "defense": 22,
+          "minDamage": 15,
+          "maxDamage": 30,
+          "speed": 7,
+          "nominalHPBeforeRounding": 80.0,
+          "experienceBonuses": []
+        },
+        {
+          "rank": 1,
+          "attack": 19,
+          "defense": 23,
+          "minDamage": 15,
+          "maxDamage": 31,
+          "speed": 7,
+          "nominalHPBeforeRounding": 84.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 1
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "attack": 20,
+          "defense": 24,
+          "minDamage": 16,
+          "maxDamage": 32,
+          "speed": 7,
+          "nominalHPBeforeRounding": 88.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 2
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 10
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "attack": 21,
+          "defense": 24,
+          "minDamage": 17,
+          "maxDamage": 33,
+          "speed": 7,
+          "nominalHPBeforeRounding": 92.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 3
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 2
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 15
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "attack": 22,
+          "defense": 25,
+          "minDamage": 18,
+          "maxDamage": 34,
+          "speed": 8,
+          "nominalHPBeforeRounding": 96.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 4
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 3
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 20
+            },
+            {
+              "type": "ENCHANTED_SEMANTIC",
+              "subtype": "bless",
+              "value": 1
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "attack": 22,
+          "defense": 26,
+          "minDamage": 19,
+          "maxDamage": 35,
+          "speed": 8,
+          "nominalHPBeforeRounding": 100.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 4
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 5
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 4
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 25
+            },
+            {
+              "type": "ENCHANTED_SEMANTIC",
+              "subtype": "bless",
+              "value": 1
+            },
+            {
+              "type": "FEARLESS",
+              "subtype": "",
+              "value": true
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "attack": 23,
+          "defense": 27,
+          "minDamage": 20,
+          "maxDamage": 36,
+          "speed": 8,
+          "nominalHPBeforeRounding": 104.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 5
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 5
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 6
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 5
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 30
+            },
+            {
+              "type": "ENCHANTED_SEMANTIC",
+              "subtype": "bless",
+              "value": 2
+            },
+            {
+              "type": "FEARLESS",
+              "subtype": "",
+              "value": true
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "attack": 24,
+          "defense": 28,
+          "minDamage": 20,
+          "maxDamage": 37,
+          "speed": 8,
+          "nominalHPBeforeRounding": 108.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 6
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 6
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 7
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 5
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 35
+            },
+            {
+              "type": "ENCHANTED_SEMANTIC",
+              "subtype": "bless",
+              "value": 2
+            },
+            {
+              "type": "FEARLESS",
+              "subtype": "",
+              "value": true
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "attack": 25,
+          "defense": 29,
+          "minDamage": 21,
+          "maxDamage": 38,
+          "speed": 8,
+          "nominalHPBeforeRounding": 112.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 7
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 7
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 8
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 6
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 40
+            },
+            {
+              "type": "ENCHANTED_SEMANTIC",
+              "subtype": "bless",
+              "value": 3
+            },
+            {
+              "type": "FEARLESS",
+              "subtype": "",
+              "value": true
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "attack": 26,
+          "defense": 30,
+          "minDamage": 22,
+          "maxDamage": 38,
+          "speed": 8,
+          "nominalHPBeforeRounding": 116.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 8
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 8
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 8
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 7
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 45
+            },
+            {
+              "type": "ENCHANTED_SEMANTIC",
+              "subtype": "bless",
+              "value": 3
+            },
+            {
+              "type": "FEARLESS",
+              "subtype": "",
+              "value": true
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "attack": 27,
+          "defense": 31,
+          "minDamage": 23,
+          "maxDamage": 39,
+          "speed": 9,
+          "nominalHPBeforeRounding": 120.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 9
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 9
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 9
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 8
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 50
+            },
+            {
+              "type": "ENCHANTED_SEMANTIC",
+              "subtype": "bless",
+              "value": 3
+            },
+            {
+              "type": "FEARLESS",
+              "subtype": "",
+              "value": true
+            },
+            {
+              "type": "STACKS_SPEED",
+              "subtype": "",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CATHL7L",
+      "name": "Punisher",
+      "entries": [
+        {
+          "bonus": {
+            "type": "PRIMARY_SKILL",
+            "subtype": "attack"
+          },
+          "values": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "bonus": {
+            "type": "PRIMARY_SKILL",
+            "subtype": "defence"
+          },
+          "values": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "bonus": {
+            "type": "CREATURE_DAMAGE",
+            "subtype": "creatureDamageBoth"
+          },
+          "values": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "bonus": {
+            "valueType": "PERCENT_TO_BASE",
+            "type": "STACK_HEALTH"
+          },
+          "values": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30,
+            35,
+            40,
+            45,
+            50
+          ]
+        }
+      ],
+      "ranks": [
+        {
+          "rank": 0,
+          "attack": 20,
+          "defense": 15,
+          "minDamage": 35,
+          "maxDamage": 55,
+          "speed": 14,
+          "nominalHPBeforeRounding": 150.0,
+          "experienceBonuses": []
+        },
+        {
+          "rank": 1,
+          "attack": 21,
+          "defense": 16,
+          "minDamage": 36,
+          "maxDamage": 56,
+          "speed": 14,
+          "nominalHPBeforeRounding": 157.5,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 1
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "attack": 22,
+          "defense": 17,
+          "minDamage": 37,
+          "maxDamage": 57,
+          "speed": 14,
+          "nominalHPBeforeRounding": 165.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 2
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 2
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 10
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "attack": 23,
+          "defense": 18,
+          "minDamage": 38,
+          "maxDamage": 58,
+          "speed": 14,
+          "nominalHPBeforeRounding": 172.5,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 3
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 3
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 15
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "attack": 24,
+          "defense": 19,
+          "minDamage": 39,
+          "maxDamage": 59,
+          "speed": 14,
+          "nominalHPBeforeRounding": 180.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 4
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 4
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 20
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "attack": 25,
+          "defense": 20,
+          "minDamage": 40,
+          "maxDamage": 60,
+          "speed": 14,
+          "nominalHPBeforeRounding": 187.5,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 5
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 5
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 5
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 5
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 25
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "attack": 26,
+          "defense": 21,
+          "minDamage": 41,
+          "maxDamage": 61,
+          "speed": 14,
+          "nominalHPBeforeRounding": 195.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 6
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 6
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 6
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 6
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 30
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "attack": 27,
+          "defense": 22,
+          "minDamage": 42,
+          "maxDamage": 62,
+          "speed": 14,
+          "nominalHPBeforeRounding": 202.5,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 7
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 7
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 7
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 7
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 35
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "attack": 28,
+          "defense": 23,
+          "minDamage": 43,
+          "maxDamage": 63,
+          "speed": 14,
+          "nominalHPBeforeRounding": 210.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 8
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 8
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 8
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 8
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "attack": 29,
+          "defense": 24,
+          "minDamage": 44,
+          "maxDamage": 64,
+          "speed": 14,
+          "nominalHPBeforeRounding": 217.5,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 9
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 9
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 9
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 9
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 45
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "attack": 30,
+          "defense": 25,
+          "minDamage": 45,
+          "maxDamage": 65,
+          "speed": 14,
+          "nominalHPBeforeRounding": 225.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 10
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 10
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 10
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 10
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CATHL7U",
+      "name": "Chastener",
+      "entries": [
+        {
+          "bonus": {
+            "type": "PRIMARY_SKILL",
+            "subtype": "attack"
+          },
+          "values": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "bonus": {
+            "type": "PRIMARY_SKILL",
+            "subtype": "defence"
+          },
+          "values": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "bonus": {
+            "type": "CREATURE_DAMAGE",
+            "subtype": "creatureDamageBoth"
+          },
+          "values": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "bonus": {
+            "valueType": "PERCENT_TO_BASE",
+            "type": "STACK_HEALTH"
+          },
+          "values": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30,
+            35,
+            40,
+            45,
+            50
+          ]
+        }
+      ],
+      "ranks": [
+        {
+          "rank": 0,
+          "attack": 30,
+          "defense": 20,
+          "minDamage": 45,
+          "maxDamage": 55,
+          "speed": 20,
+          "nominalHPBeforeRounding": 200.0,
+          "experienceBonuses": []
+        },
+        {
+          "rank": 1,
+          "attack": 31,
+          "defense": 21,
+          "minDamage": 46,
+          "maxDamage": 56,
+          "speed": 20,
+          "nominalHPBeforeRounding": 210.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 1
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 1
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 1
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "attack": 32,
+          "defense": 22,
+          "minDamage": 47,
+          "maxDamage": 57,
+          "speed": 20,
+          "nominalHPBeforeRounding": 220.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 2
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 2
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 2
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 10
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "attack": 33,
+          "defense": 23,
+          "minDamage": 48,
+          "maxDamage": 58,
+          "speed": 20,
+          "nominalHPBeforeRounding": 230.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 3
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 3
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 3
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 15
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "attack": 34,
+          "defense": 24,
+          "minDamage": 49,
+          "maxDamage": 59,
+          "speed": 20,
+          "nominalHPBeforeRounding": 240.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 4
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 4
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 4
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 20
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "attack": 35,
+          "defense": 25,
+          "minDamage": 50,
+          "maxDamage": 60,
+          "speed": 20,
+          "nominalHPBeforeRounding": 250.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 5
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 5
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 5
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 5
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 25
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "attack": 36,
+          "defense": 26,
+          "minDamage": 51,
+          "maxDamage": 61,
+          "speed": 20,
+          "nominalHPBeforeRounding": 260.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 6
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 6
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 6
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 6
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 30
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "attack": 37,
+          "defense": 27,
+          "minDamage": 52,
+          "maxDamage": 62,
+          "speed": 20,
+          "nominalHPBeforeRounding": 270.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 7
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 7
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 7
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 7
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 35
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "attack": 38,
+          "defense": 28,
+          "minDamage": 53,
+          "maxDamage": 63,
+          "speed": 20,
+          "nominalHPBeforeRounding": 280.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 8
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 8
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 8
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 8
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "attack": 39,
+          "defense": 29,
+          "minDamage": 54,
+          "maxDamage": 64,
+          "speed": 20,
+          "nominalHPBeforeRounding": 290.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 9
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 9
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 9
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 9
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 45
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "attack": 40,
+          "defense": 30,
+          "minDamage": 55,
+          "maxDamage": 65,
+          "speed": 20,
+          "nominalHPBeforeRounding": 300.0,
+          "experienceBonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "attack",
+              "value": 10
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "defence",
+              "value": 10
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMin",
+              "value": 10
+            },
+            {
+              "type": "CREATURE_DAMAGE",
+              "subtype": "creatureDamageMax",
+              "value": 10
+            },
+            {
+              "type": "STACK_HEALTH",
+              "subtype": "",
+              "value": 50
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "runtimeTested": false
+}

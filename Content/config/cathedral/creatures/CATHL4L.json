@@ -1,5 +1,6 @@
 {
 	"cthCouatl" : {
+		"description" : "{green|Gourmand}\n\n{gold|Special abilities: Flying; fearless; Disease.}\nA two-hex flyer with fear immunity and a 10% chance to inflict Disease after a melee attack.\n\n{gold|Stack Experience (if enabled)}\nAt rank 10: +8 Attack, +8 Defense, +4/+5 minimum/maximum damage, +50% base HP, +3 Speed.",
 		"name" : {
 			"plural" : "Gourmands",
 			"singular" : "Gourmand"
@@ -24,15 +25,15 @@
 		"speed" : 9,
 		"doubleWide" : true,
 		"fightValue" : 580,
-		"aiValue" : 668,
+		"aiValue" : 700,
 		"cost" : {
 			"gold" : 400
 		},
 		"graphics" : {
 			"animation" : "cathedral/creatures/battle/CATHL4L.def",
 			"map" : "cathedral/creatures/map/AVWCATH07.def",
-			"iconSmall" : "cathedral/creatures/iconsSmall/CRCT007S.bmp",
-			"iconLarge" : "cathedral/creatures/iconsBig/CRCT007.bmp",
+			"iconSmall" : "cathedral/creatures/iconsSmall/CRCT007S.png",
+			"iconLarge" : "cathedral/creatures/iconsBig/CRCT007.png",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
 				"walk" : 1,

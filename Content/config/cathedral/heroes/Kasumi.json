@@ -1,53 +1,51 @@
 {
-	"kasumi" : {
-		"class" : "redtemplar",
-		"female" : false,
-		"images" : {
-			"specialtySmall" : "cathedral/heroes/kasumi/spec-small.bmp",
-			"specialtyLarge" : "cathedral/heroes/kasumi/spec-large.bmp",
-			"large" : "cathedral/heroes/kasumi/portrait-large.bmp",
-			"small" : "cathedral/heroes/kasumi/portrait-small.bmp"
+	"kasumi": {
+		"class": "redtemplar",
+		"female": false,
+		"images": {
+			"specialtySmall": "cathedral/heroes/kasumi/spec-small.png",
+			"specialtyLarge": "cathedral/heroes/kasumi/spec-large.png",
+			"large": "cathedral/heroes/kasumi/portrait-large.png",
+			"small": "cathedral/heroes/kasumi/portrait-small.png"
 		},
-
-		"army" : [
+		"army": [
 			{
-				"creature" : "cthAttackDog",
-				"min" : 9,
-				"max" : 15
+				"creature": "cthAttackDog",
+				"min": 9,
+				"max": 15
 			},
 			{
-				"creature" : "cthSlayer",
-				"min" : 6,
-				"max" : 9
+				"creature": "cthSlayer",
+				"min": 6,
+				"max": 9
 			},
 			{
-				"creature" : "cthSlayer",
-				"min" : 6,
-				"max" : 7
+				"creature": "cthSlayer",
+				"min": 6,
+				"max": 7
 			}
 		],
-
-		"skills" : [
+		"skills": [
 			{
-				"level" : "basic",
-				"skill" : "logistics"
+				"level": "basic",
+				"skill": "logistics"
 			},
 			{
-				"level" : "basic",
-				"skill" : "pathfinding"
+				"level": "basic",
+				"skill": "pathfinding"
 			}
 		],
-		"texts" : {
-			"name" : "Caballero",
-			"biography" : "Caballero is a gnoll and used to be a guard who belonged to King Tarossik. After a failure assassination he was banished to a board village. In this place he experienced invasion of undead and suffered from plague and disaster. Now he becomes a member of church and starts a new life.",
-			"specialty" : {
-				"description" : "Increases Speed of any Slayers and Executioners by 1 and their Attack and defense skills by 5% for every 2 levels (rounded up).",
-				"tooltip" : "Creature Bonus: Slayers",
-				"name" : "Slayers"
+		"texts": {
+			"name": "Caballero",
+			"biography": "Caballero is a gnoll and used to be a guard who belonged to King Tarossik. After a failure assassination he was banished to a board village. In this place he experienced invasion of undead and suffered from plague and disaster. Now he becomes a member of church and starts a new life.",
+			"specialty": {
+				"description": "Increases the Speed of Slayers and Executioners by 1. Increases their base Attack and Defense by 5% for every 2 complete hero levels with standard game balance (the percentage follows the active game balance settings).",
+				"tooltip": "Creature Bonus: Slayers",
+				"name": "Slayers"
 			}
 		},
-		"specialty" : {
-			"creature" : "cthSlayer"
+		"specialty": {
+			"creature": "cthSlayer"
 		}
 	}
 }
