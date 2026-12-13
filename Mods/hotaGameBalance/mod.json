@@ -1,22 +1,22 @@
 {
-	"name": "HotA Game Balance Compatibility",
-	"description": "Adapts Cathedral creature and spell specialties to HotA Game Balance. Works with both modern and classic town artwork.",
-	"author": "Cathedral Legacy Collection maintainers",
-	"version": "1.0",
-	"modType": "Compatibility",
-	"compatibility": {
-		"min": "1.8.0"
+	"name" : "HotA Game Balance Compatibility",
+	"description" : "Adapts Cathedral creature and spell specialties to HotA Game Balance. Works with both modern and classic town artwork.",
+	"author" : "Cathedral Legacy Collection maintainers",
+	"version" : "1.0",
+	"modType" : "Compatibility",
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"depends": [
+	"depends" : [
 		"cathedral-town",
 		"hota.gamebalance.heroes"
 	],
-	"keepDisabled": true,
-	"heroes": [
+	"keepDisabled" : true,
+	"heroes" : [
 		"config/cathedralHotaBalance/heroSpecialties.json"
 	],
-	"english": {
-		"translations": [
+	"english" : {
+		"translations" : [
 			"translation/cathedralHotaBalanceEnglish.json"
 		]
 	}

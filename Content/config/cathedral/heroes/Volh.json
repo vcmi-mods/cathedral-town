@@ -1,54 +1,54 @@
 {
-	"volh": {
-		"class": "cthbishop",
-		"female": false,
-		"images": {
-			"specialtySmall": "cathedral/heroes/volh/spec-small.png",
-			"specialtyLarge": "cathedral/heroes/volh/spec-large.png",
-			"large": "cathedral/heroes/volh/portrait-large.png",
-			"small": "cathedral/heroes/volh/portrait-small.png"
+	"volh" : {
+		"class" : "cthbishop",
+		"female" : false,
+		"images" : {
+			"specialtySmall" : "cathedral/heroes/volh/spec-small.png",
+			"specialtyLarge" : "cathedral/heroes/volh/spec-large.png",
+			"large" : "cathedral/heroes/volh/portrait-large.png",
+			"small" : "cathedral/heroes/volh/portrait-small.png"
 		},
-		"army": [
+		"army" : [
 			{
-				"creature": "cthAttackDog",
-				"min": 9,
-				"max": 15
+				"creature" : "cthAttackDog",
+				"min" : 9,
+				"max" : 15
 			},
 			{
-				"creature": "cthSlayer",
-				"min": 6,
-				"max": 9
+				"creature" : "cthSlayer",
+				"min" : 6,
+				"max" : 9
 			},
 			{
-				"creature": "cthWitchHunter",
-				"min": 3,
-				"max": 6
+				"creature" : "cthWitchHunter",
+				"min" : 3,
+				"max" : 6
 			}
 		],
-		"skills": [
+		"skills" : [
 			{
-				"level": "basic",
-				"skill": "fireMagic"
+				"level" : "basic",
+				"skill" : "fireMagic"
 			},
 			{
-				"level": "basic",
-				"skill": "wisdom"
+				"level" : "basic",
+				"skill" : "wisdom"
 			}
 		],
-		"texts": {
-			"name": "Jean Cesar",
-			"biography": "Jean Cesar's best friend was dead in the disaster. It changed the heart for the man who used to be devoutness. After that, he has become increasingly insane and inaccessible. People said his intention of revenge has already destroys his remained benovolent.",
-			"specialty": {
-				"description": "Increases Fireball damage by 3% for every complete group of N hero levels, where N is the target creature’s level, with standard game balance.",
-				"tooltip": "Spell Bonus: Fireball",
-				"name": "Fireball"
+		"texts" : {
+			"name" : "Jean Cesar",
+			"biography" : "Jean Cesar's best friend was dead in the disaster. It changed the heart for the man who used to be devoutness. After that, he has become increasingly insane and inaccessible. People said his intention of revenge has already destroys his remained benovolent.",
+			"specialty" : {
+				"description" : "Increases Fireball damage by 3% for every complete group of N hero levels, where N is the target creature’s level, with standard game balance.",
+				"tooltip" : "Spell Bonus: Fireball",
+				"name" : "Fireball"
 			}
 		},
-		"spellbook": [
+		"spellbook" : [
 			"fireball"
 		],
-		"specialty": {
-			"spellScalingPercentage": "fireball"
+		"specialty" : {
+			"spellScalingPercentage" : "fireball"
 		}
 	}
 }

@@ -1,51 +1,51 @@
 {
-	"patricia": {
-		"class": "redtemplar",
-		"female": true,
-		"images": {
-			"specialtySmall": "cathedral/heroes/patricia/spec-small.png",
-			"specialtyLarge": "cathedral/heroes/patricia/spec-large.png",
-			"large": "cathedral/heroes/patricia/portrait-large.png",
-			"small": "cathedral/heroes/patricia/portrait-small.png"
+	"patricia" : {
+		"class" : "redtemplar",
+		"female" : true,
+		"images" : {
+			"specialtySmall" : "cathedral/heroes/patricia/spec-small.png",
+			"specialtyLarge" : "cathedral/heroes/patricia/spec-large.png",
+			"large" : "cathedral/heroes/patricia/portrait-large.png",
+			"small" : "cathedral/heroes/patricia/portrait-small.png"
 		},
-		"army": [
+		"army" : [
 			{
-				"creature": "cthAttackDog",
-				"min": 9,
-				"max": 15
+				"creature" : "cthAttackDog",
+				"min" : 9,
+				"max" : 15
 			},
 			{
-				"creature": "cthWitchHunter",
-				"min": 4,
-				"max": 7
+				"creature" : "cthWitchHunter",
+				"min" : 4,
+				"max" : 7
 			},
 			{
-				"creature": "cthWitchHunter",
-				"min": 3,
-				"max": 6
+				"creature" : "cthWitchHunter",
+				"min" : 3,
+				"max" : 6
 			}
 		],
-		"skills": [
+		"skills" : [
 			{
-				"level": "basic",
-				"skill": "armorer"
+				"level" : "basic",
+				"skill" : "armorer"
 			},
 			{
-				"level": "basic",
-				"skill": "tactics"
+				"level" : "basic",
+				"skill" : "tactics"
 			}
 		],
-		"texts": {
-			"name": "Lucero",
-			"biography": "Lucero is crazy about hunting harpies and medusas. She likes collecting their bones, skulls or some other 'souvenirs' from the bodies. Hunting is her hobby, even if no one will recruit her to do this.",
-			"specialty": {
-				"description": "Increases the Speed of Witch Hunters and Evil Hunters by 1. Increases their base Attack and Defense by 5% for every 3 complete hero levels with standard game balance (the percentage follows the active game balance settings).",
-				"tooltip": "Creature Bonus: Witch Hunters",
-				"name": "Witch Hunters"
+		"texts" : {
+			"name" : "Lucero",
+			"biography" : "Lucero is crazy about hunting harpies and medusas. She likes collecting their bones, skulls or some other 'souvenirs' from the bodies. Hunting is her hobby, even if no one will recruit her to do this.",
+			"specialty" : {
+				"description" : "Increases the Speed of Witch Hunters and Evil Hunters by 1. Increases their base Attack and Defense by 5% for every 3 complete hero levels with standard game balance (the percentage follows the active game balance settings).",
+				"tooltip" : "Creature Bonus: Witch Hunters",
+				"name" : "Witch Hunters"
 			}
 		},
-		"specialty": {
-			"creature": "cthWitchHunter"
+		"specialty" : {
+			"creature" : "cthWitchHunter"
 		}
 	}
 }

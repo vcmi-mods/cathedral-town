@@ -1,0 +1,18 @@
+{
+	"hero.cathedral-town.erika.specialty.description" : "Increases the Speed of Templars and Dark Templars by 1. Increases their base Attack and Defense by 20% for every 6 complete hero levels (rounded down).",
+	"hero.cathedral-town.erika.specialty.tooltip" : "Increases the Speed of Templars and Dark Templars by 1. Increases their base Attack and Defense by 20% for every 6 complete hero levels (rounded down).",
+	"hero.cathedral-town.kasumi.specialty.description" : "Increases the Speed of Slayers and Executioners by 1. Increases their base Attack and Defense by 20% for every 2 complete hero levels (rounded down).",
+	"hero.cathedral-town.kasumi.specialty.tooltip" : "Increases the Speed of Slayers and Executioners by 1. Increases their base Attack and Defense by 20% for every 2 complete hero levels (rounded down).",
+	"hero.cathedral-town.nariko.specialty.description" : "Increases the Speed of Gourmands and Gluttons by 1. Increases their base Attack and Defense by 20% for every 4 complete hero levels (rounded down).",
+	"hero.cathedral-town.nariko.specialty.tooltip" : "Increases the Speed of Gourmands and Gluttons by 1. Increases their base Attack and Defense by 20% for every 4 complete hero levels (rounded down).",
+	"hero.cathedral-town.patricia.specialty.description" : "Increases the Speed of Witch Hunters and Evil Hunters by 1. Increases their base Attack and Defense by 20% for every 3 complete hero levels (rounded down).",
+	"hero.cathedral-town.patricia.specialty.tooltip" : "Increases the Speed of Witch Hunters and Evil Hunters by 1. Increases their base Attack and Defense by 20% for every 3 complete hero levels (rounded down).",
+	"hero.cathedral-town.susan.specialty.description" : "Increases Frost Ring damage by 10% for every complete group of N hero levels, where N is the target creature’s level, with HotA Game Balance.",
+	"hero.cathedral-town.susan.specialty.tooltip" : "Increases Frost Ring damage by 10% for every complete group of N hero levels, where N is the target creature’s level, with HotA Game Balance.",
+	"hero.cathedral-town.tarinus.specialty.description" : "Increases the Speed of Sextons and Cantors by 1. Increases their base Attack and Defense by 20% for every 5 complete hero levels (rounded down).",
+	"hero.cathedral-town.tarinus.specialty.tooltip" : "Increases the Speed of Sextons and Cantors by 1. Increases their base Attack and Defense by 20% for every 5 complete hero levels (rounded down).",
+	"hero.cathedral-town.volh.specialty.description" : "Increases Fireball damage by 10% for every complete group of N hero levels, where N is the target creature’s level, with HotA Game Balance.",
+	"hero.cathedral-town.volh.specialty.tooltip" : "Increases Fireball damage by 10% for every complete group of N hero levels, where N is the target creature’s level, with HotA Game Balance.",
+	"hero.cathedral-town.vseglas.specialty.description" : "Casts Weakness with an additional Attack reduction of 4 for tier 1–2 creatures, 6 for tier 3–4, 8 for tier 5–6, and 10 for tier 7 and higher.",
+	"hero.cathedral-town.vseglas.specialty.tooltip" : "Casts Weakness with an additional Attack reduction of 4 for tier 1–2 creatures, 6 for tier 3–4, 8 for tier 5–6, and 10 for tier 7 and higher."
+}

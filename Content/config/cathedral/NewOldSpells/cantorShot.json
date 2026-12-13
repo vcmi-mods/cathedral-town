@@ -1,75 +1,75 @@
 {
-	"cantorShot": {
-		"type": "ability",
-		"name": "Holy Chant",
-		"school": {
-			"air": false,
-			"earth": true,
-			"fire": false,
-			"water": false
+	"cantorShot" : {
+		"type" : "ability",
+		"name" : "Holy Chant",
+		"school" : {
+			"air" : false,
+			"earth" : true,
+			"fire" : false,
+			"water" : false
 		},
-		"level": 5,
-		"power": 10,
-		"defaultGainChance": 0,
-		"gainChance": {
-			"castle": 0,
-			"rampart": 0,
-			"conflux": 0
+		"level" : 5,
+		"power" : 10,
+		"defaultGainChance" : 0,
+		"gainChance" : {
+			"castle" : 0,
+			"rampart" : 0,
+			"conflux" : 0
 		},
-		"targetType": "CREATURE",
-		"animation": {
-			"affect": [
+		"targetType" : "CREATURE",
+		"animation" : {
+			"affect" : [
 				{
-					"defName": "catheSpells/CantorShot.def",
-					"verticalPosition": "bottom"
+					"defName" : "catheSpells/CantorShot.def",
+					"verticalPosition" : "bottom"
 				}
 			]
 		},
-		"sounds": {
-			"cast": "BLESS"
+		"sounds" : {
+			"cast" : "BLESS"
 		},
-		"flags": {
-			"damage": true,
-			"negative": true
+		"flags" : {
+			"damage" : true,
+			"negative" : true
 		},
-		"targetCondition": {
-			"allOf": {
-				"bonus.UNDEAD": "absolute"
+		"targetCondition" : {
+			"allOf" : {
+				"bonus.UNDEAD" : "absolute"
 			},
-			"noneOf": {}
+			"noneOf" : {}
 		},
-		"graphics": {
-			"iconBook": "catheSpells/Scratch0.png",
-			"iconScroll": "catheSpells/Scratch1.png",
-			"iconScenarioBonus": "catheSpells/Scratch2.png",
-			"iconEffect": "catheSpells/conviction.png"
+		"graphics" : {
+			"iconBook" : "catheSpells/Scratch0.png",
+			"iconScroll" : "catheSpells/Scratch1.png",
+			"iconScenarioBonus" : "catheSpells/Scratch2.png",
+			"iconEffect" : "catheSpells/conviction.png"
 		},
-		"levels": {
-			"base": {
-				"range": "0-1",
-				"battleEffects": {
-					"directDamage": {
-						"type": "core:damage"
+		"levels" : {
+			"base" : {
+				"range" : "0-1",
+				"battleEffects" : {
+					"directDamage" : {
+						"type" : "core:damage"
 					}
 				},
-				"targetModifier": {
-					"smart": true
+				"targetModifier" : {
+					"smart" : true
 				},
-				"description": "{Holy Chant}\n\nA ranged attack also strikes adjacent enemy undead stacks.",
-				"cost": 0,
-				"power": 10
+				"description" : "{Holy Chant}\n\nA ranged attack also strikes adjacent enemy undead stacks.",
+				"cost" : 0,
+				"power" : 10
 			},
-			"none": {
-				"description": "{Holy Chant}\n\nA ranged attack also strikes adjacent enemy undead stacks."
+			"none" : {
+				"description" : "{Holy Chant}\n\nA ranged attack also strikes adjacent enemy undead stacks."
 			},
-			"basic": {
-				"description": "{Holy Chant}\n\nA ranged attack also strikes adjacent enemy undead stacks."
+			"basic" : {
+				"description" : "{Holy Chant}\n\nA ranged attack also strikes adjacent enemy undead stacks."
 			},
-			"advanced": {
-				"description": "{Holy Chant}\n\nA ranged attack also strikes adjacent enemy undead stacks."
+			"advanced" : {
+				"description" : "{Holy Chant}\n\nA ranged attack also strikes adjacent enemy undead stacks."
 			},
-			"expert": {
-				"description": "{Holy Chant}\n\nA ranged attack also strikes adjacent enemy undead stacks."
+			"expert" : {
+				"description" : "{Holy Chant}\n\nA ranged attack also strikes adjacent enemy undead stacks."
 			}
 		}
 	}

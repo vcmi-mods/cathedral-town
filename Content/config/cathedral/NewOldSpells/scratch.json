@@ -1,90 +1,90 @@
 {
-	"scratch": {
-		"type": "ability",
-		"name": "Scratch",
-		"school": {
-			"air": false,
-			"earth": true,
-			"fire": false,
-			"water": false
+	"scratch" : {
+		"type" : "ability",
+		"name" : "Scratch",
+		"school" : {
+			"air" : false,
+			"earth" : true,
+			"fire" : false,
+			"water" : false
 		},
-		"level": 5,
-		"power": 10,
-		"defaultGainChance": 0,
-		"gainChance": {
-			"castle": 0,
-			"rampart": 0,
-			"conflux": 0
+		"level" : 5,
+		"power" : 10,
+		"defaultGainChance" : 0,
+		"gainChance" : {
+			"castle" : 0,
+			"rampart" : 0,
+			"conflux" : 0
 		},
-		"animation": {
-			"affect": [
+		"animation" : {
+			"affect" : [
 				"catheSpells/Scratch.def"
 			]
 		},
-		"flags": {
-			"negative": true
+		"flags" : {
+			"negative" : true
 		},
-		"targetCondition": {
-			"noneOf": {
-				"bonus.NON_LIVING": "normal",
-				"bonus.GARGOYLE": "normal",
-				"bonus.MECHANICAL": "normal",
-				"bonus.SIEGE_WEAPON": "absolute",
-				"bonus.UNDEAD": "normal"
+		"targetCondition" : {
+			"noneOf" : {
+				"bonus.NON_LIVING" : "normal",
+				"bonus.GARGOYLE" : "normal",
+				"bonus.MECHANICAL" : "normal",
+				"bonus.SIEGE_WEAPON" : "absolute",
+				"bonus.UNDEAD" : "normal"
 			}
 		},
-		"graphics": {
-			"iconBook": "catheSpells/Scratch0.png",
-			"iconScroll": "catheSpells/Scratch1.png",
-			"iconScenarioBonus": "catheSpells/Scratch2.png",
-			"iconEffect": "catheSpells/Scratch3.png"
+		"graphics" : {
+			"iconBook" : "catheSpells/Scratch0.png",
+			"iconScroll" : "catheSpells/Scratch1.png",
+			"iconScenarioBonus" : "catheSpells/Scratch2.png",
+			"iconEffect" : "catheSpells/Scratch3.png"
 		},
-		"sounds": {
-			"cast": "catheSpells/SCRATCH.wav"
+		"sounds" : {
+			"cast" : "catheSpells/SCRATCH.wav"
 		},
-		"targetType": "CREATURE",
-		"levels": {
-			"base": {
-				"power": 10,
-				"range": "0",
-				"targetModifier": {
-					"smart": true
+		"targetType" : "CREATURE",
+		"levels" : {
+			"base" : {
+				"power" : 10,
+				"range" : "0",
+				"targetModifier" : {
+					"smart" : true
 				},
-				"description": "{Scratch}\n\nReduces the affected stack's maximum health by 10% and Defense by 2.",
-				"cost": 0,
-				"battleEffects": {
-					"timed": {
-						"type": "core:timed",
-						"bonus": {
-							"stackHealth": {
-								"val": -10,
-								"type": "STACK_HEALTH",
-								"valueType": "PERCENT_TO_ALL",
-								"duration": "N_TURNS"
+				"description" : "{Scratch}\n\nReduces the affected stack's maximum health by 10% and Defense by 2.",
+				"cost" : 0,
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"stackHealth" : {
+								"val" : -10,
+								"type" : "STACK_HEALTH",
+								"valueType" : "PERCENT_TO_ALL",
+								"duration" : "N_TURNS"
 							},
-							"defence": {
-								"val": -2,
-								"type": "PRIMARY_SKILL",
-								"subtype": "defence",
-								"duration": "N_TURNS"
+							"defence" : {
+								"val" : -2,
+								"type" : "PRIMARY_SKILL",
+								"subtype" : "defence",
+								"duration" : "N_TURNS"
 							}
 						},
-						"battleLogSingular": "The %s is weakened by Scratch.",
-						"battleLogPlural": "The %s are weakened by Scratch."
+						"battleLogSingular" : "The %s is weakened by Scratch.",
+						"battleLogPlural" : "The %s are weakened by Scratch."
 					}
 				}
 			},
-			"none": {
-				"description": "{Scratch}\n\nReduces the affected stack's maximum health by 10% and Defense by 2."
+			"none" : {
+				"description" : "{Scratch}\n\nReduces the affected stack's maximum health by 10% and Defense by 2."
 			},
-			"basic": {
-				"description": "{Scratch}\n\nReduces the affected stack's maximum health by 10% and Defense by 2."
+			"basic" : {
+				"description" : "{Scratch}\n\nReduces the affected stack's maximum health by 10% and Defense by 2."
 			},
-			"advanced": {
-				"description": "{Scratch}\n\nReduces the affected stack's maximum health by 10% and Defense by 2."
+			"advanced" : {
+				"description" : "{Scratch}\n\nReduces the affected stack's maximum health by 10% and Defense by 2."
 			},
-			"expert": {
-				"description": "{Scratch}\n\nReduces the affected stack's maximum health by 10% and Defense by 2."
+			"expert" : {
+				"description" : "{Scratch}\n\nReduces the affected stack's maximum health by 10% and Defense by 2."
 			}
 		}
 	}

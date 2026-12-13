@@ -1,51 +1,51 @@
 {
-	"nariko": {
-		"class": "redtemplar",
-		"female": true,
-		"images": {
-			"specialtySmall": "cathedral/heroes/nariko/spec-small.png",
-			"specialtyLarge": "cathedral/heroes/nariko/spec-large.png",
-			"large": "cathedral/heroes/nariko/portrait-large.png",
-			"small": "cathedral/heroes/nariko/portrait-small.png"
+	"nariko" : {
+		"class" : "redtemplar",
+		"female" : true,
+		"images" : {
+			"specialtySmall" : "cathedral/heroes/nariko/spec-small.png",
+			"specialtyLarge" : "cathedral/heroes/nariko/spec-large.png",
+			"large" : "cathedral/heroes/nariko/portrait-large.png",
+			"small" : "cathedral/heroes/nariko/portrait-small.png"
 		},
-		"army": [
+		"army" : [
 			{
-				"creature": "cthAttackDog",
-				"min": 9,
-				"max": 15
+				"creature" : "cthAttackDog",
+				"min" : 9,
+				"max" : 15
 			},
 			{
-				"creature": "cthSlayer",
-				"min": 6,
-				"max": 9
+				"creature" : "cthSlayer",
+				"min" : 6,
+				"max" : 9
 			},
 			{
-				"creature": "cthWitchHunter",
-				"min": 3,
-				"max": 6
+				"creature" : "cthWitchHunter",
+				"min" : 3,
+				"max" : 6
 			}
 		],
-		"skills": [
+		"skills" : [
 			{
-				"level": "basic",
-				"skill": "archery"
+				"level" : "basic",
+				"skill" : "archery"
 			},
 			{
-				"level": "basic",
-				"skill": "learning"
+				"level" : "basic",
+				"skill" : "learning"
 			}
 		],
-		"texts": {
-			"name": "Leonor",
-			"biography": "Leonor suffered this disaster only in her nine-year-old age. She stayed at home for almost 5 days without water until a cleric saved her and put her into the church. She still supposes the man who saved her is actually an angel. Now she becomes increasingly pious even fanatic because of this steadfast faith.",
-			"specialty": {
-				"tooltip": "Creature bonus: Gourmand",
-				"description": "Increases the Speed of Gourmands and Gluttons by 1. Increases their base Attack and Defense by 5% for every 4 complete hero levels with standard game balance (the percentage follows the active game balance settings).",
-				"name": "Gourmands"
+		"texts" : {
+			"name" : "Leonor",
+			"biography" : "Leonor suffered this disaster only in her nine-year-old age. She stayed at home for almost 5 days without water until a cleric saved her and put her into the church. She still supposes the man who saved her is actually an angel. Now she becomes increasingly pious even fanatic because of this steadfast faith.",
+			"specialty" : {
+				"tooltip" : "Creature bonus: Gourmand",
+				"description" : "Increases the Speed of Gourmands and Gluttons by 1. Increases their base Attack and Defense by 5% for every 4 complete hero levels with standard game balance (the percentage follows the active game balance settings).",
+				"name" : "Gourmands"
 			}
 		},
-		"specialty": {
-			"creature": "cthCouatl"
+		"specialty" : {
+			"creature" : "cthCouatl"
 		}
 	}
 }

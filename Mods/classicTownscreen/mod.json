@@ -1,14 +1,14 @@
 {
-	"name": "The Old Order – Classic Visuals",
-	"description": "Restores the Cathedral townscreen, town hall, adventure-map town appearances and town icons from version 1.2.0, before the January 2025 overhaul. Gameplay, heroes and creatures are unchanged.",
-	"author": "Ben Yan",
-	"modType": "Graphical",
-	"keepDisabled": true,
-	"compatibility": {
-		"min": "1.8.0"
+	"name" : "The Old Order – Classic Visuals",
+	"description" : "Restores the Cathedral townscreen, town hall, adventure-map town appearances and town icons from version 1.2.0, before the January 2025 overhaul. Gameplay, heroes and creatures are unchanged.",
+	"author" : "Ben Yan",
+	"modType" : "Graphical",
+	"keepDisabled" : true,
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"factions": [
+	"factions" : [
 		"config/cathedralClassic/townscreen.json"
 	],
-	"version": "1.1"
+	"version" : "1.1"
 }

@@ -1,11 +1,11 @@
 {
-	"core:prayer": {
-		"level": 4,
-		"graphics": {
-			"iconImmune": "catheSpells/prayerImmune.png"
+	"core:prayer" : {
+		"level" : 4,
+		"graphics" : {
+			"iconImmune" : "catheSpells/prayerImmune.png"
 		},
-		"counters": {
-			"cathedral-town:confessionSong": true
+		"counters" : {
+			"cathedral-town:confessionSong" : true
 		}
 	}
 }

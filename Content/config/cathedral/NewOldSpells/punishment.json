@@ -1,70 +1,70 @@
 {
-	"punishment": {
-		"type": "ability",
-		"name": "Punishment",
-		"school": {
-			"air": true,
-			"earth": false,
-			"fire": false,
-			"water": false
+	"punishment" : {
+		"type" : "ability",
+		"name" : "Punishment",
+		"school" : {
+			"air" : true,
+			"earth" : false,
+			"fire" : false,
+			"water" : false
 		},
-		"level": 5,
-		"power": 10,
-		"defaultGainChance": 0,
-		"gainChance": {
-			"castle": 0,
-			"rampart": 0,
-			"conflux": 0
+		"level" : 5,
+		"power" : 10,
+		"defaultGainChance" : 0,
+		"gainChance" : {
+			"castle" : 0,
+			"rampart" : 0,
+			"conflux" : 0
 		},
-		"animation": {
-			"affect": [
+		"animation" : {
+			"affect" : [
 				{
-					"defName": "catheSpells/eSpell.def",
-					"verticalPosition": "bottom"
+					"defName" : "catheSpells/eSpell.def",
+					"verticalPosition" : "bottom"
 				}
 			]
 		},
-		"flags": {
-			"damage": true,
-			"negative": true
+		"flags" : {
+			"damage" : true,
+			"negative" : true
 		},
-		"graphics": {
-			"iconBook": "catheSpells/Scratch0.png",
-			"iconScroll": "catheSpells/Scratch1.png",
-			"iconScenarioBonus": "catheSpells/Scratch2.png",
-			"iconEffect": "catheSpells/Scratch3.png"
+		"graphics" : {
+			"iconBook" : "catheSpells/Scratch0.png",
+			"iconScroll" : "catheSpells/Scratch1.png",
+			"iconScenarioBonus" : "catheSpells/Scratch2.png",
+			"iconEffect" : "catheSpells/Scratch3.png"
 		},
-		"sounds": {
-			"cast": "PRAYER"
+		"sounds" : {
+			"cast" : "PRAYER"
 		},
-		"targetType": "CREATURE",
-		"levels": {
-			"base": {
-				"range": "0",
-				"battleEffects": {
-					"directDamage": {
-						"type": "core:damage",
-						"ignoreImmunity": true
+		"targetType" : "CREATURE",
+		"levels" : {
+			"base" : {
+				"range" : "0",
+				"battleEffects" : {
+					"directDamage" : {
+						"type" : "core:damage",
+						"ignoreImmunity" : true
 					}
 				},
-				"targetModifier": {
-					"smart": true
+				"targetModifier" : {
+					"smart" : true
 				},
-				"description": "{Punishment}\n\nAfter an attack, additional damage is dealt to a surviving target if the ability can affect it.",
-				"cost": 0,
-				"power": 10
+				"description" : "{Punishment}\n\nAfter an attack, additional damage is dealt to a surviving target if the ability can affect it.",
+				"cost" : 0,
+				"power" : 10
 			},
-			"none": {
-				"description": "{Punishment}\n\nAfter an attack, additional damage is dealt to a surviving target if the ability can affect it."
+			"none" : {
+				"description" : "{Punishment}\n\nAfter an attack, additional damage is dealt to a surviving target if the ability can affect it."
 			},
-			"basic": {
-				"description": "{Punishment}\n\nAfter an attack, additional damage is dealt to a surviving target if the ability can affect it."
+			"basic" : {
+				"description" : "{Punishment}\n\nAfter an attack, additional damage is dealt to a surviving target if the ability can affect it."
 			},
-			"advanced": {
-				"description": "{Punishment}\n\nAfter an attack, additional damage is dealt to a surviving target if the ability can affect it."
+			"advanced" : {
+				"description" : "{Punishment}\n\nAfter an attack, additional damage is dealt to a surviving target if the ability can affect it."
 			},
-			"expert": {
-				"description": "{Punishment}\n\nAfter an attack, additional damage is dealt to a surviving target if the ability can affect it."
+			"expert" : {
+				"description" : "{Punishment}\n\nAfter an attack, additional damage is dealt to a surviving target if the ability can affect it."
 			}
 		}
 	}

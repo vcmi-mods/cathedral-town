@@ -1,1362 +1,1362 @@
 {
-	"sourceClassic": "63611a1bec73afb3325114e922116b1f556acd4a / 1.2.0",
-	"sourceModern": "uploaded vcmi-1.8 / 1.3.8",
-	"sourceFiles": {
-		"classic": 476,
-		"modern": 497,
-		"samePath": 311,
-		"identicalBytes": 97,
-		"classicOnly": 165,
-		"modernOnly": 186
+	"sourceClassic" : "63611a1bec73afb3325114e922116b1f556acd4a / 1.2.0",
+	"sourceModern" : "uploaded vcmi-1.8 / 1.3.8",
+	"sourceFiles" : {
+		"classic" : 476,
+		"modern" : 497,
+		"samePath" : 311,
+		"identicalBytes" : 97,
+		"classicOnly" : 165,
+		"modernOnly" : 186
 	},
-	"baseConversions": [
+	"baseConversions" : [
 		{
-			"source": "Content/Data/cathedral/siege/SgCTArch.bmp",
-			"output": "Content/Data/cathedral/siege/SgCTArch.png",
-			"sourceSHA256": "e1f208547aaf841b0d6f384f17c85ec213a0c9c0d4fd6255d67ccebf2ec66dce",
-			"outputSHA256": "e262abc7dcc35dcfe48c760fb0c341ed046563839086ecb3c17de0b39cac5879"
+			"source" : "Content/Data/cathedral/siege/SgCTArch.bmp",
+			"output" : "Content/Data/cathedral/siege/SgCTArch.png",
+			"sourceSHA256" : "e1f208547aaf841b0d6f384f17c85ec213a0c9c0d4fd6255d67ccebf2ec66dce",
+			"outputSHA256" : "e262abc7dcc35dcfe48c760fb0c341ed046563839086ecb3c17de0b39cac5879"
 		},
 		{
-			"source": "Content/Data/cathedral/siege/SgCTBack.bmp",
-			"output": "Content/Data/cathedral/siege/SgCTBack.png",
-			"sourceSHA256": "1a02500249d3d2013d7ea268baa732b160e192d925377ac3a64ef0462b283480",
-			"outputSHA256": "c5a8dc1b3b4d37e761f25921e2faf42258fc27b285db1b879c339db4abd35d0f"
+			"source" : "Content/Data/cathedral/siege/SgCTBack.bmp",
+			"output" : "Content/Data/cathedral/siege/SgCTBack.png",
+			"sourceSHA256" : "1a02500249d3d2013d7ea268baa732b160e192d925377ac3a64ef0462b283480",
+			"outputSHA256" : "c5a8dc1b3b4d37e761f25921e2faf42258fc27b285db1b879c339db4abd35d0f"
 		},
 		{
-			"source": "Content/Data/cathedral/siege/SgCTDrw1.bmp",
-			"output": "Content/Data/cathedral/siege/SgCTDrw1.png",
-			"sourceSHA256": "06be04c7427b340532be5ea62a790a4fd0bbce38968f92ca60c5532442be1eda",
-			"outputSHA256": "bf1ca979a33818e12b9bdf19bf46bd9024fe4c2abe32078d0140b564b15c1b04"
+			"source" : "Content/Data/cathedral/siege/SgCTDrw1.bmp",
+			"output" : "Content/Data/cathedral/siege/SgCTDrw1.png",
+			"sourceSHA256" : "06be04c7427b340532be5ea62a790a4fd0bbce38968f92ca60c5532442be1eda",
+			"outputSHA256" : "bf1ca979a33818e12b9bdf19bf46bd9024fe4c2abe32078d0140b564b15c1b04"
 		},
 		{
-			"source": "Content/Data/cathedral/siege/SgCTDrw2.bmp",
-			"output": "Content/Data/cathedral/siege/SgCTDrw2.png",
-			"sourceSHA256": "cb25b37c80fb145a3b1b2c49352d80b426da7dc67717d20124fa3f229637a44a",
-			"outputSHA256": "605b4f4d8e666674a4f5ba0ffa1ce64ad509d93ff94f10f192708735c57a25a5"
+			"source" : "Content/Data/cathedral/siege/SgCTDrw2.bmp",
+			"output" : "Content/Data/cathedral/siege/SgCTDrw2.png",
+			"sourceSHA256" : "cb25b37c80fb145a3b1b2c49352d80b426da7dc67717d20124fa3f229637a44a",
+			"outputSHA256" : "605b4f4d8e666674a4f5ba0ffa1ce64ad509d93ff94f10f192708735c57a25a5"
 		},
 		{
-			"source": "Content/Data/cathedral/siege/SgCTDrw3.bmp",
-			"output": "Content/Data/cathedral/siege/SgCTDrw3.png",
-			"sourceSHA256": "8a6c43ebdd200db7ef9e4283dc7cbb7d69e30b4efb5bfa3edeceddf6452883d9",
-			"outputSHA256": "b28ecbac6791ea218d00e44bfc7b5609dcc7f1f66351cd786acaa5fd3569b1ae"
+			"source" : "Content/Data/cathedral/siege/SgCTDrw3.bmp",
+			"output" : "Content/Data/cathedral/siege/SgCTDrw3.png",
+			"sourceSHA256" : "8a6c43ebdd200db7ef9e4283dc7cbb7d69e30b4efb5bfa3edeceddf6452883d9",
+			"outputSHA256" : "b28ecbac6791ea218d00e44bfc7b5609dcc7f1f66351cd786acaa5fd3569b1ae"
 		},
 		{
-			"source": "Content/Data/cathedral/siege/SgCTDrwC.bmp",
-			"output": "Content/Data/cathedral/siege/SgCTDrwC.png",
-			"sourceSHA256": "47bcc78d08867abd36d5fdd8eef2076d7bc11f5f250ea3126384c6e93867d7cc",
-			"outputSHA256": "aac7c8e02001afa5e9f78eee8845beefd74454dfc068fc6af549a608240abed1"
+			"source" : "Content/Data/cathedral/siege/SgCTDrwC.bmp",
+			"output" : "Content/Data/cathedral/siege/SgCTDrwC.png",
+			"sourceSHA256" : "47bcc78d08867abd36d5fdd8eef2076d7bc11f5f250ea3126384c6e93867d7cc",
+			"outputSHA256" : "aac7c8e02001afa5e9f78eee8845beefd74454dfc068fc6af549a608240abed1"
 		},
 		{
-			"source": "Content/Data/cathedral/siege/SgCTMan1.bmp",
-			"output": "Content/Data/cathedral/siege/SgCTMan1.png",
-			"sourceSHA256": "298cb8b53cb71f96efc47581f37eb2dfc3748550692aa2e305c4c1e092b24766",
-			"outputSHA256": "47b887e6bf57d46bba4a457342484e4facabe524e8d8f722c1d7bb271e1a10e7"
+			"source" : "Content/Data/cathedral/siege/SgCTMan1.bmp",
+			"output" : "Content/Data/cathedral/siege/SgCTMan1.png",
+			"sourceSHA256" : "298cb8b53cb71f96efc47581f37eb2dfc3748550692aa2e305c4c1e092b24766",
+			"outputSHA256" : "47b887e6bf57d46bba4a457342484e4facabe524e8d8f722c1d7bb271e1a10e7"
 		},
 		{
-			"source": "Content/Data/cathedral/siege/SgCTMan2.bmp",
-			"output": "Content/Data/cathedral/siege/SgCTMan2.png",
-			"sourceSHA256": "851b2406a387b6afcbf57764c088c0ebd4002fd8bd76f56cd42bd01adf97e98d",
-			"outputSHA256": "8c6c521b8adfd78c1d090c49235b46380d09205e624e1dca1d7e76c076742f90"
+			"source" : "Content/Data/cathedral/siege/SgCTMan2.bmp",
+			"output" : "Content/Data/cathedral/siege/SgCTMan2.png",
+			"sourceSHA256" : "851b2406a387b6afcbf57764c088c0ebd4002fd8bd76f56cd42bd01adf97e98d",
+			"outputSHA256" : "8c6c521b8adfd78c1d090c49235b46380d09205e624e1dca1d7e76c076742f90"
 		},
 		{
-			"source": "Content/Data/cathedral/siege/SgCTManC.bmp",
-			"output": "Content/Data/cathedral/siege/SgCTManC.png",
-			"sourceSHA256": "7fccc0e26aca281c887058d4bf9b71f7c96203d197238992d810aa238337857f",
-			"outputSHA256": "5c361b96f845d73e9fe710cecd8f9505c0c982589913ead8ecaa44ae5bb7e0d3"
+			"source" : "Content/Data/cathedral/siege/SgCTManC.bmp",
+			"output" : "Content/Data/cathedral/siege/SgCTManC.png",
+			"sourceSHA256" : "7fccc0e26aca281c887058d4bf9b71f7c96203d197238992d810aa238337857f",
+			"outputSHA256" : "5c361b96f845d73e9fe710cecd8f9505c0c982589913ead8ecaa44ae5bb7e0d3"
 		},
 		{
-			"source": "Content/Data/cathedral/siege/SgCTMlip.bmp",
-			"output": "Content/Data/cathedral/siege/SgCTMlip.png",
-			"sourceSHA256": "34afe09570cff28280b9efedf017530ebddee8279e6f32e2c6e14fead9f3dfcd",
-			"outputSHA256": "04759c33bc7b60938e1c8c81bfcd800fd1c2965f5fd3fadf094e7f91b9dcf084"
+			"source" : "Content/Data/cathedral/siege/SgCTMlip.bmp",
+			"output" : "Content/Data/cathedral/siege/SgCTMlip.png",
+			"sourceSHA256" : "34afe09570cff28280b9efedf017530ebddee8279e6f32e2c6e14fead9f3dfcd",
+			"outputSHA256" : "04759c33bc7b60938e1c8c81bfcd800fd1c2965f5fd3fadf094e7f91b9dcf084"
 		},
 		{
-			"source": "Content/Data/cathedral/siege/SgCTMoat.bmp",
-			"output": "Content/Data/cathedral/siege/SgCTMoat.png",
-			"sourceSHA256": "13dabab9ca9120038c3e98e6dbd1e4e22451c16af5ae706682cea06baaf61c6d",
-			"outputSHA256": "07e9c60223b031f0aabb1639297e0897cdd97b5cfc8290ff4880c0705893a61a"
+			"source" : "Content/Data/cathedral/siege/SgCTMoat.bmp",
+			"output" : "Content/Data/cathedral/siege/SgCTMoat.png",
+			"sourceSHA256" : "13dabab9ca9120038c3e98e6dbd1e4e22451c16af5ae706682cea06baaf61c6d",
+			"outputSHA256" : "07e9c60223b031f0aabb1639297e0897cdd97b5cfc8290ff4880c0705893a61a"
 		},
 		{
-			"source": "Content/Data/cathedral/siege/SgCTTpWl.bmp",
-			"output": "Content/Data/cathedral/siege/SgCTTpWl.png",
-			"sourceSHA256": "a00d28a25cd3b7a38f53d7b9fec0f14035b509fc317ae231fc519323a106ff38",
-			"outputSHA256": "7338785660996fe41b51ea56f29fac4818423ae2158eda06aba7345395949b5c"
+			"source" : "Content/Data/cathedral/siege/SgCTTpWl.bmp",
+			"output" : "Content/Data/cathedral/siege/SgCTTpWl.png",
+			"sourceSHA256" : "a00d28a25cd3b7a38f53d7b9fec0f14035b509fc317ae231fc519323a106ff38",
+			"outputSHA256" : "7338785660996fe41b51ea56f29fac4818423ae2158eda06aba7345395949b5c"
 		},
 		{
-			"source": "Content/Data/cathedral/siege/SgCTTw11.bmp",
-			"output": "Content/Data/cathedral/siege/SgCTTw11.png",
-			"sourceSHA256": "0e4d41959a2caba6f8661975623c47ae1ef5d432d62257537c1de8bf32373c23",
-			"outputSHA256": "54f3cb90ade20e013c23f0d9d3ea138533f81c323ab1277b2d0d241d57eeaa87"
+			"source" : "Content/Data/cathedral/siege/SgCTTw11.bmp",
+			"output" : "Content/Data/cathedral/siege/SgCTTw11.png",
+			"sourceSHA256" : "0e4d41959a2caba6f8661975623c47ae1ef5d432d62257537c1de8bf32373c23",
+			"outputSHA256" : "54f3cb90ade20e013c23f0d9d3ea138533f81c323ab1277b2d0d241d57eeaa87"
 		},
 		{
-			"source": "Content/Data/cathedral/siege/SgCTTw12.bmp",
-			"output": "Content/Data/cathedral/siege/SgCTTw12.png",
-			"sourceSHA256": "8095360bb14481feae21017485dd898cc533363c02af4d5b07fad42834776b0b",
-			"outputSHA256": "3876728703d2de86311486eeb6f8d33a4f62e3dac68a3cad501283121b010620"
+			"source" : "Content/Data/cathedral/siege/SgCTTw12.bmp",
+			"output" : "Content/Data/cathedral/siege/SgCTTw12.png",
+			"sourceSHA256" : "8095360bb14481feae21017485dd898cc533363c02af4d5b07fad42834776b0b",
+			"outputSHA256" : "3876728703d2de86311486eeb6f8d33a4f62e3dac68a3cad501283121b010620"
 		},
 		{
-			"source": "Content/Data/cathedral/siege/SgCTTw1C.bmp",
-			"output": "Content/Data/cathedral/siege/SgCTTw1C.png",
-			"sourceSHA256": "77d574220b51d2b40caf822dfc2e928009c52b331221162d037934b213173623",
-			"outputSHA256": "63ba606f8b29f239358fd18ea2011a82b4878d586f93b5a0f8b4360b11881f26"
+			"source" : "Content/Data/cathedral/siege/SgCTTw1C.bmp",
+			"output" : "Content/Data/cathedral/siege/SgCTTw1C.png",
+			"sourceSHA256" : "77d574220b51d2b40caf822dfc2e928009c52b331221162d037934b213173623",
+			"outputSHA256" : "63ba606f8b29f239358fd18ea2011a82b4878d586f93b5a0f8b4360b11881f26"
 		},
 		{
-			"source": "Content/Data/cathedral/siege/SgCTTw21.bmp",
-			"output": "Content/Data/cathedral/siege/SgCTTw21.png",
-			"sourceSHA256": "cee3b41d0a426f874523098a6f71bf9efa03bf02dd17293b3ca4d6c7d2b85701",
-			"outputSHA256": "7c551b86927575d6b2cde4e29181a4a3548b5593a70a36fb3fc6b8302501fa39"
+			"source" : "Content/Data/cathedral/siege/SgCTTw21.bmp",
+			"output" : "Content/Data/cathedral/siege/SgCTTw21.png",
+			"sourceSHA256" : "cee3b41d0a426f874523098a6f71bf9efa03bf02dd17293b3ca4d6c7d2b85701",
+			"outputSHA256" : "7c551b86927575d6b2cde4e29181a4a3548b5593a70a36fb3fc6b8302501fa39"
 		},
 		{
-			"source": "Content/Data/cathedral/siege/SgCTTw22.bmp",
-			"output": "Content/Data/cathedral/siege/SgCTTw22.png",
-			"sourceSHA256": "ce78a3b9db657a28a608602b88482867cf2b585d5cbb282195a6aa8414def5d9",
-			"outputSHA256": "522eddef7ba8180feac5a8b9dc4af028a2b82dd21d20926a8e5991d1cb4099ed"
+			"source" : "Content/Data/cathedral/siege/SgCTTw22.bmp",
+			"output" : "Content/Data/cathedral/siege/SgCTTw22.png",
+			"sourceSHA256" : "ce78a3b9db657a28a608602b88482867cf2b585d5cbb282195a6aa8414def5d9",
+			"outputSHA256" : "522eddef7ba8180feac5a8b9dc4af028a2b82dd21d20926a8e5991d1cb4099ed"
 		},
 		{
-			"source": "Content/Data/cathedral/siege/SgCTTw2C.bmp",
-			"output": "Content/Data/cathedral/siege/SgCTTw2C.png",
-			"sourceSHA256": "a7bcf5fdda107b6fd6d194f82a71ec0b369f1289f4880716e25c0af683af08c8",
-			"outputSHA256": "234e2774960b6f5fcbfc2adbacb94f2d7d8bd5f87ae2b5aa69c7c2f73d5d2877"
+			"source" : "Content/Data/cathedral/siege/SgCTTw2C.bmp",
+			"output" : "Content/Data/cathedral/siege/SgCTTw2C.png",
+			"sourceSHA256" : "a7bcf5fdda107b6fd6d194f82a71ec0b369f1289f4880716e25c0af683af08c8",
+			"outputSHA256" : "234e2774960b6f5fcbfc2adbacb94f2d7d8bd5f87ae2b5aa69c7c2f73d5d2877"
 		},
 		{
-			"source": "Content/Data/cathedral/siege/SgCTWa11.bmp",
-			"output": "Content/Data/cathedral/siege/SgCTWa11.png",
-			"sourceSHA256": "ed7fdeba4c6c9de9a4cd5e1293758a7a6e5afba866b8558302c84df413e1bf16",
-			"outputSHA256": "4b90d9fe071660a0eabe7532bb4b87ff0217a2dc072e89107d4d4761763bc088"
+			"source" : "Content/Data/cathedral/siege/SgCTWa11.bmp",
+			"output" : "Content/Data/cathedral/siege/SgCTWa11.png",
+			"sourceSHA256" : "ed7fdeba4c6c9de9a4cd5e1293758a7a6e5afba866b8558302c84df413e1bf16",
+			"outputSHA256" : "4b90d9fe071660a0eabe7532bb4b87ff0217a2dc072e89107d4d4761763bc088"
 		},
 		{
-			"source": "Content/Data/cathedral/siege/SgCTWa12.bmp",
-			"output": "Content/Data/cathedral/siege/SgCTWa12.png",
-			"sourceSHA256": "7b90e46b53dfcda4421ea70a3e1b56254fe6170f767d00e1b06c3e64e71280c2",
-			"outputSHA256": "ac59b8e2586735c675305dc050023e87310ebc4e55cd3acc647054ad98e80d69"
+			"source" : "Content/Data/cathedral/siege/SgCTWa12.bmp",
+			"output" : "Content/Data/cathedral/siege/SgCTWa12.png",
+			"sourceSHA256" : "7b90e46b53dfcda4421ea70a3e1b56254fe6170f767d00e1b06c3e64e71280c2",
+			"outputSHA256" : "ac59b8e2586735c675305dc050023e87310ebc4e55cd3acc647054ad98e80d69"
 		},
 		{
-			"source": "Content/Data/cathedral/siege/SgCTWa13.bmp",
-			"output": "Content/Data/cathedral/siege/SgCTWa13.png",
-			"sourceSHA256": "ae5c581083c175961cebe32c59e9e1e7efd128f3f8d1d3b4d55e9545fdeb4987",
-			"outputSHA256": "fece544cd9c5539938789e144dbc2730c82525453e868774f4b5f2c34a33507c"
+			"source" : "Content/Data/cathedral/siege/SgCTWa13.bmp",
+			"output" : "Content/Data/cathedral/siege/SgCTWa13.png",
+			"sourceSHA256" : "ae5c581083c175961cebe32c59e9e1e7efd128f3f8d1d3b4d55e9545fdeb4987",
+			"outputSHA256" : "fece544cd9c5539938789e144dbc2730c82525453e868774f4b5f2c34a33507c"
 		},
 		{
-			"source": "Content/Data/cathedral/siege/SgCTWa2.bmp",
-			"output": "Content/Data/cathedral/siege/SgCTWa2.png",
-			"sourceSHA256": "8d33b7eaaf2468f1b24b829d5400e210d26422b14a09dece9a8a5f4e3dca8816",
-			"outputSHA256": "b1386f8b7d519f1eb53526d0d14a934afe402602d9da372aff41790671c05aa8"
+			"source" : "Content/Data/cathedral/siege/SgCTWa2.bmp",
+			"output" : "Content/Data/cathedral/siege/SgCTWa2.png",
+			"sourceSHA256" : "8d33b7eaaf2468f1b24b829d5400e210d26422b14a09dece9a8a5f4e3dca8816",
+			"outputSHA256" : "b1386f8b7d519f1eb53526d0d14a934afe402602d9da372aff41790671c05aa8"
 		},
 		{
-			"source": "Content/Data/cathedral/siege/SgCTWa31.bmp",
-			"output": "Content/Data/cathedral/siege/SgCTWa31.png",
-			"sourceSHA256": "d89f0da9b3519b356324de8fdcaa7bc97063f9a291d8c0cdc4bd866a439e6e8e",
-			"outputSHA256": "1bc0317192915900e870e1c1f23c970501f1681820d44850b738a993ec722afa"
+			"source" : "Content/Data/cathedral/siege/SgCTWa31.bmp",
+			"output" : "Content/Data/cathedral/siege/SgCTWa31.png",
+			"sourceSHA256" : "d89f0da9b3519b356324de8fdcaa7bc97063f9a291d8c0cdc4bd866a439e6e8e",
+			"outputSHA256" : "1bc0317192915900e870e1c1f23c970501f1681820d44850b738a993ec722afa"
 		},
 		{
-			"source": "Content/Data/cathedral/siege/SgCTWa32.bmp",
-			"output": "Content/Data/cathedral/siege/SgCTWa32.png",
-			"sourceSHA256": "897241282e1da04d6c4875ac1f5382db470c8fd185588f939ec0c178af6f35a6",
-			"outputSHA256": "752cc947e9f97f07aa8eb73f9b9e3e3ce9065f368319351ce1d0667640097bda"
+			"source" : "Content/Data/cathedral/siege/SgCTWa32.bmp",
+			"output" : "Content/Data/cathedral/siege/SgCTWa32.png",
+			"sourceSHA256" : "897241282e1da04d6c4875ac1f5382db470c8fd185588f939ec0c178af6f35a6",
+			"outputSHA256" : "752cc947e9f97f07aa8eb73f9b9e3e3ce9065f368319351ce1d0667640097bda"
 		},
 		{
-			"source": "Content/Data/cathedral/siege/SgCTWa33.bmp",
-			"output": "Content/Data/cathedral/siege/SgCTWa33.png",
-			"sourceSHA256": "2ae9b1996a37accc1df63fa8c229166019b1e6414d579fbbac4e8eb14ea26b81",
-			"outputSHA256": "72d86bd526321626a49b6c4f38312ac0df4eb95c8f65cd654348e427f8852c79"
+			"source" : "Content/Data/cathedral/siege/SgCTWa33.bmp",
+			"output" : "Content/Data/cathedral/siege/SgCTWa33.png",
+			"sourceSHA256" : "2ae9b1996a37accc1df63fa8c229166019b1e6414d579fbbac4e8eb14ea26b81",
+			"outputSHA256" : "72d86bd526321626a49b6c4f38312ac0df4eb95c8f65cd654348e427f8852c79"
 		},
 		{
-			"source": "Content/Data/cathedral/siege/SgCTWa41.bmp",
-			"output": "Content/Data/cathedral/siege/SgCTWa41.png",
-			"sourceSHA256": "89dab6442fa8975b9ebd0fdbe33d52db4169808f8f97a23dff1372e0e6550706",
-			"outputSHA256": "447d02559cb68de0f84c9d23d8509146c3448a1a4ed2ee32275a5d0b6bb3c9ec"
+			"source" : "Content/Data/cathedral/siege/SgCTWa41.bmp",
+			"output" : "Content/Data/cathedral/siege/SgCTWa41.png",
+			"sourceSHA256" : "89dab6442fa8975b9ebd0fdbe33d52db4169808f8f97a23dff1372e0e6550706",
+			"outputSHA256" : "447d02559cb68de0f84c9d23d8509146c3448a1a4ed2ee32275a5d0b6bb3c9ec"
 		},
 		{
-			"source": "Content/Data/cathedral/siege/SgCTWa42.bmp",
-			"output": "Content/Data/cathedral/siege/SgCTWa42.png",
-			"sourceSHA256": "fc6f87344acbba4df5212eecc4eca6fe3972c57cf3f619cff119a57e69597b8e",
-			"outputSHA256": "a7492ecf3894c64e078924986fbc55ea90500280c92b71afa4d161bf37b27f5f"
+			"source" : "Content/Data/cathedral/siege/SgCTWa42.bmp",
+			"output" : "Content/Data/cathedral/siege/SgCTWa42.png",
+			"sourceSHA256" : "fc6f87344acbba4df5212eecc4eca6fe3972c57cf3f619cff119a57e69597b8e",
+			"outputSHA256" : "a7492ecf3894c64e078924986fbc55ea90500280c92b71afa4d161bf37b27f5f"
 		},
 		{
-			"source": "Content/Data/cathedral/siege/SgCTWa43.bmp",
-			"output": "Content/Data/cathedral/siege/SgCTWa43.png",
-			"sourceSHA256": "b48b71f548d0426ca0f6f976da1eecd8040f81c96bf45b7f34aba7988779648d",
-			"outputSHA256": "7d08432da7603bdc89ba539d53c92be289297b508ad530c4f9158bb61c793f27"
+			"source" : "Content/Data/cathedral/siege/SgCTWa43.bmp",
+			"output" : "Content/Data/cathedral/siege/SgCTWa43.png",
+			"sourceSHA256" : "b48b71f548d0426ca0f6f976da1eecd8040f81c96bf45b7f34aba7988779648d",
+			"outputSHA256" : "7d08432da7603bdc89ba539d53c92be289297b508ad530c4f9158bb61c793f27"
 		},
 		{
-			"source": "Content/Data/cathedral/siege/SgCTWa5.bmp",
-			"output": "Content/Data/cathedral/siege/SgCTWa5.png",
-			"sourceSHA256": "6667c9c3921ec9731966e2d8e633c739d88997ba950e0f5c856d2a4d8532d177",
-			"outputSHA256": "4066cc6a2ffd1b080f7383d2a3f414ee6f1756c52a1b1e5a7149b6ef9cf60589"
+			"source" : "Content/Data/cathedral/siege/SgCTWa5.bmp",
+			"output" : "Content/Data/cathedral/siege/SgCTWa5.png",
+			"sourceSHA256" : "6667c9c3921ec9731966e2d8e633c739d88997ba950e0f5c856d2a4d8532d177",
+			"outputSHA256" : "4066cc6a2ffd1b080f7383d2a3f414ee6f1756c52a1b1e5a7149b6ef9cf60589"
 		},
 		{
-			"source": "Content/Data/cathedral/siege/SgCTWa61.bmp",
-			"output": "Content/Data/cathedral/siege/SgCTWa61.png",
-			"sourceSHA256": "36732a59f8a0f14fd48a55151d961034a5966d91ff64c1f1ad6f0bb5648f6eed",
-			"outputSHA256": "279702f6a5f6f69dfe03550db3306ce1548ecc02130196653d9b0616d8e4fc36"
+			"source" : "Content/Data/cathedral/siege/SgCTWa61.bmp",
+			"output" : "Content/Data/cathedral/siege/SgCTWa61.png",
+			"sourceSHA256" : "36732a59f8a0f14fd48a55151d961034a5966d91ff64c1f1ad6f0bb5648f6eed",
+			"outputSHA256" : "279702f6a5f6f69dfe03550db3306ce1548ecc02130196653d9b0616d8e4fc36"
 		},
 		{
-			"source": "Content/Data/cathedral/siege/SgCTWa62.bmp",
-			"output": "Content/Data/cathedral/siege/SgCTWa62.png",
-			"sourceSHA256": "6953362d9c02dbde4282416baf1fcea5e01c54a0122f9c98325e23a7b8fa245f",
-			"outputSHA256": "0d4eef944320fc0920ef8c239459b66f32a0a0334f56830e4223e28a59cea6a0"
+			"source" : "Content/Data/cathedral/siege/SgCTWa62.bmp",
+			"output" : "Content/Data/cathedral/siege/SgCTWa62.png",
+			"sourceSHA256" : "6953362d9c02dbde4282416baf1fcea5e01c54a0122f9c98325e23a7b8fa245f",
+			"outputSHA256" : "0d4eef944320fc0920ef8c239459b66f32a0a0334f56830e4223e28a59cea6a0"
 		},
 		{
-			"source": "Content/Data/cathedral/siege/SgCTWa63.bmp",
-			"output": "Content/Data/cathedral/siege/SgCTWa63.png",
-			"sourceSHA256": "2965935939fb123b7aa79bd4592406e798413af3728a7f8070de7d797b40d5de",
-			"outputSHA256": "91fd9a83e7d0bde7b0849f0873ebc2df1c5f01a30984331f31f1d6a861a7fb93"
+			"source" : "Content/Data/cathedral/siege/SgCTWa63.bmp",
+			"output" : "Content/Data/cathedral/siege/SgCTWa63.png",
+			"sourceSHA256" : "2965935939fb123b7aa79bd4592406e798413af3728a7f8070de7d797b40d5de",
+			"outputSHA256" : "91fd9a83e7d0bde7b0849f0873ebc2df1c5f01a30984331f31f1d6a861a7fb93"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/TBCTBACK.bmp",
-			"output": "Content/Data/cathedral/town-screen/TBCTBACK.png",
-			"sourceSHA256": "895b1b2da25547ab2e16a4eea81a2f3166896fdb5e330aa2cfd72df6ad29d415",
-			"outputSHA256": "ceff9d3219286cc18395dfc776ee10ab77b6c716335dd2af30a99752a4439d8a"
+			"source" : "Content/Data/cathedral/town-screen/TBCTBACK.bmp",
+			"output" : "Content/Data/cathedral/town-screen/TBCTBACK.png",
+			"sourceSHA256" : "895b1b2da25547ab2e16a4eea81a2f3166896fdb5e330aa2cfd72df6ad29d415",
+			"outputSHA256" : "ceff9d3219286cc18395dfc776ee10ab77b6c716335dd2af30a99752a4439d8a"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/TPMAGECT.bmp",
-			"output": "Content/Data/cathedral/town-screen/TPMAGECT.png",
-			"sourceSHA256": "6ba2cd72249560ee3766e13e1d442a00699475ec89126a2a5f25c30af40fa46c",
-			"outputSHA256": "93095c1774988d33accc00b063abedaf68a0dbc97ac2b180ae1f15ad03447562"
+			"source" : "Content/Data/cathedral/town-screen/TPMAGECT.bmp",
+			"output" : "Content/Data/cathedral/town-screen/TPMAGECT.png",
+			"sourceSHA256" : "6ba2cd72249560ee3766e13e1d442a00699475ec89126a2a5f25c30af40fa46c",
+			"outputSHA256" : "93095c1774988d33accc00b063abedaf68a0dbc97ac2b180ae1f15ad03447562"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/TPMAGECTH.bmp",
-			"output": "Content/Data/cathedral/town-screen/TPMAGECTH.png",
-			"sourceSHA256": "46c91af0533668fe6714e6617eb22c805e1af7c75dacb101f87e84852771ba39",
-			"outputSHA256": "34c5a042a598dc42763f0c29e42cd21a7741a77bb816db7bb5c5169b19c582af"
+			"source" : "Content/Data/cathedral/town-screen/TPMAGECTH.bmp",
+			"output" : "Content/Data/cathedral/town-screen/TPMAGECTH.png",
+			"sourceSHA256" : "46c91af0533668fe6714e6617eb22c805e1af7c75dacb101f87e84852771ba39",
+			"outputSHA256" : "34c5a042a598dc42763f0c29e42cd21a7741a77bb816db7bb5c5169b19c582af"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTBLAK.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTBLAK.png",
-			"sourceSHA256": "4d0b67dede876195f4dac1dbd10d77aee1b11b014bed962364e801220ad807e6",
-			"outputSHA256": "595e3ee82d02301d2252fe133236c9d3f13b6dd4b7361d517d78bedbe430f894"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTBLAK.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTBLAK.png",
+			"sourceSHA256" : "4d0b67dede876195f4dac1dbd10d77aee1b11b014bed962364e801220ad807e6",
+			"outputSHA256" : "595e3ee82d02301d2252fe133236c9d3f13b6dd4b7361d517d78bedbe430f894"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTCAS2.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTCAS2.png",
-			"sourceSHA256": "49d468f413c60f96c8c438961220a5a6e93f14276f3419208a5ae960832eabcb",
-			"outputSHA256": "dc1051678aab8fe8b0eb454dd6e900906eebbdc2da824b2837ab21c434b1c05a"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTCAS2.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTCAS2.png",
+			"sourceSHA256" : "49d468f413c60f96c8c438961220a5a6e93f14276f3419208a5ae960832eabcb",
+			"outputSHA256" : "dc1051678aab8fe8b0eb454dd6e900906eebbdc2da824b2837ab21c434b1c05a"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTCAS3.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTCAS3.png",
-			"sourceSHA256": "c2dfebe6767c9ab7d6a19b8f01d826558448e3678e0f7643fbe835dc53fcbe9d",
-			"outputSHA256": "f5461d2af2085f2186fe94c7f3442c2c35cfcee755e6c183542aaf9862829010"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTCAS3.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTCAS3.png",
+			"sourceSHA256" : "c2dfebe6767c9ab7d6a19b8f01d826558448e3678e0f7643fbe835dc53fcbe9d",
+			"outputSHA256" : "f5461d2af2085f2186fe94c7f3442c2c35cfcee755e6c183542aaf9862829010"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTCSTL.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTCSTL.png",
-			"sourceSHA256": "b941b317905c8fa6f8d4d9848348e7df3743e354ebbb6fce35a8d345d28cabc5",
-			"outputSHA256": "54ea2aa3371f6065f5ecf890248fa057609c5b267fc4fb41d27dccfd3a56942f"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTCSTL.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTCSTL.png",
+			"sourceSHA256" : "b941b317905c8fa6f8d4d9848348e7df3743e354ebbb6fce35a8d345d28cabc5",
+			"outputSHA256" : "54ea2aa3371f6065f5ecf890248fa057609c5b267fc4fb41d27dccfd3a56942f"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTDW_0.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTDW_0.png",
-			"sourceSHA256": "a3c86d62f471c86a8ee3aeb4d11cc40c406112ce4f867876630572f40e44de86",
-			"outputSHA256": "5b8b745be0ee68e6f7873254e12acef449da55d2838d9914fde0dcb6f68497e3"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTDW_0.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTDW_0.png",
+			"sourceSHA256" : "a3c86d62f471c86a8ee3aeb4d11cc40c406112ce4f867876630572f40e44de86",
+			"outputSHA256" : "5b8b745be0ee68e6f7873254e12acef449da55d2838d9914fde0dcb6f68497e3"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTHAL2.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTHAL2.png",
-			"sourceSHA256": "e9bcaee548dcbc5ca9dcb961fbec21ed513a7c7fb9f4c5413c5aa1cfb72b9cab",
-			"outputSHA256": "e0627732d1b0c571b20a6a48943c2ffdff75736ae7840cfdf6a67d5a81f9145b"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTHAL2.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTHAL2.png",
+			"sourceSHA256" : "e9bcaee548dcbc5ca9dcb961fbec21ed513a7c7fb9f4c5413c5aa1cfb72b9cab",
+			"outputSHA256" : "e0627732d1b0c571b20a6a48943c2ffdff75736ae7840cfdf6a67d5a81f9145b"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTHAL3.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTHAL3.png",
-			"sourceSHA256": "b53741c0f3cd8491ec79526497a9e7a4edccf7b9ab1b6a114b69ce34b650756a",
-			"outputSHA256": "d2263268e8732cf34ec7725098177e799879bb511d53ff2bec411b3399db776c"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTHAL3.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTHAL3.png",
+			"sourceSHA256" : "b53741c0f3cd8491ec79526497a9e7a4edccf7b9ab1b6a114b69ce34b650756a",
+			"outputSHA256" : "d2263268e8732cf34ec7725098177e799879bb511d53ff2bec411b3399db776c"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTHAL4.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTHAL4.png",
-			"sourceSHA256": "95068848197630cd49e25ed423ba8389d4f61777fc5456e29b84e68e6c35c441",
-			"outputSHA256": "f0d86aadcc388f041fae9ebf74d5c2d673700af6226b15335fa1657596fd1962"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTHAL4.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTHAL4.png",
+			"sourceSHA256" : "95068848197630cd49e25ed423ba8389d4f61777fc5456e29b84e68e6c35c441",
+			"outputSHA256" : "f0d86aadcc388f041fae9ebf74d5c2d673700af6226b15335fa1657596fd1962"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTHALL.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTHALL.png",
-			"sourceSHA256": "e9bcaee548dcbc5ca9dcb961fbec21ed513a7c7fb9f4c5413c5aa1cfb72b9cab",
-			"outputSHA256": "e0627732d1b0c571b20a6a48943c2ffdff75736ae7840cfdf6a67d5a81f9145b"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTHALL.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTHALL.png",
+			"sourceSHA256" : "e9bcaee548dcbc5ca9dcb961fbec21ed513a7c7fb9f4c5413c5aa1cfb72b9cab",
+			"outputSHA256" : "e0627732d1b0c571b20a6a48943c2ffdff75736ae7840cfdf6a67d5a81f9145b"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTHOLY.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTHOLY.png",
-			"sourceSHA256": "b6f09bb48580ae172cbc9fc92c0cdde6120c44bd89aa41c45570fe5a4e54a633",
-			"outputSHA256": "4999c3ee483c88011cf4dde24e0ebd47cc6fc9201d6dd1d0d96dc06202f93bb8"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTHOLY.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTHOLY.png",
+			"sourceSHA256" : "b6f09bb48580ae172cbc9fc92c0cdde6120c44bd89aa41c45570fe5a4e54a633",
+			"outputSHA256" : "4999c3ee483c88011cf4dde24e0ebd47cc6fc9201d6dd1d0d96dc06202f93bb8"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTHRD1.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTHRD1.png",
-			"sourceSHA256": "a8a61e631bbe838809a5188d4f27d1f121f897d4ccf811575baba794618e994e",
-			"outputSHA256": "60790551365d568f55d5d31a53a970d6637860c5ae07769a8fcd40f753ad9e01"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTHRD1.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTHRD1.png",
+			"sourceSHA256" : "a8a61e631bbe838809a5188d4f27d1f121f897d4ccf811575baba794618e994e",
+			"outputSHA256" : "60790551365d568f55d5d31a53a970d6637860c5ae07769a8fcd40f753ad9e01"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTHRD2.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTHRD2.png",
-			"sourceSHA256": "dab2d13d8347d6434c4b0c81d6bae302bab4154c80de66ce78286363a200fb47",
-			"outputSHA256": "6efca03828124769b10346443f97f821ae99440d111c016ea3030a93dfd50d52"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTHRD2.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTHRD2.png",
+			"sourceSHA256" : "dab2d13d8347d6434c4b0c81d6bae302bab4154c80de66ce78286363a200fb47",
+			"outputSHA256" : "6efca03828124769b10346443f97f821ae99440d111c016ea3030a93dfd50d52"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTHRD3.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTHRD3.png",
-			"sourceSHA256": "31fc5c717d953e17addde82ad88dbbadd3723b7a8135614fba699db6ce2b90f4",
-			"outputSHA256": "f07c9853c5f089db5fff9ef307b774aa9c9af6f4f5d535a69e573a6ae31ef34d"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTHRD3.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTHRD3.png",
+			"sourceSHA256" : "31fc5c717d953e17addde82ad88dbbadd3723b7a8135614fba699db6ce2b90f4",
+			"outputSHA256" : "f07c9853c5f089db5fff9ef307b774aa9c9af6f4f5d535a69e573a6ae31ef34d"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTHRD4.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTHRD4.png",
-			"sourceSHA256": "cf7655b61c692ab9f71ac79c9d3e789d3b996f7a0ec658881eb46f3867daaf47",
-			"outputSHA256": "97e6281972258c92a3f9c85ada8f3af2393fea9edd3aecda412201d9874860b1"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTHRD4.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTHRD4.png",
+			"sourceSHA256" : "cf7655b61c692ab9f71ac79c9d3e789d3b996f7a0ec658881eb46f3867daaf47",
+			"outputSHA256" : "97e6281972258c92a3f9c85ada8f3af2393fea9edd3aecda412201d9874860b1"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTMAG2.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTMAG2.png",
-			"sourceSHA256": "e1757dda3b6fccbeda98225f106f6a9953f664f64cad0f8e3042eb5980c6355e",
-			"outputSHA256": "74b2d621f0e588b9413ae6e6454a742d526dcad10af3af7146392b6c50588bac"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTMAG2.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTMAG2.png",
+			"sourceSHA256" : "e1757dda3b6fccbeda98225f106f6a9953f664f64cad0f8e3042eb5980c6355e",
+			"outputSHA256" : "74b2d621f0e588b9413ae6e6454a742d526dcad10af3af7146392b6c50588bac"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTMAG3.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTMAG3.png",
-			"sourceSHA256": "e1757dda3b6fccbeda98225f106f6a9953f664f64cad0f8e3042eb5980c6355e",
-			"outputSHA256": "74b2d621f0e588b9413ae6e6454a742d526dcad10af3af7146392b6c50588bac"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTMAG3.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTMAG3.png",
+			"sourceSHA256" : "e1757dda3b6fccbeda98225f106f6a9953f664f64cad0f8e3042eb5980c6355e",
+			"outputSHA256" : "74b2d621f0e588b9413ae6e6454a742d526dcad10af3af7146392b6c50588bac"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTMAG4.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTMAG4.png",
-			"sourceSHA256": "4dfb49029d6ce730d496efc3c08a76a55d237884718b782427b1ea8601e9e1f7",
-			"outputSHA256": "7e5a4cffae18408d511635b4f8f206bc65caf04fe38a472420f162234e6d9be4"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTMAG4.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTMAG4.png",
+			"sourceSHA256" : "4dfb49029d6ce730d496efc3c08a76a55d237884718b782427b1ea8601e9e1f7",
+			"outputSHA256" : "7e5a4cffae18408d511635b4f8f206bc65caf04fe38a472420f162234e6d9be4"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTMAG5.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTMAG5.png",
-			"sourceSHA256": "28b78b10bc4814cd4ed029dec30a1204ce47eb31c07ed3684615c34f4272edac",
-			"outputSHA256": "2b433e4c594b2d84d9a1012562a6fd63ae70fb1930646fc93a0f99116e97b454"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTMAG5.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTMAG5.png",
+			"sourceSHA256" : "28b78b10bc4814cd4ed029dec30a1204ce47eb31c07ed3684615c34f4272edac",
+			"outputSHA256" : "2b433e4c594b2d84d9a1012562a6fd63ae70fb1930646fc93a0f99116e97b454"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTMAGE.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTMAGE.png",
-			"sourceSHA256": "e1757dda3b6fccbeda98225f106f6a9953f664f64cad0f8e3042eb5980c6355e",
-			"outputSHA256": "74b2d621f0e588b9413ae6e6454a742d526dcad10af3af7146392b6c50588bac"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTMAGE.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTMAGE.png",
+			"sourceSHA256" : "e1757dda3b6fccbeda98225f106f6a9953f664f64cad0f8e3042eb5980c6355e",
+			"outputSHA256" : "74b2d621f0e588b9413ae6e6454a742d526dcad10af3af7146392b6c50588bac"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTMARK.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTMARK.png",
-			"sourceSHA256": "c34a4ed1f651dfd3278223eb072b7d446567c8d539ca1f142b26ad5a330c1729",
-			"outputSHA256": "64c9197dc6254b23219b88284288045c3b7961826647feaa0ccaf5f2822e737a"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTMARK.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTMARK.png",
+			"sourceSHA256" : "c34a4ed1f651dfd3278223eb072b7d446567c8d539ca1f142b26ad5a330c1729",
+			"outputSHA256" : "64c9197dc6254b23219b88284288045c3b7961826647feaa0ccaf5f2822e737a"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTSILO.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTSILO.png",
-			"sourceSHA256": "0ba63cc987173641ad46b6fdcc938b32cddee6ca1ba126ef5db477818ce3e1b4",
-			"outputSHA256": "d8b4f9c09e3c6f871c25569c12531a91b97fd4372047615975e1056ee0e235f9"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTSILO.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTSILO.png",
+			"sourceSHA256" : "0ba63cc987173641ad46b6fdcc938b32cddee6ca1ba126ef5db477818ce3e1b4",
+			"outputSHA256" : "d8b4f9c09e3c6f871c25569c12531a91b97fd4372047615975e1056ee0e235f9"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTSPE2.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTSPE2.png",
-			"sourceSHA256": "651bea0720b198d6b83a3bc13fc3098c86188a7eaf2a7dcd9b50e4296007714d",
-			"outputSHA256": "9d98c151c9a5ba84afbd8e9db94cde223d2674efc45fd049a752cbf7dc903a7d"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTSPE2.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTSPE2.png",
+			"sourceSHA256" : "651bea0720b198d6b83a3bc13fc3098c86188a7eaf2a7dcd9b50e4296007714d",
+			"outputSHA256" : "9d98c151c9a5ba84afbd8e9db94cde223d2674efc45fd049a752cbf7dc903a7d"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTSPE3.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTSPE3.png",
-			"sourceSHA256": "774bd687b313952c3109d8a6fd4d49ba9f2dd30dae8a9412b937b634315f4b8c",
-			"outputSHA256": "1763a3ce73c7a8d00aa14ea078c655ee917225591e02977285ba4db2ee73fe22"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTSPE3.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTSPE3.png",
+			"sourceSHA256" : "774bd687b313952c3109d8a6fd4d49ba9f2dd30dae8a9412b937b634315f4b8c",
+			"outputSHA256" : "1763a3ce73c7a8d00aa14ea078c655ee917225591e02977285ba4db2ee73fe22"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTSPEC.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTSPEC.png",
-			"sourceSHA256": "651bea0720b198d6b83a3bc13fc3098c86188a7eaf2a7dcd9b50e4296007714d",
-			"outputSHA256": "9d98c151c9a5ba84afbd8e9db94cde223d2674efc45fd049a752cbf7dc903a7d"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTSPEC.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTSPEC.png",
+			"sourceSHA256" : "651bea0720b198d6b83a3bc13fc3098c86188a7eaf2a7dcd9b50e4296007714d",
+			"outputSHA256" : "9d98c151c9a5ba84afbd8e9db94cde223d2674efc45fd049a752cbf7dc903a7d"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTTVRN.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTTVRN.png",
-			"sourceSHA256": "485ee12cfafb8c7f993dcf8a49e865428e45f4a375dacbe5300ecb8d24303c14",
-			"outputSHA256": "a760aade61af9af5ef386735422b48cea7aca091924aeb1890cd72912e93c338"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTTVRN.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTTVRN.png",
+			"sourceSHA256" : "485ee12cfafb8c7f993dcf8a49e865428e45f4a375dacbe5300ecb8d24303c14",
+			"outputSHA256" : "a760aade61af9af5ef386735422b48cea7aca091924aeb1890cd72912e93c338"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_1.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_1.png",
-			"sourceSHA256": "456669ade6504b9955a6bf880944ce7b8eb0f41572f8a9f32657cedf72699ec0",
-			"outputSHA256": "7f6506e7e0311f1bb0bcf5186097d5509cb9c463dc93f067f4b95749361830be"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_1.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_1.png",
+			"sourceSHA256" : "456669ade6504b9955a6bf880944ce7b8eb0f41572f8a9f32657cedf72699ec0",
+			"outputSHA256" : "7f6506e7e0311f1bb0bcf5186097d5509cb9c463dc93f067f4b95749361830be"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_2.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_2.png",
-			"sourceSHA256": "78bb04abc1414457465d2cf21d6491d155580d0310f8701ce5db8d328559d4f2",
-			"outputSHA256": "f7441862350c13f846f2705e0e05c59b4453c3e38ac7893394a760c9df71f641"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_2.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_2.png",
+			"sourceSHA256" : "78bb04abc1414457465d2cf21d6491d155580d0310f8701ce5db8d328559d4f2",
+			"outputSHA256" : "f7441862350c13f846f2705e0e05c59b4453c3e38ac7893394a760c9df71f641"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_3.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_3.png",
-			"sourceSHA256": "a9d03a2920287e813772d830479ca4feb0b7c0d33f76547fa6a0590b2bcd79c0",
-			"outputSHA256": "0954444beed28d87da5de27f3d606e5c718535d36dddfe1f3c33df8b7d6d8260"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_3.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_3.png",
+			"sourceSHA256" : "a9d03a2920287e813772d830479ca4feb0b7c0d33f76547fa6a0590b2bcd79c0",
+			"outputSHA256" : "0954444beed28d87da5de27f3d606e5c718535d36dddfe1f3c33df8b7d6d8260"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_4.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_4.png",
-			"sourceSHA256": "2bc8d53fb36dc7dbbadeb8c6b99e5392ebfb81eb5d40110589b269e20fdc7e59",
-			"outputSHA256": "a1ecb81951581a52a7105b8fb39d63257777f20f4d82ff8fdb5fe27a4832d60e"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_4.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_4.png",
+			"sourceSHA256" : "2bc8d53fb36dc7dbbadeb8c6b99e5392ebfb81eb5d40110589b269e20fdc7e59",
+			"outputSHA256" : "a1ecb81951581a52a7105b8fb39d63257777f20f4d82ff8fdb5fe27a4832d60e"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_5.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_5.png",
-			"sourceSHA256": "e5904b9e51f532038d2fe89e930907358ffe15670866cb4fd5b2a27a5f317d20",
-			"outputSHA256": "9fd5447a98f8b13f95f1dae296d6a556e145fdf3ff36dcee7b61d5da52c42b9b"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_5.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_5.png",
+			"sourceSHA256" : "e5904b9e51f532038d2fe89e930907358ffe15670866cb4fd5b2a27a5f317d20",
+			"outputSHA256" : "9fd5447a98f8b13f95f1dae296d6a556e145fdf3ff36dcee7b61d5da52c42b9b"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_6.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_6.png",
-			"sourceSHA256": "80d98babdf8e48717b682c0dd5a4ad87d556d601b189954ea280b466b56d040d",
-			"outputSHA256": "ca0eebda06170fd82b565f3c26917f12ea1297ff74a50d045b4b53408cfbc9e2"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_6.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_6.png",
+			"sourceSHA256" : "80d98babdf8e48717b682c0dd5a4ad87d556d601b189954ea280b466b56d040d",
+			"outputSHA256" : "ca0eebda06170fd82b565f3c26917f12ea1297ff74a50d045b4b53408cfbc9e2"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTup_0.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTup_0.png",
-			"sourceSHA256": "ee260327839fdd0e9ce1dcaa3023418c83dd0f68e7ae6a7d9cd7eb25243bd266",
-			"outputSHA256": "16253306b45df2a0556233740c6b897fe5438c18ab0233a21cf76cd1f727c552"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTup_0.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTup_0.png",
+			"sourceSHA256" : "ee260327839fdd0e9ce1dcaa3023418c83dd0f68e7ae6a7d9cd7eb25243bd266",
+			"outputSHA256" : "16253306b45df2a0556233740c6b897fe5438c18ab0233a21cf76cd1f727c552"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTup_1.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTup_1.png",
-			"sourceSHA256": "42dfedb75e5b155d9833cbabb3ab72d9f8f4a1304de2b6766b97d4eb0700ab65",
-			"outputSHA256": "9c8513dcf527a53438ecf9a61f0be4db5ebcf31690ad3f237982a313c19a0459"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTup_1.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTup_1.png",
+			"sourceSHA256" : "42dfedb75e5b155d9833cbabb3ab72d9f8f4a1304de2b6766b97d4eb0700ab65",
+			"outputSHA256" : "9c8513dcf527a53438ecf9a61f0be4db5ebcf31690ad3f237982a313c19a0459"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTup_2.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTup_2.png",
-			"sourceSHA256": "78bb04abc1414457465d2cf21d6491d155580d0310f8701ce5db8d328559d4f2",
-			"outputSHA256": "f7441862350c13f846f2705e0e05c59b4453c3e38ac7893394a760c9df71f641"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTup_2.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTup_2.png",
+			"sourceSHA256" : "78bb04abc1414457465d2cf21d6491d155580d0310f8701ce5db8d328559d4f2",
+			"outputSHA256" : "f7441862350c13f846f2705e0e05c59b4453c3e38ac7893394a760c9df71f641"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTup_3.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTup_3.png",
-			"sourceSHA256": "3aa1a3019df44c503a3c115ea7df32edca8f6a7242aedae21981473084fc7c09",
-			"outputSHA256": "c0287e3be7b46e6809bd7a11de686a3ca67bbe870c9b9ff0a3e795d089a34457"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTup_3.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTup_3.png",
+			"sourceSHA256" : "3aa1a3019df44c503a3c115ea7df32edca8f6a7242aedae21981473084fc7c09",
+			"outputSHA256" : "c0287e3be7b46e6809bd7a11de686a3ca67bbe870c9b9ff0a3e795d089a34457"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTup_4.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTup_4.png",
-			"sourceSHA256": "4740d3ffbee49fbb1673e0cc9e5972b00657153fa2c8db6100dae06271100aa3",
-			"outputSHA256": "036505b5bf38fbf5acc35d8fa85526a2c7d8bbc19a8b81507c7a41f1cffeacc9"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTup_4.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTup_4.png",
+			"sourceSHA256" : "4740d3ffbee49fbb1673e0cc9e5972b00657153fa2c8db6100dae06271100aa3",
+			"outputSHA256" : "036505b5bf38fbf5acc35d8fa85526a2c7d8bbc19a8b81507c7a41f1cffeacc9"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTup_5.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTup_5.png",
-			"sourceSHA256": "e5904b9e51f532038d2fe89e930907358ffe15670866cb4fd5b2a27a5f317d20",
-			"outputSHA256": "9fd5447a98f8b13f95f1dae296d6a556e145fdf3ff36dcee7b61d5da52c42b9b"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTup_5.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTup_5.png",
+			"sourceSHA256" : "e5904b9e51f532038d2fe89e930907358ffe15670866cb4fd5b2a27a5f317d20",
+			"outputSHA256" : "9fd5447a98f8b13f95f1dae296d6a556e145fdf3ff36dcee7b61d5da52c42b9b"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTup_6.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-area/TZCTup_6.png",
-			"sourceSHA256": "80d98babdf8e48717b682c0dd5a4ad87d556d601b189954ea280b466b56d040d",
-			"outputSHA256": "ca0eebda06170fd82b565f3c26917f12ea1297ff74a50d045b4b53408cfbc9e2"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTup_6.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-area/TZCTup_6.png",
+			"sourceSHA256" : "80d98babdf8e48717b682c0dd5a4ad87d556d601b189954ea280b466b56d040d",
+			"outputSHA256" : "ca0eebda06170fd82b565f3c26917f12ea1297ff74a50d045b4b53408cfbc9e2"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTBLAK.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTBLAK.png",
-			"sourceSHA256": "3a16415e6126b42893920f756373034552fd3ea7b09a71821ac8995c2a45c2cd",
-			"outputSHA256": "b1d2b90e79e1f05980e8b8dca80bc95702a29389873070ca9052cf577c973b7a"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTBLAK.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTBLAK.png",
+			"sourceSHA256" : "3a16415e6126b42893920f756373034552fd3ea7b09a71821ac8995c2a45c2cd",
+			"outputSHA256" : "b1d2b90e79e1f05980e8b8dca80bc95702a29389873070ca9052cf577c973b7a"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTCAS2.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTCAS2.png",
-			"sourceSHA256": "1939431dfd9fcae30d7a2c49c1ba01840bf07f0471279571236d24153f4e40f5",
-			"outputSHA256": "01042334ecee60f50b9d202522002439b0eb025113b91b200b2dda4efcb7340f"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTCAS2.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTCAS2.png",
+			"sourceSHA256" : "1939431dfd9fcae30d7a2c49c1ba01840bf07f0471279571236d24153f4e40f5",
+			"outputSHA256" : "01042334ecee60f50b9d202522002439b0eb025113b91b200b2dda4efcb7340f"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTCAS3.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTCAS3.png",
-			"sourceSHA256": "5ed543cbfbcf801a6b24aaa3301af79b848229ebd21ac70bc2243243fd45f1b0",
-			"outputSHA256": "b38620b53f0e58dbb25e6868bbc842921900715ca5d550c3c60260d43807d4b6"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTCAS3.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTCAS3.png",
+			"sourceSHA256" : "5ed543cbfbcf801a6b24aaa3301af79b848229ebd21ac70bc2243243fd45f1b0",
+			"outputSHA256" : "b38620b53f0e58dbb25e6868bbc842921900715ca5d550c3c60260d43807d4b6"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTCSTL.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTCSTL.png",
-			"sourceSHA256": "b98945e56db3802e1977a63ded4f68db748b802f8da47fd602ce1dfc0b3ad29f",
-			"outputSHA256": "376489d0444f794017c44160c79e8abf4ffea650c0cc181d0cb72a88a34712b1"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTCSTL.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTCSTL.png",
+			"sourceSHA256" : "b98945e56db3802e1977a63ded4f68db748b802f8da47fd602ce1dfc0b3ad29f",
+			"outputSHA256" : "376489d0444f794017c44160c79e8abf4ffea650c0cc181d0cb72a88a34712b1"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTDW_0.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTDW_0.png",
-			"sourceSHA256": "c9f11bd44631fecfeef7501ffbb8cbe6038b906e41da517cb1d98d2afa2fa32c",
-			"outputSHA256": "cdcc61526270d28c9d1b147b245a86460c88e0d7d2b1b063faa9a56b9fa973f7"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTDW_0.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTDW_0.png",
+			"sourceSHA256" : "c9f11bd44631fecfeef7501ffbb8cbe6038b906e41da517cb1d98d2afa2fa32c",
+			"outputSHA256" : "cdcc61526270d28c9d1b147b245a86460c88e0d7d2b1b063faa9a56b9fa973f7"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTHAL2.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTHAL2.png",
-			"sourceSHA256": "12240c00cd41201070bde4bdf2cbbe8f045d95c937f2d5acee948a7c683f894c",
-			"outputSHA256": "b1f2591cef57aac0348a7347fe6aad346d99160b1b74f4964d98c85d1869116a"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTHAL2.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTHAL2.png",
+			"sourceSHA256" : "12240c00cd41201070bde4bdf2cbbe8f045d95c937f2d5acee948a7c683f894c",
+			"outputSHA256" : "b1f2591cef57aac0348a7347fe6aad346d99160b1b74f4964d98c85d1869116a"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTHAL3.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTHAL3.png",
-			"sourceSHA256": "b80424e83a8980931b69437bdfb8316e0db7fa26e9fcca09751c24c0b59d02f8",
-			"outputSHA256": "0e17e756c98028ca9b1e9b26bc22f9038b6367c6dd9504c9c06449d96e10b304"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTHAL3.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTHAL3.png",
+			"sourceSHA256" : "b80424e83a8980931b69437bdfb8316e0db7fa26e9fcca09751c24c0b59d02f8",
+			"outputSHA256" : "0e17e756c98028ca9b1e9b26bc22f9038b6367c6dd9504c9c06449d96e10b304"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTHAL4.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTHAL4.png",
-			"sourceSHA256": "90b37f1c9fb81ba5ca4a57b78044a65569214fe62ae52d99eb33db844ebcc89f",
-			"outputSHA256": "6dbde9fe705d68862b897e93aeb692e9774103ffffc8ae9f5101c4f37fad1729"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTHAL4.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTHAL4.png",
+			"sourceSHA256" : "90b37f1c9fb81ba5ca4a57b78044a65569214fe62ae52d99eb33db844ebcc89f",
+			"outputSHA256" : "6dbde9fe705d68862b897e93aeb692e9774103ffffc8ae9f5101c4f37fad1729"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTHALL.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTHALL.png",
-			"sourceSHA256": "12240c00cd41201070bde4bdf2cbbe8f045d95c937f2d5acee948a7c683f894c",
-			"outputSHA256": "b1f2591cef57aac0348a7347fe6aad346d99160b1b74f4964d98c85d1869116a"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTHALL.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTHALL.png",
+			"sourceSHA256" : "12240c00cd41201070bde4bdf2cbbe8f045d95c937f2d5acee948a7c683f894c",
+			"outputSHA256" : "b1f2591cef57aac0348a7347fe6aad346d99160b1b74f4964d98c85d1869116a"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTHOLY.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTHOLY.png",
-			"sourceSHA256": "b83fd83d5487641c181dd087f21442f47782d3d002fb288248634648370ecca5",
-			"outputSHA256": "5401f98c3c2453914db9224309e53ce80c487c0bcf83512a147a9eade275853c"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTHOLY.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTHOLY.png",
+			"sourceSHA256" : "b83fd83d5487641c181dd087f21442f47782d3d002fb288248634648370ecca5",
+			"outputSHA256" : "5401f98c3c2453914db9224309e53ce80c487c0bcf83512a147a9eade275853c"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTHRD1.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTHRD1.png",
-			"sourceSHA256": "19eb5e60a068e9c933f1fbb7e42569e2c1b7802cc2a47995b646c8992e7480ab",
-			"outputSHA256": "bfc14b89f87b980414e9b026eab5d41fc78929fc29528519a15a5626bc9828c3"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTHRD1.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTHRD1.png",
+			"sourceSHA256" : "19eb5e60a068e9c933f1fbb7e42569e2c1b7802cc2a47995b646c8992e7480ab",
+			"outputSHA256" : "bfc14b89f87b980414e9b026eab5d41fc78929fc29528519a15a5626bc9828c3"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTHRD2.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTHRD2.png",
-			"sourceSHA256": "a87eada6758642ad02353a24dfd72ba328049de91307b5bc220776b0962addeb",
-			"outputSHA256": "a940ce6ee64f43643c4d6fe68b155c5b6ee109bec31b60a9c8185d88fa05ea39"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTHRD2.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTHRD2.png",
+			"sourceSHA256" : "a87eada6758642ad02353a24dfd72ba328049de91307b5bc220776b0962addeb",
+			"outputSHA256" : "a940ce6ee64f43643c4d6fe68b155c5b6ee109bec31b60a9c8185d88fa05ea39"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTHRD3.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTHRD3.png",
-			"sourceSHA256": "bd956e61e1f28885b21876f68d9b557ece8d471c3f9bc446f32d38ef1a638816",
-			"outputSHA256": "0d3addc411744dba13a427a61c15bf292624a0c363ff85e764a7d63b7397fbca"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTHRD3.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTHRD3.png",
+			"sourceSHA256" : "bd956e61e1f28885b21876f68d9b557ece8d471c3f9bc446f32d38ef1a638816",
+			"outputSHA256" : "0d3addc411744dba13a427a61c15bf292624a0c363ff85e764a7d63b7397fbca"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTHRD4.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTHRD4.png",
-			"sourceSHA256": "18c7f67c8a4e7f4fce81a98818661c2b834d5779f26e0ff35221d10e627aa5bf",
-			"outputSHA256": "39d4af7f97f027dda6b80cb8d0da71e34939758c6e8893e5ccf32921145b805b"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTHRD4.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTHRD4.png",
+			"sourceSHA256" : "18c7f67c8a4e7f4fce81a98818661c2b834d5779f26e0ff35221d10e627aa5bf",
+			"outputSHA256" : "39d4af7f97f027dda6b80cb8d0da71e34939758c6e8893e5ccf32921145b805b"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTMAG2.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTMAG2.png",
-			"sourceSHA256": "bbd847247c4940dfc75f056842411df859dfe2876d2b28f83db7820d797b6633",
-			"outputSHA256": "fb59d98a2628a7944999955dcf973828a600a5e6af0930a4d6b4a588225c37de"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTMAG2.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTMAG2.png",
+			"sourceSHA256" : "bbd847247c4940dfc75f056842411df859dfe2876d2b28f83db7820d797b6633",
+			"outputSHA256" : "fb59d98a2628a7944999955dcf973828a600a5e6af0930a4d6b4a588225c37de"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTMAG3.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTMAG3.png",
-			"sourceSHA256": "bbd847247c4940dfc75f056842411df859dfe2876d2b28f83db7820d797b6633",
-			"outputSHA256": "fb59d98a2628a7944999955dcf973828a600a5e6af0930a4d6b4a588225c37de"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTMAG3.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTMAG3.png",
+			"sourceSHA256" : "bbd847247c4940dfc75f056842411df859dfe2876d2b28f83db7820d797b6633",
+			"outputSHA256" : "fb59d98a2628a7944999955dcf973828a600a5e6af0930a4d6b4a588225c37de"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTMAG4.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTMAG4.png",
-			"sourceSHA256": "d117d691e1d4b05721573197e3656262b6377f8decad8b890c396d8ebbcc90a8",
-			"outputSHA256": "8ffcbd4e861d12f534c1cc76532c02d00a8561abf58b4aae794bada8d87a3fcc"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTMAG4.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTMAG4.png",
+			"sourceSHA256" : "d117d691e1d4b05721573197e3656262b6377f8decad8b890c396d8ebbcc90a8",
+			"outputSHA256" : "8ffcbd4e861d12f534c1cc76532c02d00a8561abf58b4aae794bada8d87a3fcc"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTMAG5.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTMAG5.png",
-			"sourceSHA256": "613f18f1780141773aae0b448980ab3693b58dedd2ad49a28dfe93aceabec742",
-			"outputSHA256": "d1d3f614f41a0c79de4e8a16b5db437280a0d8bfd98f9b60f0aaed338279374a"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTMAG5.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTMAG5.png",
+			"sourceSHA256" : "613f18f1780141773aae0b448980ab3693b58dedd2ad49a28dfe93aceabec742",
+			"outputSHA256" : "d1d3f614f41a0c79de4e8a16b5db437280a0d8bfd98f9b60f0aaed338279374a"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTMAGE.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTMAGE.png",
-			"sourceSHA256": "bbd847247c4940dfc75f056842411df859dfe2876d2b28f83db7820d797b6633",
-			"outputSHA256": "fb59d98a2628a7944999955dcf973828a600a5e6af0930a4d6b4a588225c37de"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTMAGE.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTMAGE.png",
+			"sourceSHA256" : "bbd847247c4940dfc75f056842411df859dfe2876d2b28f83db7820d797b6633",
+			"outputSHA256" : "fb59d98a2628a7944999955dcf973828a600a5e6af0930a4d6b4a588225c37de"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTMARK.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTMARK.png",
-			"sourceSHA256": "0fa470d5e94ef547f09b2489948bb3081122d42bcef34831ca2d5aac1c84942d",
-			"outputSHA256": "fc919b157323eab046f371c4e9811d0be7b10819163e723a5ef12554a1eab2f4"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTMARK.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTMARK.png",
+			"sourceSHA256" : "0fa470d5e94ef547f09b2489948bb3081122d42bcef34831ca2d5aac1c84942d",
+			"outputSHA256" : "fc919b157323eab046f371c4e9811d0be7b10819163e723a5ef12554a1eab2f4"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTSILO.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTSILO.png",
-			"sourceSHA256": "d6efa253cd93c80de7f515bbea62ad2c91dfd7b8fa14e014843a01fd525b4097",
-			"outputSHA256": "eb7a6dfa2f7a03edaf248753abfafbc2d093edd42a0b6612590882da36d1bc34"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTSILO.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTSILO.png",
+			"sourceSHA256" : "d6efa253cd93c80de7f515bbea62ad2c91dfd7b8fa14e014843a01fd525b4097",
+			"outputSHA256" : "eb7a6dfa2f7a03edaf248753abfafbc2d093edd42a0b6612590882da36d1bc34"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTSPE2.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTSPE2.png",
-			"sourceSHA256": "ae418fedc26f9a7b513f6eb7b2bd1518b64acc400abb6416f4e49f65473f6827",
-			"outputSHA256": "c234d202556aa98a4828233c2cc57ebe29c2e4dd767d97718b31ed34a156ebe4"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTSPE2.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTSPE2.png",
+			"sourceSHA256" : "ae418fedc26f9a7b513f6eb7b2bd1518b64acc400abb6416f4e49f65473f6827",
+			"outputSHA256" : "c234d202556aa98a4828233c2cc57ebe29c2e4dd767d97718b31ed34a156ebe4"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTSPE3.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTSPE3.png",
-			"sourceSHA256": "89097fdafe879a0e324934a61e91faaaedd29e1b3324db42d09896980a6b3999",
-			"outputSHA256": "dc2be9aa780e86acf9c5cb85af88189a69303998f9a027d13ab99b6dc5f787c1"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTSPE3.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTSPE3.png",
+			"sourceSHA256" : "89097fdafe879a0e324934a61e91faaaedd29e1b3324db42d09896980a6b3999",
+			"outputSHA256" : "dc2be9aa780e86acf9c5cb85af88189a69303998f9a027d13ab99b6dc5f787c1"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTSPEC.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTSPEC.png",
-			"sourceSHA256": "ae418fedc26f9a7b513f6eb7b2bd1518b64acc400abb6416f4e49f65473f6827",
-			"outputSHA256": "c234d202556aa98a4828233c2cc57ebe29c2e4dd767d97718b31ed34a156ebe4"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTSPEC.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTSPEC.png",
+			"sourceSHA256" : "ae418fedc26f9a7b513f6eb7b2bd1518b64acc400abb6416f4e49f65473f6827",
+			"outputSHA256" : "c234d202556aa98a4828233c2cc57ebe29c2e4dd767d97718b31ed34a156ebe4"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTTVRN.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTTVRN.png",
-			"sourceSHA256": "06706624c2fb09beabee0d2b52d8ebb92785a7258c14c4093ed6b79056ed3db2",
-			"outputSHA256": "63289322e079d50db1cf8032542952264732a9ee292b06258c56d968d2b62b59"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTTVRN.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTTVRN.png",
+			"sourceSHA256" : "06706624c2fb09beabee0d2b52d8ebb92785a7258c14c4093ed6b79056ed3db2",
+			"outputSHA256" : "63289322e079d50db1cf8032542952264732a9ee292b06258c56d968d2b62b59"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_1.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_1.png",
-			"sourceSHA256": "e7c6fd30da70e7cec548684b29500be26ede9410bb9301c991c8262e759a0d9d",
-			"outputSHA256": "0b3bc40e7fcca0b98d44ccc93383d2790fa88de5e9d545308ca61f41d1c54607"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_1.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_1.png",
+			"sourceSHA256" : "e7c6fd30da70e7cec548684b29500be26ede9410bb9301c991c8262e759a0d9d",
+			"outputSHA256" : "0b3bc40e7fcca0b98d44ccc93383d2790fa88de5e9d545308ca61f41d1c54607"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_2.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_2.png",
-			"sourceSHA256": "7525cd315e3626d73e38f2e6f14431cff9d3e483e4da872a163452b17444fb67",
-			"outputSHA256": "5cb3267954102d786ee6e9912567450421b10e338405e4efa69c1a1361416fef"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_2.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_2.png",
+			"sourceSHA256" : "7525cd315e3626d73e38f2e6f14431cff9d3e483e4da872a163452b17444fb67",
+			"outputSHA256" : "5cb3267954102d786ee6e9912567450421b10e338405e4efa69c1a1361416fef"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_3.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_3.png",
-			"sourceSHA256": "7b7f959f9642b8437cc7913e551ec53407cf8fd2b4d1db5bae473d45a1d22838",
-			"outputSHA256": "c444f4e419c9f89e3e2cb027b2b99dd3b80154ebbacb10dbf28ba726aaffa003"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_3.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_3.png",
+			"sourceSHA256" : "7b7f959f9642b8437cc7913e551ec53407cf8fd2b4d1db5bae473d45a1d22838",
+			"outputSHA256" : "c444f4e419c9f89e3e2cb027b2b99dd3b80154ebbacb10dbf28ba726aaffa003"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_4.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_4.png",
-			"sourceSHA256": "b12c89c1890f64e9cc5918a12f28c8d88b7cd3b888146339109e80e794fe1978",
-			"outputSHA256": "2bbbb7704e6205f8ca040ab24fc79181fd1c66f13cb778095dcbf1dee576b2de"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_4.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_4.png",
+			"sourceSHA256" : "b12c89c1890f64e9cc5918a12f28c8d88b7cd3b888146339109e80e794fe1978",
+			"outputSHA256" : "2bbbb7704e6205f8ca040ab24fc79181fd1c66f13cb778095dcbf1dee576b2de"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_5.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_5.png",
-			"sourceSHA256": "1ab755f1e74bf8c748d7e8f28649ce6263cd6ca7f25eb3e549ae4b5e786a4f94",
-			"outputSHA256": "1476af5c6b333b9ab587c15da11e5e5a94e677dba030f82f2f766e70cb7309c3"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_5.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_5.png",
+			"sourceSHA256" : "1ab755f1e74bf8c748d7e8f28649ce6263cd6ca7f25eb3e549ae4b5e786a4f94",
+			"outputSHA256" : "1476af5c6b333b9ab587c15da11e5e5a94e677dba030f82f2f766e70cb7309c3"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_6.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_6.png",
-			"sourceSHA256": "743c457e687862c058e1ca5b47c9a2a5c5fe16bf421573fae33f35c40cc75f5a",
-			"outputSHA256": "cb485ed4a0c6ef0c82e031500b09fa503938f92ff5b5c233fdf545caf2ea9e47"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_6.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_6.png",
+			"sourceSHA256" : "743c457e687862c058e1ca5b47c9a2a5c5fe16bf421573fae33f35c40cc75f5a",
+			"outputSHA256" : "cb485ed4a0c6ef0c82e031500b09fa503938f92ff5b5c233fdf545caf2ea9e47"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTup_0.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTup_0.png",
-			"sourceSHA256": "c23e0b558faf470123428cfe7383f02ff5b58e7a853dc2a9e79e488d41fc8ad0",
-			"outputSHA256": "5a0f413275b1ede860362cf5fa222598494510f74a739b51275d7b76c7222634"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTup_0.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTup_0.png",
+			"sourceSHA256" : "c23e0b558faf470123428cfe7383f02ff5b58e7a853dc2a9e79e488d41fc8ad0",
+			"outputSHA256" : "5a0f413275b1ede860362cf5fa222598494510f74a739b51275d7b76c7222634"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTup_1.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTup_1.png",
-			"sourceSHA256": "5afb949f9d1bc3d8bf84234c210db98370fc255e62e863951ec7e4cb90700d13",
-			"outputSHA256": "e38de08072c49c7ca4cf61a8e42562f36b9496dea651f96765d1091d58a44db3"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTup_1.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTup_1.png",
+			"sourceSHA256" : "5afb949f9d1bc3d8bf84234c210db98370fc255e62e863951ec7e4cb90700d13",
+			"outputSHA256" : "e38de08072c49c7ca4cf61a8e42562f36b9496dea651f96765d1091d58a44db3"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTup_2.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTup_2.png",
-			"sourceSHA256": "7525cd315e3626d73e38f2e6f14431cff9d3e483e4da872a163452b17444fb67",
-			"outputSHA256": "5cb3267954102d786ee6e9912567450421b10e338405e4efa69c1a1361416fef"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTup_2.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTup_2.png",
+			"sourceSHA256" : "7525cd315e3626d73e38f2e6f14431cff9d3e483e4da872a163452b17444fb67",
+			"outputSHA256" : "5cb3267954102d786ee6e9912567450421b10e338405e4efa69c1a1361416fef"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTup_3.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTup_3.png",
-			"sourceSHA256": "84bc914f6c841a108eaa7354a418326f504fe1fb843e3800f1289c5257231076",
-			"outputSHA256": "fd98c8d1a698c99c91ae46f3dd422af56ac0351eefecd75d4e73a12ae6d2fb4c"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTup_3.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTup_3.png",
+			"sourceSHA256" : "84bc914f6c841a108eaa7354a418326f504fe1fb843e3800f1289c5257231076",
+			"outputSHA256" : "fd98c8d1a698c99c91ae46f3dd422af56ac0351eefecd75d4e73a12ae6d2fb4c"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTup_4.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTup_4.png",
-			"sourceSHA256": "b0796338bed076ee0284126d53f7c529a9b1284ce63954b2fa0e9e632e8b4fac",
-			"outputSHA256": "83fee61f0c99141a1f5b5000b9a16b78396c32d4c8fd6baafb23ccd667a63996"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTup_4.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTup_4.png",
+			"sourceSHA256" : "b0796338bed076ee0284126d53f7c529a9b1284ce63954b2fa0e9e632e8b4fac",
+			"outputSHA256" : "83fee61f0c99141a1f5b5000b9a16b78396c32d4c8fd6baafb23ccd667a63996"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTup_5.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTup_5.png",
-			"sourceSHA256": "1ab755f1e74bf8c748d7e8f28649ce6263cd6ca7f25eb3e549ae4b5e786a4f94",
-			"outputSHA256": "1476af5c6b333b9ab587c15da11e5e5a94e677dba030f82f2f766e70cb7309c3"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTup_5.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTup_5.png",
+			"sourceSHA256" : "1ab755f1e74bf8c748d7e8f28649ce6263cd6ca7f25eb3e549ae4b5e786a4f94",
+			"outputSHA256" : "1476af5c6b333b9ab587c15da11e5e5a94e677dba030f82f2f766e70cb7309c3"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTup_6.bmp",
-			"output": "Content/Data/cathedral/town-screen/buildings-border/TOCTup_6.png",
-			"sourceSHA256": "743c457e687862c058e1ca5b47c9a2a5c5fe16bf421573fae33f35c40cc75f5a",
-			"outputSHA256": "cb485ed4a0c6ef0c82e031500b09fa503938f92ff5b5c233fdf545caf2ea9e47"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTup_6.bmp",
+			"output" : "Content/Data/cathedral/town-screen/buildings-border/TOCTup_6.png",
+			"sourceSHA256" : "743c457e687862c058e1ca5b47c9a2a5c5fe16bf421573fae33f35c40cc75f5a",
+			"outputSHA256" : "cb485ed4a0c6ef0c82e031500b09fa503938f92ff5b5c233fdf545caf2ea9e47"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/hallBackground.bmp",
-			"output": "Content/Data/cathedral/town-screen/hallBackground.png",
-			"sourceSHA256": "a429ee860a33f81842d8d9a64df190be6327be8c58b5705d956364f282cde7bc",
-			"outputSHA256": "a06e07ee48649ddf8a673ba343ddae78b31bd748f5a5fbd9404a1ac74fb71da1"
+			"source" : "Content/Data/cathedral/town-screen/hallBackground.bmp",
+			"output" : "Content/Data/cathedral/town-screen/hallBackground.png",
+			"sourceSHA256" : "a429ee860a33f81842d8d9a64df190be6327be8c58b5705d956364f282cde7bc",
+			"outputSHA256" : "a06e07ee48649ddf8a673ba343ddae78b31bd748f5a5fbd9404a1ac74fb71da1"
 		}
 	],
-	"classicConversions": [
+	"classicConversions" : [
 		{
-			"source": "Content/Data/cathedral/town-screen/TBCTBACK.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/TBCTBACK.png",
-			"sourceSHA256": "931e92dc1ce5f108b9e534c369a9e28c869cb2ab0af22499a0a8d58d17f5b38c",
-			"outputSHA256": "ed8358b63e4a8f87ac8f781ef8ae92442bb1d25ae454e33bb452bcd20be9581f"
+			"source" : "Content/Data/cathedral/town-screen/TBCTBACK.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/TBCTBACK.png",
+			"sourceSHA256" : "931e92dc1ce5f108b9e534c369a9e28c869cb2ab0af22499a0a8d58d17f5b38c",
+			"outputSHA256" : "ed8358b63e4a8f87ac8f781ef8ae92442bb1d25ae454e33bb452bcd20be9581f"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/TPMAGECT.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/TPMAGECT.png",
-			"sourceSHA256": "6ba2cd72249560ee3766e13e1d442a00699475ec89126a2a5f25c30af40fa46c",
-			"outputSHA256": "93095c1774988d33accc00b063abedaf68a0dbc97ac2b180ae1f15ad03447562"
+			"source" : "Content/Data/cathedral/town-screen/TPMAGECT.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/TPMAGECT.png",
+			"sourceSHA256" : "6ba2cd72249560ee3766e13e1d442a00699475ec89126a2a5f25c30af40fa46c",
+			"outputSHA256" : "93095c1774988d33accc00b063abedaf68a0dbc97ac2b180ae1f15ad03447562"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/TPMAGECTH.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/TPMAGECTH.png",
-			"sourceSHA256": "46c91af0533668fe6714e6617eb22c805e1af7c75dacb101f87e84852771ba39",
-			"outputSHA256": "34c5a042a598dc42763f0c29e42cd21a7741a77bb816db7bb5c5169b19c582af"
+			"source" : "Content/Data/cathedral/town-screen/TPMAGECTH.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/TPMAGECTH.png",
+			"sourceSHA256" : "46c91af0533668fe6714e6617eb22c805e1af7c75dacb101f87e84852771ba39",
+			"outputSHA256" : "34c5a042a598dc42763f0c29e42cd21a7741a77bb816db7bb5c5169b19c582af"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTBLAK.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTBLAK.png",
-			"sourceSHA256": "4c14dc55be1047051bfb816e4ea6ef43f7d4540430d799b72f3769503cf380f9",
-			"outputSHA256": "567b9fec9470a3cedef4618ed0b1222e816d11efd9cb6e5b0b0be99ee034a4dd"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTBLAK.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTBLAK.png",
+			"sourceSHA256" : "4c14dc55be1047051bfb816e4ea6ef43f7d4540430d799b72f3769503cf380f9",
+			"outputSHA256" : "567b9fec9470a3cedef4618ed0b1222e816d11efd9cb6e5b0b0be99ee034a4dd"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTCAS2.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTCAS2.png",
-			"sourceSHA256": "8b62462cc71ee0ac94afe9b1bc83a2329d1885057835c950e889fa93fba43096",
-			"outputSHA256": "eb1fe04cdf724667a8118746d87d14bd2c0de194f664408719b1315f62b43f5a"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTCAS2.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTCAS2.png",
+			"sourceSHA256" : "8b62462cc71ee0ac94afe9b1bc83a2329d1885057835c950e889fa93fba43096",
+			"outputSHA256" : "eb1fe04cdf724667a8118746d87d14bd2c0de194f664408719b1315f62b43f5a"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTCAS3.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTCAS3.png",
-			"sourceSHA256": "8d283c4508b55080c28cb0963fa45d19c2b46acc7f3a847ada7d33cfb0684121",
-			"outputSHA256": "866294a6a77eb4a3bc104360c5196603f30fc7d9776a1282acc3086410771219"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTCAS3.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTCAS3.png",
+			"sourceSHA256" : "8d283c4508b55080c28cb0963fa45d19c2b46acc7f3a847ada7d33cfb0684121",
+			"outputSHA256" : "866294a6a77eb4a3bc104360c5196603f30fc7d9776a1282acc3086410771219"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTCSTL.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTCSTL.png",
-			"sourceSHA256": "8b62462cc71ee0ac94afe9b1bc83a2329d1885057835c950e889fa93fba43096",
-			"outputSHA256": "eb1fe04cdf724667a8118746d87d14bd2c0de194f664408719b1315f62b43f5a"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTCSTL.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTCSTL.png",
+			"sourceSHA256" : "8b62462cc71ee0ac94afe9b1bc83a2329d1885057835c950e889fa93fba43096",
+			"outputSHA256" : "eb1fe04cdf724667a8118746d87d14bd2c0de194f664408719b1315f62b43f5a"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTDW_0.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTDW_0.png",
-			"sourceSHA256": "877da4dc063870628e6e0291885392129f6f7108499459064a80080d4398ece5",
-			"outputSHA256": "f6218de6470eb34187b56c7f7031932417fa84ccca02c7f441b23a7f5e9dcf7f"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTDW_0.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTDW_0.png",
+			"sourceSHA256" : "877da4dc063870628e6e0291885392129f6f7108499459064a80080d4398ece5",
+			"outputSHA256" : "f6218de6470eb34187b56c7f7031932417fa84ccca02c7f441b23a7f5e9dcf7f"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTHAL2.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTHAL2.png",
-			"sourceSHA256": "186bfd6001e058eabb2da87e175a638ad3bd4491f01943a0f9c0aaaf4ab4898a",
-			"outputSHA256": "0713d54fb1959fd43e1255adb2adc5c9463b8a2bc10490bb856fde50b2398df7"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTHAL2.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTHAL2.png",
+			"sourceSHA256" : "186bfd6001e058eabb2da87e175a638ad3bd4491f01943a0f9c0aaaf4ab4898a",
+			"outputSHA256" : "0713d54fb1959fd43e1255adb2adc5c9463b8a2bc10490bb856fde50b2398df7"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTHAL3.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTHAL3.png",
-			"sourceSHA256": "a7c72e7fcd234fe13a88aad9af233da0244fe8fbde70c2993c20bdf5ed18d6d8",
-			"outputSHA256": "4c5d35e54de51fa344fe2b53727f0ce7dc209574a56c333c5d80f23b2775e735"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTHAL3.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTHAL3.png",
+			"sourceSHA256" : "a7c72e7fcd234fe13a88aad9af233da0244fe8fbde70c2993c20bdf5ed18d6d8",
+			"outputSHA256" : "4c5d35e54de51fa344fe2b53727f0ce7dc209574a56c333c5d80f23b2775e735"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTHAL4.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTHAL4.png",
-			"sourceSHA256": "a7c72e7fcd234fe13a88aad9af233da0244fe8fbde70c2993c20bdf5ed18d6d8",
-			"outputSHA256": "4c5d35e54de51fa344fe2b53727f0ce7dc209574a56c333c5d80f23b2775e735"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTHAL4.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTHAL4.png",
+			"sourceSHA256" : "a7c72e7fcd234fe13a88aad9af233da0244fe8fbde70c2993c20bdf5ed18d6d8",
+			"outputSHA256" : "4c5d35e54de51fa344fe2b53727f0ce7dc209574a56c333c5d80f23b2775e735"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTHALL.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTHALL.png",
-			"sourceSHA256": "186bfd6001e058eabb2da87e175a638ad3bd4491f01943a0f9c0aaaf4ab4898a",
-			"outputSHA256": "0713d54fb1959fd43e1255adb2adc5c9463b8a2bc10490bb856fde50b2398df7"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTHALL.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTHALL.png",
+			"sourceSHA256" : "186bfd6001e058eabb2da87e175a638ad3bd4491f01943a0f9c0aaaf4ab4898a",
+			"outputSHA256" : "0713d54fb1959fd43e1255adb2adc5c9463b8a2bc10490bb856fde50b2398df7"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTHOLY.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTHOLY.png",
-			"sourceSHA256": "ef0960af1ff8d3f66c60d2f0d014dd097080887414d4d01321477ab9daa9253e",
-			"outputSHA256": "e16c35f026aef1d04b6dd53e41b0f801d422206a99fff82d3d3f686660c5181f"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTHOLY.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTHOLY.png",
+			"sourceSHA256" : "ef0960af1ff8d3f66c60d2f0d014dd097080887414d4d01321477ab9daa9253e",
+			"outputSHA256" : "e16c35f026aef1d04b6dd53e41b0f801d422206a99fff82d3d3f686660c5181f"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTHRD1.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTHRD1.png",
-			"sourceSHA256": "7f29fd4dcbe09c52191e8513cc2f481f9fd6cb8e98ef685599082b78f5510bc3",
-			"outputSHA256": "adc0b3ac007b07bac850516361c29b21eb84f4f82ec9be17e15e8b7f4d829372"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTHRD1.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTHRD1.png",
+			"sourceSHA256" : "7f29fd4dcbe09c52191e8513cc2f481f9fd6cb8e98ef685599082b78f5510bc3",
+			"outputSHA256" : "adc0b3ac007b07bac850516361c29b21eb84f4f82ec9be17e15e8b7f4d829372"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTHRD2.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTHRD2.png",
-			"sourceSHA256": "aa98ce6b62b4cf521e86185a4005b83c90ab5c8d4895dcfdf7cfb888e0925069",
-			"outputSHA256": "7ab336b9c15206a0656128f1ed19a2169f717703b67712188dee0a8e9c755d64"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTHRD2.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTHRD2.png",
+			"sourceSHA256" : "aa98ce6b62b4cf521e86185a4005b83c90ab5c8d4895dcfdf7cfb888e0925069",
+			"outputSHA256" : "7ab336b9c15206a0656128f1ed19a2169f717703b67712188dee0a8e9c755d64"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTHRD3.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTHRD3.png",
-			"sourceSHA256": "0d99b744b9b713ac305a6b2841301a025190c3e5e8a33bf33b5b991a967ca62e",
-			"outputSHA256": "0579356c7911bb21783ebbbe38a1346d2c602dedb1b28bbef5d95914be6ee319"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTHRD3.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTHRD3.png",
+			"sourceSHA256" : "0d99b744b9b713ac305a6b2841301a025190c3e5e8a33bf33b5b991a967ca62e",
+			"outputSHA256" : "0579356c7911bb21783ebbbe38a1346d2c602dedb1b28bbef5d95914be6ee319"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTHRD4.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTHRD4.png",
-			"sourceSHA256": "5ee05c21feaf893ac5f4dc33d6adf142e9f14c78ba891ff4c5519630b1ceb1d0",
-			"outputSHA256": "fdfe6d276fda9e30d69b8e7e881624e10e2a10268e76f46883a1be3bb2c2abb4"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTHRD4.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTHRD4.png",
+			"sourceSHA256" : "5ee05c21feaf893ac5f4dc33d6adf142e9f14c78ba891ff4c5519630b1ceb1d0",
+			"outputSHA256" : "fdfe6d276fda9e30d69b8e7e881624e10e2a10268e76f46883a1be3bb2c2abb4"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTMAG2.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTMAG2.png",
-			"sourceSHA256": "792b9101c4a92fcacb24f4286483930420b121dc4c26d5645bc2df6d60ea04ff",
-			"outputSHA256": "eb162fe0ea46c716c8ed8c12386e5c1107ed0325e9b6aeb35323b22dde769e17"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTMAG2.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTMAG2.png",
+			"sourceSHA256" : "792b9101c4a92fcacb24f4286483930420b121dc4c26d5645bc2df6d60ea04ff",
+			"outputSHA256" : "eb162fe0ea46c716c8ed8c12386e5c1107ed0325e9b6aeb35323b22dde769e17"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTMAG3.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTMAG3.png",
-			"sourceSHA256": "792b9101c4a92fcacb24f4286483930420b121dc4c26d5645bc2df6d60ea04ff",
-			"outputSHA256": "eb162fe0ea46c716c8ed8c12386e5c1107ed0325e9b6aeb35323b22dde769e17"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTMAG3.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTMAG3.png",
+			"sourceSHA256" : "792b9101c4a92fcacb24f4286483930420b121dc4c26d5645bc2df6d60ea04ff",
+			"outputSHA256" : "eb162fe0ea46c716c8ed8c12386e5c1107ed0325e9b6aeb35323b22dde769e17"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTMAG4.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTMAG4.png",
-			"sourceSHA256": "792b9101c4a92fcacb24f4286483930420b121dc4c26d5645bc2df6d60ea04ff",
-			"outputSHA256": "eb162fe0ea46c716c8ed8c12386e5c1107ed0325e9b6aeb35323b22dde769e17"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTMAG4.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTMAG4.png",
+			"sourceSHA256" : "792b9101c4a92fcacb24f4286483930420b121dc4c26d5645bc2df6d60ea04ff",
+			"outputSHA256" : "eb162fe0ea46c716c8ed8c12386e5c1107ed0325e9b6aeb35323b22dde769e17"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTMAG5.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTMAG5.png",
-			"sourceSHA256": "792b9101c4a92fcacb24f4286483930420b121dc4c26d5645bc2df6d60ea04ff",
-			"outputSHA256": "eb162fe0ea46c716c8ed8c12386e5c1107ed0325e9b6aeb35323b22dde769e17"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTMAG5.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTMAG5.png",
+			"sourceSHA256" : "792b9101c4a92fcacb24f4286483930420b121dc4c26d5645bc2df6d60ea04ff",
+			"outputSHA256" : "eb162fe0ea46c716c8ed8c12386e5c1107ed0325e9b6aeb35323b22dde769e17"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTMAGE.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTMAGE.png",
-			"sourceSHA256": "792b9101c4a92fcacb24f4286483930420b121dc4c26d5645bc2df6d60ea04ff",
-			"outputSHA256": "eb162fe0ea46c716c8ed8c12386e5c1107ed0325e9b6aeb35323b22dde769e17"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTMAGE.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTMAGE.png",
+			"sourceSHA256" : "792b9101c4a92fcacb24f4286483930420b121dc4c26d5645bc2df6d60ea04ff",
+			"outputSHA256" : "eb162fe0ea46c716c8ed8c12386e5c1107ed0325e9b6aeb35323b22dde769e17"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTMARK.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTMARK.png",
-			"sourceSHA256": "572fabba0a4dd4969c6edafd8549cc7f4f4bc8aa61e5bd7a74677f16d0e5ac56",
-			"outputSHA256": "7991a374d8c952b60b660b168ed2017739557aca698cdebd55178314cea77518"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTMARK.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTMARK.png",
+			"sourceSHA256" : "572fabba0a4dd4969c6edafd8549cc7f4f4bc8aa61e5bd7a74677f16d0e5ac56",
+			"outputSHA256" : "7991a374d8c952b60b660b168ed2017739557aca698cdebd55178314cea77518"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTSILO.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTSILO.png",
-			"sourceSHA256": "90415f42142f0b41d7ae2c804c530b4cb004f1e0f2bd2cf73cab711283791798",
-			"outputSHA256": "d7a2434af4511f00ac38b34334b47104040a82b001007ef681424d59dae13fbf"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTSILO.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTSILO.png",
+			"sourceSHA256" : "90415f42142f0b41d7ae2c804c530b4cb004f1e0f2bd2cf73cab711283791798",
+			"outputSHA256" : "d7a2434af4511f00ac38b34334b47104040a82b001007ef681424d59dae13fbf"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTSPE2.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTSPE2.png",
-			"sourceSHA256": "75056d8dcbf3b9cb6c5148f7a8a0b2d67e53533428b089292ecf9ee4456d3176",
-			"outputSHA256": "bc772e27085350ef6cdcbe651a2ea8223eeea710fcddc4b5b0168b625a6d2145"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTSPE2.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTSPE2.png",
+			"sourceSHA256" : "75056d8dcbf3b9cb6c5148f7a8a0b2d67e53533428b089292ecf9ee4456d3176",
+			"outputSHA256" : "bc772e27085350ef6cdcbe651a2ea8223eeea710fcddc4b5b0168b625a6d2145"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTSPE3.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTSPE3.png",
-			"sourceSHA256": "37609fc07c266d76f818894528ce46aacbbfa6fe965db92c805cf7028f08ef46",
-			"outputSHA256": "aee62652e665273e04dc113b0d0d6f6d234490da5094270e924b23792752e646"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTSPE3.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTSPE3.png",
+			"sourceSHA256" : "37609fc07c266d76f818894528ce46aacbbfa6fe965db92c805cf7028f08ef46",
+			"outputSHA256" : "aee62652e665273e04dc113b0d0d6f6d234490da5094270e924b23792752e646"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTSPEC.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTSPEC.png",
-			"sourceSHA256": "75056d8dcbf3b9cb6c5148f7a8a0b2d67e53533428b089292ecf9ee4456d3176",
-			"outputSHA256": "bc772e27085350ef6cdcbe651a2ea8223eeea710fcddc4b5b0168b625a6d2145"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTSPEC.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTSPEC.png",
+			"sourceSHA256" : "75056d8dcbf3b9cb6c5148f7a8a0b2d67e53533428b089292ecf9ee4456d3176",
+			"outputSHA256" : "bc772e27085350ef6cdcbe651a2ea8223eeea710fcddc4b5b0168b625a6d2145"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTTVRN.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTTVRN.png",
-			"sourceSHA256": "3a62bc98581347d9c2627985e0f7436d664c10e0c137abffbb0a19f95c7e4489",
-			"outputSHA256": "fc4549d0dadc85af0d2ed39b36653b71e2ee0dae9550beb9b95e80ff47eb3e5c"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTTVRN.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTTVRN.png",
+			"sourceSHA256" : "3a62bc98581347d9c2627985e0f7436d664c10e0c137abffbb0a19f95c7e4489",
+			"outputSHA256" : "fc4549d0dadc85af0d2ed39b36653b71e2ee0dae9550beb9b95e80ff47eb3e5c"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_1.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTdw_1.png",
-			"sourceSHA256": "c508bd03e9a7b46d3b2897ddec30397d37aa9cc740ac59ffb666443406d6c767",
-			"outputSHA256": "9edf66c1ad426ea6b0d0cede46b2d9d0fa8c83d4a77d8dda3dbe831e40dbeab8"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_1.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTdw_1.png",
+			"sourceSHA256" : "c508bd03e9a7b46d3b2897ddec30397d37aa9cc740ac59ffb666443406d6c767",
+			"outputSHA256" : "9edf66c1ad426ea6b0d0cede46b2d9d0fa8c83d4a77d8dda3dbe831e40dbeab8"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_2.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTdw_2.png",
-			"sourceSHA256": "70f53b7ebe4c3d87cf3dbdcd1cf21c2f6b48d5f5165cf08c937a824efb80fd68",
-			"outputSHA256": "bdefcecbf6564b33edab9624325d0c577c431b89581a8793afb5cc24ed319c58"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_2.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTdw_2.png",
+			"sourceSHA256" : "70f53b7ebe4c3d87cf3dbdcd1cf21c2f6b48d5f5165cf08c937a824efb80fd68",
+			"outputSHA256" : "bdefcecbf6564b33edab9624325d0c577c431b89581a8793afb5cc24ed319c58"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_3.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTdw_3.png",
-			"sourceSHA256": "2c4fbf12481f7c8faacae4eeda4c7fc4e279efb50b9c84df11878030d544511f",
-			"outputSHA256": "87cd7629f6412ae8f408cc769dfce1af311291424f85f427b1f4230a86fed3eb"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_3.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTdw_3.png",
+			"sourceSHA256" : "2c4fbf12481f7c8faacae4eeda4c7fc4e279efb50b9c84df11878030d544511f",
+			"outputSHA256" : "87cd7629f6412ae8f408cc769dfce1af311291424f85f427b1f4230a86fed3eb"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_4.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTdw_4.png",
-			"sourceSHA256": "763b0399e461ffded9130797c75439d1ff5414197003eb19c92b39b1e053fd3e",
-			"outputSHA256": "e8e769ef130d221ef2371e17bec78282baa505c183b5041727882b6245dc6905"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_4.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTdw_4.png",
+			"sourceSHA256" : "763b0399e461ffded9130797c75439d1ff5414197003eb19c92b39b1e053fd3e",
+			"outputSHA256" : "e8e769ef130d221ef2371e17bec78282baa505c183b5041727882b6245dc6905"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_5.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTdw_5.png",
-			"sourceSHA256": "c27fd2a3e63d7e38326e48949778ac3c89e1ee55b960343f6763fb596e477c2f",
-			"outputSHA256": "d7bd5c702f8026b7346f5e1ff8b8e84ed00837c758e78f2a05915d938ea6f318"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_5.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTdw_5.png",
+			"sourceSHA256" : "c27fd2a3e63d7e38326e48949778ac3c89e1ee55b960343f6763fb596e477c2f",
+			"outputSHA256" : "d7bd5c702f8026b7346f5e1ff8b8e84ed00837c758e78f2a05915d938ea6f318"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_6.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTdw_6.png",
-			"sourceSHA256": "34fa17dd4bdd194d267e26faa70e1644fbd943ffe606abed5e506faeecba1dd2",
-			"outputSHA256": "e3327c54785211084c53d598139362a75bae7ac946a6bb1fded6a3c6aa14fe80"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTdw_6.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTdw_6.png",
+			"sourceSHA256" : "34fa17dd4bdd194d267e26faa70e1644fbd943ffe606abed5e506faeecba1dd2",
+			"outputSHA256" : "e3327c54785211084c53d598139362a75bae7ac946a6bb1fded6a3c6aa14fe80"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTup_0.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTup_0.png",
-			"sourceSHA256": "86365a8cb0a90ad1394e80904313c2e795ca69bfef9d75008a821976c2a14109",
-			"outputSHA256": "1c832e14029a34a5e4a1dc559b3ba63a1f17d10c26dd8c80a35639831e6a1a6b"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTup_0.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTup_0.png",
+			"sourceSHA256" : "86365a8cb0a90ad1394e80904313c2e795ca69bfef9d75008a821976c2a14109",
+			"outputSHA256" : "1c832e14029a34a5e4a1dc559b3ba63a1f17d10c26dd8c80a35639831e6a1a6b"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTup_1.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTup_1.png",
-			"sourceSHA256": "6ac11de1e3afc12619f2ab1b292a5b46febe9ae0a2423b4127bd46476ec871e6",
-			"outputSHA256": "d5267d15fb119e776543884feaaedfff04db5e5355dc6e7618f6b64bbaf5f6c9"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTup_1.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTup_1.png",
+			"sourceSHA256" : "6ac11de1e3afc12619f2ab1b292a5b46febe9ae0a2423b4127bd46476ec871e6",
+			"outputSHA256" : "d5267d15fb119e776543884feaaedfff04db5e5355dc6e7618f6b64bbaf5f6c9"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTup_2.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTup_2.png",
-			"sourceSHA256": "70f53b7ebe4c3d87cf3dbdcd1cf21c2f6b48d5f5165cf08c937a824efb80fd68",
-			"outputSHA256": "bdefcecbf6564b33edab9624325d0c577c431b89581a8793afb5cc24ed319c58"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTup_2.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTup_2.png",
+			"sourceSHA256" : "70f53b7ebe4c3d87cf3dbdcd1cf21c2f6b48d5f5165cf08c937a824efb80fd68",
+			"outputSHA256" : "bdefcecbf6564b33edab9624325d0c577c431b89581a8793afb5cc24ed319c58"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTup_3.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTup_3.png",
-			"sourceSHA256": "2c4fbf12481f7c8faacae4eeda4c7fc4e279efb50b9c84df11878030d544511f",
-			"outputSHA256": "87cd7629f6412ae8f408cc769dfce1af311291424f85f427b1f4230a86fed3eb"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTup_3.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTup_3.png",
+			"sourceSHA256" : "2c4fbf12481f7c8faacae4eeda4c7fc4e279efb50b9c84df11878030d544511f",
+			"outputSHA256" : "87cd7629f6412ae8f408cc769dfce1af311291424f85f427b1f4230a86fed3eb"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTup_4.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTup_4.png",
-			"sourceSHA256": "93cc73b48b2bc508715acabda5b30cea7b39ed248560a944ad8c41c84e214386",
-			"outputSHA256": "e7d9c342b3ebfb91ae23c78824d592b66bd37e1b1c62dd02131e52b1f868446f"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTup_4.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTup_4.png",
+			"sourceSHA256" : "93cc73b48b2bc508715acabda5b30cea7b39ed248560a944ad8c41c84e214386",
+			"outputSHA256" : "e7d9c342b3ebfb91ae23c78824d592b66bd37e1b1c62dd02131e52b1f868446f"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTup_5.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTup_5.png",
-			"sourceSHA256": "c27fd2a3e63d7e38326e48949778ac3c89e1ee55b960343f6763fb596e477c2f",
-			"outputSHA256": "d7bd5c702f8026b7346f5e1ff8b8e84ed00837c758e78f2a05915d938ea6f318"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTup_5.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTup_5.png",
+			"sourceSHA256" : "c27fd2a3e63d7e38326e48949778ac3c89e1ee55b960343f6763fb596e477c2f",
+			"outputSHA256" : "d7bd5c702f8026b7346f5e1ff8b8e84ed00837c758e78f2a05915d938ea6f318"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-area/TZCTup_6.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTup_6.png",
-			"sourceSHA256": "34fa17dd4bdd194d267e26faa70e1644fbd943ffe606abed5e506faeecba1dd2",
-			"outputSHA256": "e3327c54785211084c53d598139362a75bae7ac946a6bb1fded6a3c6aa14fe80"
+			"source" : "Content/Data/cathedral/town-screen/buildings-area/TZCTup_6.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-area/TZCTup_6.png",
+			"sourceSHA256" : "34fa17dd4bdd194d267e26faa70e1644fbd943ffe606abed5e506faeecba1dd2",
+			"outputSHA256" : "e3327c54785211084c53d598139362a75bae7ac946a6bb1fded6a3c6aa14fe80"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTBLAK.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTBLAK.png",
-			"sourceSHA256": "b50f5267b91f0f05dd1cb027257c0e2bc59101626e389fce130a9070e19344a3",
-			"outputSHA256": "e383f321ef548e0e946d4769a01b9a55e83946691a0661a725ad120b83ecafcd"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTBLAK.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTBLAK.png",
+			"sourceSHA256" : "b50f5267b91f0f05dd1cb027257c0e2bc59101626e389fce130a9070e19344a3",
+			"outputSHA256" : "e383f321ef548e0e946d4769a01b9a55e83946691a0661a725ad120b83ecafcd"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTCAS2.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTCAS2.png",
-			"sourceSHA256": "a9ee68da49776b3746079982144e5765b3a10f625b4cdf6c5109aba633e0920d",
-			"outputSHA256": "4ef3f49cb42b1a1aa80a84ef723f2030cda2ba4956bd07a5f2ad15754742e89a"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTCAS2.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTCAS2.png",
+			"sourceSHA256" : "a9ee68da49776b3746079982144e5765b3a10f625b4cdf6c5109aba633e0920d",
+			"outputSHA256" : "4ef3f49cb42b1a1aa80a84ef723f2030cda2ba4956bd07a5f2ad15754742e89a"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTCAS3.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTCAS3.png",
-			"sourceSHA256": "e529a589953c29e69475ef5145795eb469cb4fbce1e429bfd5b10f95d4b55f40",
-			"outputSHA256": "861b76eb82f67be7a5af5966bafcf887a81a3570f9557438b24e0980282ec04b"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTCAS3.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTCAS3.png",
+			"sourceSHA256" : "e529a589953c29e69475ef5145795eb469cb4fbce1e429bfd5b10f95d4b55f40",
+			"outputSHA256" : "861b76eb82f67be7a5af5966bafcf887a81a3570f9557438b24e0980282ec04b"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTCSTL.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTCSTL.png",
-			"sourceSHA256": "a9ee68da49776b3746079982144e5765b3a10f625b4cdf6c5109aba633e0920d",
-			"outputSHA256": "4ef3f49cb42b1a1aa80a84ef723f2030cda2ba4956bd07a5f2ad15754742e89a"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTCSTL.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTCSTL.png",
+			"sourceSHA256" : "a9ee68da49776b3746079982144e5765b3a10f625b4cdf6c5109aba633e0920d",
+			"outputSHA256" : "4ef3f49cb42b1a1aa80a84ef723f2030cda2ba4956bd07a5f2ad15754742e89a"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTDW_0.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTDW_0.png",
-			"sourceSHA256": "59d2124f759f2061df7600ccfeafd21d695de2d389ac8e008e40286543e208a0",
-			"outputSHA256": "e80d09837bc99d5325b509de51636a8646d2594702af5b43b23299c3a31550ce"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTDW_0.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTDW_0.png",
+			"sourceSHA256" : "59d2124f759f2061df7600ccfeafd21d695de2d389ac8e008e40286543e208a0",
+			"outputSHA256" : "e80d09837bc99d5325b509de51636a8646d2594702af5b43b23299c3a31550ce"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTHAL2.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTHAL2.png",
-			"sourceSHA256": "0e673c2e77f581062edf1c656f280ce1b08d7921661fcc7768ca7b713d4d8494",
-			"outputSHA256": "13230402d216f4ce26058af3575e0f8fce3bd9c6fecae392de40cb448e48a9e6"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTHAL2.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTHAL2.png",
+			"sourceSHA256" : "0e673c2e77f581062edf1c656f280ce1b08d7921661fcc7768ca7b713d4d8494",
+			"outputSHA256" : "13230402d216f4ce26058af3575e0f8fce3bd9c6fecae392de40cb448e48a9e6"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTHAL3.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTHAL3.png",
-			"sourceSHA256": "ebf97ae3509fb635442cd8d44f9424ebb5f2514a809720812acf15514d9a42d7",
-			"outputSHA256": "117ebd83b97f1bc566ab97a614d041fc6e5e43f5d667ac12e033207815aba514"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTHAL3.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTHAL3.png",
+			"sourceSHA256" : "ebf97ae3509fb635442cd8d44f9424ebb5f2514a809720812acf15514d9a42d7",
+			"outputSHA256" : "117ebd83b97f1bc566ab97a614d041fc6e5e43f5d667ac12e033207815aba514"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTHAL4.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTHAL4.png",
-			"sourceSHA256": "ebf97ae3509fb635442cd8d44f9424ebb5f2514a809720812acf15514d9a42d7",
-			"outputSHA256": "117ebd83b97f1bc566ab97a614d041fc6e5e43f5d667ac12e033207815aba514"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTHAL4.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTHAL4.png",
+			"sourceSHA256" : "ebf97ae3509fb635442cd8d44f9424ebb5f2514a809720812acf15514d9a42d7",
+			"outputSHA256" : "117ebd83b97f1bc566ab97a614d041fc6e5e43f5d667ac12e033207815aba514"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTHALL.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTHALL.png",
-			"sourceSHA256": "0e673c2e77f581062edf1c656f280ce1b08d7921661fcc7768ca7b713d4d8494",
-			"outputSHA256": "13230402d216f4ce26058af3575e0f8fce3bd9c6fecae392de40cb448e48a9e6"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTHALL.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTHALL.png",
+			"sourceSHA256" : "0e673c2e77f581062edf1c656f280ce1b08d7921661fcc7768ca7b713d4d8494",
+			"outputSHA256" : "13230402d216f4ce26058af3575e0f8fce3bd9c6fecae392de40cb448e48a9e6"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTHOLY.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTHOLY.png",
-			"sourceSHA256": "f7f1ac607119de14c9d3182f3c9e4b8bdfc63d127c4593f18c220c2e8902efb2",
-			"outputSHA256": "383e12b1d01b494edf5779903f94d700c16f5d25dc70169eb6e1a3ca8cb9d0be"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTHOLY.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTHOLY.png",
+			"sourceSHA256" : "f7f1ac607119de14c9d3182f3c9e4b8bdfc63d127c4593f18c220c2e8902efb2",
+			"outputSHA256" : "383e12b1d01b494edf5779903f94d700c16f5d25dc70169eb6e1a3ca8cb9d0be"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTHRD1.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTHRD1.png",
-			"sourceSHA256": "ca4c38a8e962ea93655c2e4945ad183d2ea5663da5c9a7b4cfaddc885f434691",
-			"outputSHA256": "cd564d083d2de3f1509740dcdac0e1387e57711a9d347d9a2e2b4dc226a66ce2"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTHRD1.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTHRD1.png",
+			"sourceSHA256" : "ca4c38a8e962ea93655c2e4945ad183d2ea5663da5c9a7b4cfaddc885f434691",
+			"outputSHA256" : "cd564d083d2de3f1509740dcdac0e1387e57711a9d347d9a2e2b4dc226a66ce2"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTHRD2.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTHRD2.png",
-			"sourceSHA256": "d647b5ea12fbf04bcbcafee76b2d042df1ee245d3db62e01b84d9fdf14327184",
-			"outputSHA256": "4313800e2f9ebd6bb1548d35a2ac7615ad007467e70ba97649e59b3ec5c7ea91"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTHRD2.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTHRD2.png",
+			"sourceSHA256" : "d647b5ea12fbf04bcbcafee76b2d042df1ee245d3db62e01b84d9fdf14327184",
+			"outputSHA256" : "4313800e2f9ebd6bb1548d35a2ac7615ad007467e70ba97649e59b3ec5c7ea91"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTHRD3.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTHRD3.png",
-			"sourceSHA256": "c315fa7d59e0c73cd8f3c97f72412e129d89839da32adec8cd72b692fa190b0f",
-			"outputSHA256": "696a584cd6bca52c0d0743ce920877058c512d53bbe649727c9e5586f6dec84c"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTHRD3.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTHRD3.png",
+			"sourceSHA256" : "c315fa7d59e0c73cd8f3c97f72412e129d89839da32adec8cd72b692fa190b0f",
+			"outputSHA256" : "696a584cd6bca52c0d0743ce920877058c512d53bbe649727c9e5586f6dec84c"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTHRD4.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTHRD4.png",
-			"sourceSHA256": "6847fd9e3d90dd846d324bc44eb72a173d2e24050fe122172604c259ec989063",
-			"outputSHA256": "e2bf9a9a0fcaa9a84cb88f90529a6c53b0737087c4867b32048eea679afcf885"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTHRD4.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTHRD4.png",
+			"sourceSHA256" : "6847fd9e3d90dd846d324bc44eb72a173d2e24050fe122172604c259ec989063",
+			"outputSHA256" : "e2bf9a9a0fcaa9a84cb88f90529a6c53b0737087c4867b32048eea679afcf885"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTMAG2.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTMAG2.png",
-			"sourceSHA256": "f07d54d94bd7a85eaeca837e7cfe67942d30b53baf3416ae8586982690d36968",
-			"outputSHA256": "e8497fde87e4598e19aa103826e3df9b6e62623e3862605d517cdf25c7342775"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTMAG2.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTMAG2.png",
+			"sourceSHA256" : "f07d54d94bd7a85eaeca837e7cfe67942d30b53baf3416ae8586982690d36968",
+			"outputSHA256" : "e8497fde87e4598e19aa103826e3df9b6e62623e3862605d517cdf25c7342775"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTMAG3.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTMAG3.png",
-			"sourceSHA256": "f07d54d94bd7a85eaeca837e7cfe67942d30b53baf3416ae8586982690d36968",
-			"outputSHA256": "e8497fde87e4598e19aa103826e3df9b6e62623e3862605d517cdf25c7342775"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTMAG3.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTMAG3.png",
+			"sourceSHA256" : "f07d54d94bd7a85eaeca837e7cfe67942d30b53baf3416ae8586982690d36968",
+			"outputSHA256" : "e8497fde87e4598e19aa103826e3df9b6e62623e3862605d517cdf25c7342775"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTMAG4.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTMAG4.png",
-			"sourceSHA256": "f07d54d94bd7a85eaeca837e7cfe67942d30b53baf3416ae8586982690d36968",
-			"outputSHA256": "e8497fde87e4598e19aa103826e3df9b6e62623e3862605d517cdf25c7342775"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTMAG4.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTMAG4.png",
+			"sourceSHA256" : "f07d54d94bd7a85eaeca837e7cfe67942d30b53baf3416ae8586982690d36968",
+			"outputSHA256" : "e8497fde87e4598e19aa103826e3df9b6e62623e3862605d517cdf25c7342775"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTMAG5.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTMAG5.png",
-			"sourceSHA256": "f07d54d94bd7a85eaeca837e7cfe67942d30b53baf3416ae8586982690d36968",
-			"outputSHA256": "e8497fde87e4598e19aa103826e3df9b6e62623e3862605d517cdf25c7342775"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTMAG5.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTMAG5.png",
+			"sourceSHA256" : "f07d54d94bd7a85eaeca837e7cfe67942d30b53baf3416ae8586982690d36968",
+			"outputSHA256" : "e8497fde87e4598e19aa103826e3df9b6e62623e3862605d517cdf25c7342775"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTMAGE.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTMAGE.png",
-			"sourceSHA256": "f07d54d94bd7a85eaeca837e7cfe67942d30b53baf3416ae8586982690d36968",
-			"outputSHA256": "e8497fde87e4598e19aa103826e3df9b6e62623e3862605d517cdf25c7342775"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTMAGE.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTMAGE.png",
+			"sourceSHA256" : "f07d54d94bd7a85eaeca837e7cfe67942d30b53baf3416ae8586982690d36968",
+			"outputSHA256" : "e8497fde87e4598e19aa103826e3df9b6e62623e3862605d517cdf25c7342775"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTMARK.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTMARK.png",
-			"sourceSHA256": "31163fabf00471856593d93a9ecf1afec18fbd1748ae4483d62bb3fdc5e6388d",
-			"outputSHA256": "b4f215f1709812343bd55be84eadcba7263f912201c4d7cfa7d3d8a7e7dd0356"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTMARK.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTMARK.png",
+			"sourceSHA256" : "31163fabf00471856593d93a9ecf1afec18fbd1748ae4483d62bb3fdc5e6388d",
+			"outputSHA256" : "b4f215f1709812343bd55be84eadcba7263f912201c4d7cfa7d3d8a7e7dd0356"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTSILO.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTSILO.png",
-			"sourceSHA256": "4c226b8a72cb4f5d3c429964833965a4e5b21de73f3c403d2928ee619fe147ce",
-			"outputSHA256": "35314d75ea95fbfd6efff44a3d51dfa87b7b50a1bb9b24cf2da8550f2115367d"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTSILO.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTSILO.png",
+			"sourceSHA256" : "4c226b8a72cb4f5d3c429964833965a4e5b21de73f3c403d2928ee619fe147ce",
+			"outputSHA256" : "35314d75ea95fbfd6efff44a3d51dfa87b7b50a1bb9b24cf2da8550f2115367d"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTSPE2.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTSPE2.png",
-			"sourceSHA256": "59e02a52905e40a4a5f2b8a5c84ebde7aba9776ebba3170e647b6ee12549e7c4",
-			"outputSHA256": "92ef1f9680c64b6ac832c7713552d1b7f639cea003807dc1e52959fe514b9c2b"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTSPE2.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTSPE2.png",
+			"sourceSHA256" : "59e02a52905e40a4a5f2b8a5c84ebde7aba9776ebba3170e647b6ee12549e7c4",
+			"outputSHA256" : "92ef1f9680c64b6ac832c7713552d1b7f639cea003807dc1e52959fe514b9c2b"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTSPE3.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTSPE3.png",
-			"sourceSHA256": "a9a20ee88c751e6cfb014ff653b7cea59d5c31554c4e815ebfb0d439ac61a6d7",
-			"outputSHA256": "fee438dcc4cf1cacd1d8ba962b2c63719e3fa217cb527fd005c48396871d3aac"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTSPE3.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTSPE3.png",
+			"sourceSHA256" : "a9a20ee88c751e6cfb014ff653b7cea59d5c31554c4e815ebfb0d439ac61a6d7",
+			"outputSHA256" : "fee438dcc4cf1cacd1d8ba962b2c63719e3fa217cb527fd005c48396871d3aac"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTSPEC.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTSPEC.png",
-			"sourceSHA256": "59e02a52905e40a4a5f2b8a5c84ebde7aba9776ebba3170e647b6ee12549e7c4",
-			"outputSHA256": "92ef1f9680c64b6ac832c7713552d1b7f639cea003807dc1e52959fe514b9c2b"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTSPEC.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTSPEC.png",
+			"sourceSHA256" : "59e02a52905e40a4a5f2b8a5c84ebde7aba9776ebba3170e647b6ee12549e7c4",
+			"outputSHA256" : "92ef1f9680c64b6ac832c7713552d1b7f639cea003807dc1e52959fe514b9c2b"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTTVRN.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTTVRN.png",
-			"sourceSHA256": "2fbdfe0c6e920726b03fca7bae7711908dd5ed775560b4040459834ee5a53f55",
-			"outputSHA256": "bc4b5cc7820053a41514d1177b736cf001f666654ba453a32cae2e1cf4a04144"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTTVRN.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTTVRN.png",
+			"sourceSHA256" : "2fbdfe0c6e920726b03fca7bae7711908dd5ed775560b4040459834ee5a53f55",
+			"outputSHA256" : "bc4b5cc7820053a41514d1177b736cf001f666654ba453a32cae2e1cf4a04144"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_1.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTdw_1.png",
-			"sourceSHA256": "4ae94a7eaf0aaa17ed8469a09faa98f83fec7cd7f43c4e7ea256e7ce74b1a970",
-			"outputSHA256": "63b323a06194e9c9132952fcc6685d04f7d505f11a04bb6b73f31d6f669917a7"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_1.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTdw_1.png",
+			"sourceSHA256" : "4ae94a7eaf0aaa17ed8469a09faa98f83fec7cd7f43c4e7ea256e7ce74b1a970",
+			"outputSHA256" : "63b323a06194e9c9132952fcc6685d04f7d505f11a04bb6b73f31d6f669917a7"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_2.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTdw_2.png",
-			"sourceSHA256": "2ef33d4f6c6ff7158e731b0657cbbac4581cfd27842cb1dee86ecf2aee17de10",
-			"outputSHA256": "46d206e5578bc220cbbc3227c944858f61c4c70f43f9143bed4a95a8f912c350"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_2.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTdw_2.png",
+			"sourceSHA256" : "2ef33d4f6c6ff7158e731b0657cbbac4581cfd27842cb1dee86ecf2aee17de10",
+			"outputSHA256" : "46d206e5578bc220cbbc3227c944858f61c4c70f43f9143bed4a95a8f912c350"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_3.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTdw_3.png",
-			"sourceSHA256": "68294313672815314efda53540c6bd3146c148265cc54c9ebe361b965afdd81a",
-			"outputSHA256": "971074c1299579227c59fae4b8c2b8597d9306ad6f8733caeebcb91ce4ab0546"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_3.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTdw_3.png",
+			"sourceSHA256" : "68294313672815314efda53540c6bd3146c148265cc54c9ebe361b965afdd81a",
+			"outputSHA256" : "971074c1299579227c59fae4b8c2b8597d9306ad6f8733caeebcb91ce4ab0546"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_4.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTdw_4.png",
-			"sourceSHA256": "d98526778017336f68d23d01a94e016e99fb21cfb9913c80d200647367f0c36f",
-			"outputSHA256": "da347182156140b6be9e6bf1a2a530e45ead325dd75f34ebc606539ea941b74f"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_4.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTdw_4.png",
+			"sourceSHA256" : "d98526778017336f68d23d01a94e016e99fb21cfb9913c80d200647367f0c36f",
+			"outputSHA256" : "da347182156140b6be9e6bf1a2a530e45ead325dd75f34ebc606539ea941b74f"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_5.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTdw_5.png",
-			"sourceSHA256": "eff1f21cf42c827ffd2bbb8b5c71dff9045ed916389a9b74375c0b5c3081e089",
-			"outputSHA256": "56c29b047b01fc47d67d162ea624171cea35514ee51daf524654ff3af2b3ba08"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_5.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTdw_5.png",
+			"sourceSHA256" : "eff1f21cf42c827ffd2bbb8b5c71dff9045ed916389a9b74375c0b5c3081e089",
+			"outputSHA256" : "56c29b047b01fc47d67d162ea624171cea35514ee51daf524654ff3af2b3ba08"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_6.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTdw_6.png",
-			"sourceSHA256": "986950908b4ac8b614258582c9269118e5e8016dd72ccf54370444f15d2db65f",
-			"outputSHA256": "313a6fab52390d8e9c33cfc2b0e1d16b906b5b918fccff16074b061126c32c02"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTdw_6.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTdw_6.png",
+			"sourceSHA256" : "986950908b4ac8b614258582c9269118e5e8016dd72ccf54370444f15d2db65f",
+			"outputSHA256" : "313a6fab52390d8e9c33cfc2b0e1d16b906b5b918fccff16074b061126c32c02"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTup_0.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTup_0.png",
-			"sourceSHA256": "d90b15a8b3ad573fd451297a57e1b9a56d1edb96c1d3392f1224b31e47e30cca",
-			"outputSHA256": "37623d94dcd8fcdae2b1b0a950cc848d95bc79b7685b2a63513f2779df70b9a2"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTup_0.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTup_0.png",
+			"sourceSHA256" : "d90b15a8b3ad573fd451297a57e1b9a56d1edb96c1d3392f1224b31e47e30cca",
+			"outputSHA256" : "37623d94dcd8fcdae2b1b0a950cc848d95bc79b7685b2a63513f2779df70b9a2"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTup_1.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTup_1.png",
-			"sourceSHA256": "16bd140d105a0a452c15d49b078d8ee6aa189d0e44ffbe5d94b8cba8b572c172",
-			"outputSHA256": "5ff1a35bc59acbfec77d470ad2c9e5a9c0f42f5ecc171313bc0aeb83a53d2709"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTup_1.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTup_1.png",
+			"sourceSHA256" : "16bd140d105a0a452c15d49b078d8ee6aa189d0e44ffbe5d94b8cba8b572c172",
+			"outputSHA256" : "5ff1a35bc59acbfec77d470ad2c9e5a9c0f42f5ecc171313bc0aeb83a53d2709"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTup_2.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTup_2.png",
-			"sourceSHA256": "2ef33d4f6c6ff7158e731b0657cbbac4581cfd27842cb1dee86ecf2aee17de10",
-			"outputSHA256": "46d206e5578bc220cbbc3227c944858f61c4c70f43f9143bed4a95a8f912c350"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTup_2.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTup_2.png",
+			"sourceSHA256" : "2ef33d4f6c6ff7158e731b0657cbbac4581cfd27842cb1dee86ecf2aee17de10",
+			"outputSHA256" : "46d206e5578bc220cbbc3227c944858f61c4c70f43f9143bed4a95a8f912c350"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTup_3.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTup_3.png",
-			"sourceSHA256": "68294313672815314efda53540c6bd3146c148265cc54c9ebe361b965afdd81a",
-			"outputSHA256": "971074c1299579227c59fae4b8c2b8597d9306ad6f8733caeebcb91ce4ab0546"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTup_3.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTup_3.png",
+			"sourceSHA256" : "68294313672815314efda53540c6bd3146c148265cc54c9ebe361b965afdd81a",
+			"outputSHA256" : "971074c1299579227c59fae4b8c2b8597d9306ad6f8733caeebcb91ce4ab0546"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTup_4.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTup_4.png",
-			"sourceSHA256": "df408ae2bb61defb76df6bee2e8aeec49e07d634fffa27b88fe49b66d1c0c467",
-			"outputSHA256": "fe68bc8f6e5e5c62b0be477101531a8f03f1e4fa1e4f1f5f73ee202e253c0a31"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTup_4.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTup_4.png",
+			"sourceSHA256" : "df408ae2bb61defb76df6bee2e8aeec49e07d634fffa27b88fe49b66d1c0c467",
+			"outputSHA256" : "fe68bc8f6e5e5c62b0be477101531a8f03f1e4fa1e4f1f5f73ee202e253c0a31"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTup_5.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTup_5.png",
-			"sourceSHA256": "eff1f21cf42c827ffd2bbb8b5c71dff9045ed916389a9b74375c0b5c3081e089",
-			"outputSHA256": "56c29b047b01fc47d67d162ea624171cea35514ee51daf524654ff3af2b3ba08"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTup_5.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTup_5.png",
+			"sourceSHA256" : "eff1f21cf42c827ffd2bbb8b5c71dff9045ed916389a9b74375c0b5c3081e089",
+			"outputSHA256" : "56c29b047b01fc47d67d162ea624171cea35514ee51daf524654ff3af2b3ba08"
 		},
 		{
-			"source": "Content/Data/cathedral/town-screen/buildings-border/TOCTup_6.bmp",
-			"output": "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTup_6.png",
-			"sourceSHA256": "986950908b4ac8b614258582c9269118e5e8016dd72ccf54370444f15d2db65f",
-			"outputSHA256": "313a6fab52390d8e9c33cfc2b0e1d16b906b5b918fccff16074b061126c32c02"
+			"source" : "Content/Data/cathedral/town-screen/buildings-border/TOCTup_6.bmp",
+			"output" : "Mods/classicTownscreen/Content/Data/cathedralClassic/town-screen/buildings-border/TOCTup_6.png",
+			"sourceSHA256" : "986950908b4ac8b614258582c9269118e5e8016dd72ccf54370444f15d2db65f",
+			"outputSHA256" : "313a6fab52390d8e9c33cfc2b0e1d16b906b5b918fccff16074b061126c32c02"
 		}
 	],
-	"classicDEFs": [
+	"classicDEFs" : [
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTBLAK.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTBLAK.def",
-			"sha256": "caf5033b902da8043c3096251b830d97bc812b630aaa8a8043c683fedaf0e998"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTBLAK.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTBLAK.def",
+			"sha256" : "caf5033b902da8043c3096251b830d97bc812b630aaa8a8043c683fedaf0e998"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTCAS2.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTCAS2.def",
-			"sha256": "c5dc993acfaf5df3d0fd05f52311a95b7edaafda927fcdd07de0de2e110b66d3"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTCAS2.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTCAS2.def",
+			"sha256" : "c5dc993acfaf5df3d0fd05f52311a95b7edaafda927fcdd07de0de2e110b66d3"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTCAS3.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTCAS3.def",
-			"sha256": "d123f9e37f4dd11c645484e02299fd1384e3ec7d81a2ad22664ba71ea6bd24a7"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTCAS3.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTCAS3.def",
+			"sha256" : "d123f9e37f4dd11c645484e02299fd1384e3ec7d81a2ad22664ba71ea6bd24a7"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTCSTL.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTCSTL.def",
-			"sha256": "4e03d69dccee2168e52869af4f22d572a84eaf9b861508bfa8379e05658b9210"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTCSTL.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTCSTL.def",
+			"sha256" : "4e03d69dccee2168e52869af4f22d572a84eaf9b861508bfa8379e05658b9210"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTHAL2.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTHAL2.def",
-			"sha256": "3386ecac2571a2f6bd2d3d3ae62e76b6a13ce5d85e99544ebb3738ae177a432b"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTHAL2.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTHAL2.def",
+			"sha256" : "3386ecac2571a2f6bd2d3d3ae62e76b6a13ce5d85e99544ebb3738ae177a432b"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTHAL3.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTHAL3.def",
-			"sha256": "143d82603cad58ee822452443d4438f517e35dc3e73ded56b474748df90f7d87"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTHAL3.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTHAL3.def",
+			"sha256" : "143d82603cad58ee822452443d4438f517e35dc3e73ded56b474748df90f7d87"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTHAL4.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTHAL4.def",
-			"sha256": "72084ae8ce86177da5cb1b8198c1e44f0e2ea3bd3d4aef23a88bc60ee6c91ff5"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTHAL4.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTHAL4.def",
+			"sha256" : "72084ae8ce86177da5cb1b8198c1e44f0e2ea3bd3d4aef23a88bc60ee6c91ff5"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTHALL.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTHALL.def",
-			"sha256": "473a5c88f2a4880927fc4d1224d962ece8207a7aaa431270ff85fc7ab45a3f71"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTHALL.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTHALL.def",
+			"sha256" : "473a5c88f2a4880927fc4d1224d962ece8207a7aaa431270ff85fc7ab45a3f71"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTHOLY.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTHOLY.def",
-			"sha256": "0d395a83561feb9414cfc85d0b853ade1b2bc4f53bdce1d025e722dbf56c510c"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTHOLY.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTHOLY.def",
+			"sha256" : "0d395a83561feb9414cfc85d0b853ade1b2bc4f53bdce1d025e722dbf56c510c"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTHRD1.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTHRD1.def",
-			"sha256": "9778b3fc5a2ae7a81a541ed2ecf83ba2da59808bae177f649db0da9314c77178"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTHRD1.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTHRD1.def",
+			"sha256" : "9778b3fc5a2ae7a81a541ed2ecf83ba2da59808bae177f649db0da9314c77178"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTHRD2.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTHRD2.def",
-			"sha256": "e259c31bc779e1de374ef85f405f640828ba398b74283450c48279b59b83ea51"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTHRD2.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTHRD2.def",
+			"sha256" : "e259c31bc779e1de374ef85f405f640828ba398b74283450c48279b59b83ea51"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTHRD3.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTHRD3.def",
-			"sha256": "48e35ad1cb142069e54ac37bacc7587f3c09feead27761dada6feacb3aec89cd"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTHRD3.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTHRD3.def",
+			"sha256" : "48e35ad1cb142069e54ac37bacc7587f3c09feead27761dada6feacb3aec89cd"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTHRD4.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTHRD4.def",
-			"sha256": "82d9492bf5bdf809af45e8753352aff35758bb0fe6c46a86767c5adb9d545548"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTHRD4.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTHRD4.def",
+			"sha256" : "82d9492bf5bdf809af45e8753352aff35758bb0fe6c46a86767c5adb9d545548"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTMAG2.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTMAG2.def",
-			"sha256": "f8850087061c841ec865e7106d19af2da1dfd6b0b9de09d25062f9997589b233"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTMAG2.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTMAG2.def",
+			"sha256" : "f8850087061c841ec865e7106d19af2da1dfd6b0b9de09d25062f9997589b233"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTMAG3.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTMAG3.def",
-			"sha256": "2fa5fdd1a3effd125f7c910cb7730f107f89ce848348b26e7d84d1e9980967f2"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTMAG3.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTMAG3.def",
+			"sha256" : "2fa5fdd1a3effd125f7c910cb7730f107f89ce848348b26e7d84d1e9980967f2"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTMAG4.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTMAG4.def",
-			"sha256": "5aca0446f2820dfa5f96e165265ae48cfd25bc5b990ee2afcef11c1bece553ea"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTMAG4.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTMAG4.def",
+			"sha256" : "5aca0446f2820dfa5f96e165265ae48cfd25bc5b990ee2afcef11c1bece553ea"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTMAG5.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTMAG5.def",
-			"sha256": "570f3d4fe9216f42bb7f9e79e18cd315af129fb1af904897629cabfaad39ad20"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTMAG5.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTMAG5.def",
+			"sha256" : "570f3d4fe9216f42bb7f9e79e18cd315af129fb1af904897629cabfaad39ad20"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTMAGE.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTMAGE.def",
-			"sha256": "02e45f7d59a5443fe2cab225fad1ad96bda0e57b43a41abb83f9bb14514ca602"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTMAGE.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTMAGE.def",
+			"sha256" : "02e45f7d59a5443fe2cab225fad1ad96bda0e57b43a41abb83f9bb14514ca602"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTMARK.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTMARK.def",
-			"sha256": "709ab648ffeb6cf6d1bc1571c303966b18825807ddfd69e8c67e2c0fe7bb8ea4"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTMARK.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTMARK.def",
+			"sha256" : "709ab648ffeb6cf6d1bc1571c303966b18825807ddfd69e8c67e2c0fe7bb8ea4"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTSILO.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTSILO.def",
-			"sha256": "07378e056a185f7e63f1d176f3cedddab1367f769427e498dc2dfd90267c60c6"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTSILO.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTSILO.def",
+			"sha256" : "07378e056a185f7e63f1d176f3cedddab1367f769427e498dc2dfd90267c60c6"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTSPE2.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTSPE2.def",
-			"sha256": "2baec31712695a7ed185c25217a344aac9ea7f7e5ba4a1184f278251549fecdd"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTSPE2.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTSPE2.def",
+			"sha256" : "2baec31712695a7ed185c25217a344aac9ea7f7e5ba4a1184f278251549fecdd"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTSPE3.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTSPE3.def",
-			"sha256": "363bda710e1e94d61d31f408e6dc28a1a88372886a8adb570eb660231f41b9c7"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTSPE3.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTSPE3.def",
+			"sha256" : "363bda710e1e94d61d31f408e6dc28a1a88372886a8adb570eb660231f41b9c7"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTSPEC.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTSPEC.def",
-			"sha256": "9ee6ca1ec2c8e5cce5d91c0629594865b3996fd3f6f166411600291bda7c7c39"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTSPEC.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTSPEC.def",
+			"sha256" : "9ee6ca1ec2c8e5cce5d91c0629594865b3996fd3f6f166411600291bda7c7c39"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTTVRN.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTTVRN.def",
-			"sha256": "708b0490cc9343f15019891cab4ee5420dd0798fdc85bac21393fb3be1f0da59"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTTVRN.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTTVRN.def",
+			"sha256" : "708b0490cc9343f15019891cab4ee5420dd0798fdc85bac21393fb3be1f0da59"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTdw_0.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTdw_0.def",
-			"sha256": "847294b3892b2226dc0c3495b909524b94f0410d80ad94d5612afcc3b638c950"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTdw_0.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTdw_0.def",
+			"sha256" : "847294b3892b2226dc0c3495b909524b94f0410d80ad94d5612afcc3b638c950"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTdw_1.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTdw_1.def",
-			"sha256": "49b6333598b431f905f0ddfae48c171a860c4fbccdbc2d7a721d7f9365ba76b2"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTdw_1.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTdw_1.def",
+			"sha256" : "49b6333598b431f905f0ddfae48c171a860c4fbccdbc2d7a721d7f9365ba76b2"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTdw_2.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTdw_2.def",
-			"sha256": "c657623d5bd5277471d14770095d3a05995e517145de233de65ff9e104bbb5fb"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTdw_2.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTdw_2.def",
+			"sha256" : "c657623d5bd5277471d14770095d3a05995e517145de233de65ff9e104bbb5fb"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTdw_3.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTdw_3.def",
-			"sha256": "43e5c9a99dd572cd91aade87202e9ca05702bc2002a97b274da952ded46607b4"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTdw_3.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTdw_3.def",
+			"sha256" : "43e5c9a99dd572cd91aade87202e9ca05702bc2002a97b274da952ded46607b4"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTdw_4.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTdw_4.def",
-			"sha256": "082a855c07420d8f232631d211c6f077ea2a9c508846497e26c3e0afffcdaf22"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTdw_4.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTdw_4.def",
+			"sha256" : "082a855c07420d8f232631d211c6f077ea2a9c508846497e26c3e0afffcdaf22"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTdw_5.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTdw_5.def",
-			"sha256": "21e56c48c3b2ca6ff5e7ab5298018bd36780877bde860caa572ccdce060bad4b"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTdw_5.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTdw_5.def",
+			"sha256" : "21e56c48c3b2ca6ff5e7ab5298018bd36780877bde860caa572ccdce060bad4b"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTdw_6.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTdw_6.def",
-			"sha256": "957be4100c79260008cb0a008dcf01ee653e83ad4920b1982585732477da9310"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTdw_6.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTdw_6.def",
+			"sha256" : "957be4100c79260008cb0a008dcf01ee653e83ad4920b1982585732477da9310"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTup_0.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTup_0.def",
-			"sha256": "8d983014800333c47012ce3c981ea0e1471e72c792931cbc930470546c57efc1"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTup_0.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTup_0.def",
+			"sha256" : "8d983014800333c47012ce3c981ea0e1471e72c792931cbc930470546c57efc1"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTup_1.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTup_1.def",
-			"sha256": "e78859aec84c84322af5293ce8a7f18d2f3703c2690b95bbaef8a01b687ffe48"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTup_1.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTup_1.def",
+			"sha256" : "e78859aec84c84322af5293ce8a7f18d2f3703c2690b95bbaef8a01b687ffe48"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTup_2.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTup_2.def",
-			"sha256": "389d93718604590ef7f633e99482f009821014d70b4e84ec5c7929281e5b5950"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTup_2.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTup_2.def",
+			"sha256" : "389d93718604590ef7f633e99482f009821014d70b4e84ec5c7929281e5b5950"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTup_3.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTup_3.def",
-			"sha256": "dd3bc1a87dd5ca855108d9edb21837cc090927386f6f1066f1a43c18114f22b4"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTup_3.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTup_3.def",
+			"sha256" : "dd3bc1a87dd5ca855108d9edb21837cc090927386f6f1066f1a43c18114f22b4"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTup_4.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTup_4.def",
-			"sha256": "8f23535607559588202fe795459564cb9cb098852284ddb03b9cfe9d90c47939"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTup_4.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTup_4.def",
+			"sha256" : "8f23535607559588202fe795459564cb9cb098852284ddb03b9cfe9d90c47939"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTup_5.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTup_5.def",
-			"sha256": "efc8e78b9c0b9f38243875819e0abd81142fb058944b3bf060423535cf52e7d9"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTup_5.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTup_5.def",
+			"sha256" : "efc8e78b9c0b9f38243875819e0abd81142fb058944b3bf060423535cf52e7d9"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-screen/buildings/TBCTup_6.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTup_6.def",
-			"sha256": "49ac336730f08f94fe57e4fd38e40531b17e08d2387398e99bc5988110041b82"
+			"source" : "Content/Sprites/cathedral/town-screen/buildings/TBCTup_6.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-screen/buildings/TBCTup_6.def",
+			"sha256" : "49ac336730f08f94fe57e4fd38e40531b17e08d2387398e99bc5988110041b82"
 		},
 		{
-			"source": "Content/Sprites/cathedral/town-hall.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-hall.def",
-			"sha256": "942b0b9ee7cd811af33a23b529fb760f7791f32f9bd328b132ccf103f0cb448d"
+			"source" : "Content/Sprites/cathedral/town-hall.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/town-hall.def",
+			"sha256" : "942b0b9ee7cd811af33a23b529fb760f7791f32f9bd328b132ccf103f0cb448d"
 		}
 	],
-	"layerChanges": [
+	"layerChanges" : [
 		[
 			"tavern",
 			1,
@@ -1438,7 +1438,7 @@
 			3
 		]
 	],
-	"baseConfigFilesUpdated": [
+	"baseConfigFilesUpdated" : [
 		"Content/config/cathedral/heroes/Helena.json",
 		"Content/config/cathedral/heroes/Stefan.json",
 		"Content/config/cathedral/heroes/Sveneld.json",
@@ -1483,141 +1483,141 @@
 		"Content/config/cathedral/town/structures.json",
 		"Content/config/cathedral/town/faction.json"
 	],
-	"baseImageReferencesUpdated": 217,
-	"jsonDiff": {
-		"Content/config/cathedral/dwellings.json": [
+	"baseImageReferencesUpdated" : 217,
+	"jsonDiff" : {
+		"Content/config/cathedral/dwellings.json" : [
 			"types"
 		],
-		"Content/config/cathedral/heroes/Helena.json": [
+		"Content/config/cathedral/heroes/Helena.json" : [
 			"specialty"
 		],
-		"Content/config/cathedral/heroes/Stefan.json": [
+		"Content/config/cathedral/heroes/Stefan.json" : [
 			"specialty"
 		],
-		"Content/config/cathedral/heroes/Nariko.json": [
+		"Content/config/cathedral/heroes/Nariko.json" : [
 			"texts"
 		],
-		"Content/config/cathedral/heroes/Vseglas.json": [
+		"Content/config/cathedral/heroes/Vseglas.json" : [
 			"specialty"
 		],
-		"Content/config/cathedral/heroes/Susan.json": [
+		"Content/config/cathedral/heroes/Susan.json" : [
 			"specialty"
 		],
-		"Content/config/cathedral/heroes/Noli.json": [
+		"Content/config/cathedral/heroes/Noli.json" : [
 			"specialty"
 		],
-		"Content/config/cathedral/heroes/Volh.json": [
+		"Content/config/cathedral/heroes/Volh.json" : [
 			"specialty"
 		],
-		"Content/config/cathedral/heroes/Brooke.json": [
+		"Content/config/cathedral/heroes/Brooke.json" : [
 			"specialty"
 		],
-		"Content/config/cathedral/heroes/Ranin.json": [
+		"Content/config/cathedral/heroes/Ranin.json" : [
 			"specialty"
 		],
-		"Content/config/cathedral/NewOldSpells/confessionSong.json": [
+		"Content/config/cathedral/NewOldSpells/confessionSong.json" : [
 			"levels"
 		],
-		"Content/config/cathedral/NewOldSpells/scratch.json": [
+		"Content/config/cathedral/NewOldSpells/scratch.json" : [
 			"levels",
 			"targetCondition"
 		],
-		"Content/config/cathedral/NewOldSpells/prayerImmune.json": [
+		"Content/config/cathedral/NewOldSpells/prayerImmune.json" : [
 			"counters"
 		],
-		"Content/config/cathedral/NewOldSpells/cantorShot.json": [
+		"Content/config/cathedral/NewOldSpells/cantorShot.json" : [
 			"levels",
 			"targetCondition"
 		],
-		"Content/config/cathedral/NewOldSpells/redeem.json": [
+		"Content/config/cathedral/NewOldSpells/redeem.json" : [
 			"levels",
 			"targetCondition"
 		],
-		"Content/config/cathedral/NewOldSpells/moat.json": [
+		"Content/config/cathedral/NewOldSpells/moat.json" : [
 			"cathedralMoat",
 			"cathedralMoatTrigger"
 		],
-		"Content/config/cathedral/NewOldSpells/temPrayer.json": [
+		"Content/config/cathedral/NewOldSpells/temPrayer.json" : [
 			"levels",
 			"targetCondition"
 		],
-		"Content/config/cathedral/NewOldSpells/punishment.json": [
+		"Content/config/cathedral/NewOldSpells/punishment.json" : [
 			"levels"
 		],
-		"Content/config/cathedral/NewOldSpells/DivineRevenge.json": [
+		"Content/config/cathedral/NewOldSpells/DivineRevenge.json" : [
 			"flags",
 			"levels",
 			"targetCondition"
 		],
-		"Content/config/cathedral/NewOldSpells/conviction.json": [
+		"Content/config/cathedral/NewOldSpells/conviction.json" : [
 			"levels"
 		],
-		"Content/config/cathedral/creatures/CATHL3U.json": [
+		"Content/config/cathedral/creatures/CATHL3U.json" : [
 			"abilities",
 			"stackExperience"
 		],
-		"Content/config/cathedral/creatures/CATHL7U.json": [
+		"Content/config/cathedral/creatures/CATHL7U.json" : [
 			"abilities",
 			"stackExperience"
 		],
-		"Content/config/cathedral/creatures/CATHL6L.json": [
+		"Content/config/cathedral/creatures/CATHL6L.json" : [
 			"abilities",
 			"stackExperience"
 		],
-		"Content/config/cathedral/creatures/CATHL5L.json": [
+		"Content/config/cathedral/creatures/CATHL5L.json" : [
 			"stackExperience"
 		],
-		"Content/config/cathedral/creatures/CATHL4U.json": [
+		"Content/config/cathedral/creatures/CATHL4U.json" : [
 			"abilities",
 			"stackExperience"
 		],
-		"Content/config/cathedral/creatures/CATHL3L.json": [
+		"Content/config/cathedral/creatures/CATHL3L.json" : [
 			"stackExperience"
 		],
-		"Content/config/cathedral/creatures/CATHL4L.json": [
+		"Content/config/cathedral/creatures/CATHL4L.json" : [
 			"abilities",
 			"stackExperience"
 		],
-		"Content/config/cathedral/creatures/CATHL5U.json": [
+		"Content/config/cathedral/creatures/CATHL5U.json" : [
 			"abilities",
 			"stackExperience"
 		],
-		"Content/config/cathedral/creatures/CATHL7L.json": [
+		"Content/config/cathedral/creatures/CATHL7L.json" : [
 			"abilities",
 			"stackExperience"
 		],
-		"Content/config/cathedral/creatures/CATHL1U.json": [
+		"Content/config/cathedral/creatures/CATHL1U.json" : [
 			"abilities",
 			"stackExperience"
 		],
-		"Content/config/cathedral/creatures/CATHL2U.json": [
+		"Content/config/cathedral/creatures/CATHL2U.json" : [
 			"abilities",
 			"stackExperience"
 		],
-		"Content/config/cathedral/creatures/CATHL2L.json": [
+		"Content/config/cathedral/creatures/CATHL2L.json" : [
 			"stackExperience"
 		],
-		"Content/config/cathedral/creatures/RedFanatic.json": [
+		"Content/config/cathedral/creatures/RedFanatic.json" : [
 			"abilities",
 			"cost"
 		],
-		"Content/config/cathedral/creatures/CATHL6U.json": [
+		"Content/config/cathedral/creatures/CATHL6U.json" : [
 			"abilities",
 			"stackExperience"
 		],
-		"Content/config/cathedral/creatures/CATHL1L.json": [
+		"Content/config/cathedral/creatures/CATHL1L.json" : [
 			"stackExperience"
 		],
-		"Content/config/cathedral/town/buildings.json": [
+		"Content/config/cathedral/town/buildings.json" : [
 			"town"
 		],
-		"Content/config/cathedral/town/structures.json": [
+		"Content/config/cathedral/town/structures.json" : [
 			"town"
 		],
-		"Content/config/cathedral/town/faction.json": [
+		"Content/config/cathedral/town/faction.json" : [
 			"nativeTerrain",
 			"town"
 		]
 	},
-	"runtimeTest": "NOT RUN"
+	"runtimeTest" : "NOT RUN"
 }

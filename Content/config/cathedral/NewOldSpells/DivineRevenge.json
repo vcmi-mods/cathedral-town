@@ -1,117 +1,117 @@
 {
-	"divineRevenge": {
-		"type": "combat",
-		"name": "Divine Execution",
-		"school": {
-			"air": false,
-			"earth": false,
-			"fire": true,
-			"water": false
+	"divineRevenge" : {
+		"type" : "combat",
+		"name" : "Divine Execution",
+		"school" : {
+			"air" : false,
+			"earth" : false,
+			"fire" : true,
+			"water" : false
 		},
-		"level": 5,
-		"power": 70,
-		"defaultGainChance": 0,
-		"gainChance": {
-			"cathedral": 60,
-			"tower": 0,
-			"necropolis": 0,
-			"conflux": 0
+		"level" : 5,
+		"power" : 70,
+		"defaultGainChance" : 0,
+		"gainChance" : {
+			"cathedral" : 60,
+			"tower" : 0,
+			"necropolis" : 0,
+			"conflux" : 0
 		},
-		"flags": {
-			"damage": true,
-			"negative": true
+		"flags" : {
+			"damage" : true,
+			"negative" : true
 		},
-		"targetCondition": {
-			"allOf": {},
-			"anyOf": {},
-			"noneOf": {}
+		"targetCondition" : {
+			"allOf" : {},
+			"anyOf" : {},
+			"noneOf" : {}
 		},
-		"graphics": {
-			"iconBook": "catheSpells/dFreezeBook.png",
-			"iconScroll": "catheSpells/dFreezeScroll.png",
-			"iconScenarioBonus": "catheSpells/dFreezeScenario.png",
-			"iconEffect": "catheSpells/dFreezeEffect.png",
-			"iconImmune": "catheSpells/dFreezeImmune.png"
+		"graphics" : {
+			"iconBook" : "catheSpells/dFreezeBook.png",
+			"iconScroll" : "catheSpells/dFreezeScroll.png",
+			"iconScenarioBonus" : "catheSpells/dFreezeScenario.png",
+			"iconEffect" : "catheSpells/dFreezeEffect.png",
+			"iconImmune" : "catheSpells/dFreezeImmune.png"
 		},
-		"animation": {
-			"affect": [
+		"animation" : {
+			"affect" : [
 				{
-					"defName": "catheSpells/eSpell.def",
-					"verticalPosition": "bottom"
+					"defName" : "catheSpells/eSpell.def",
+					"verticalPosition" : "bottom"
 				}
 			]
 		},
-		"sounds": {
-			"cast": "PRAYER"
+		"sounds" : {
+			"cast" : "PRAYER"
 		},
-		"targetType": "CREATURE",
-		"levels": {
-			"base": {
-				"range": "0",
-				"targetModifier": {
-					"smart": true
+		"targetType" : "CREATURE",
+		"levels" : {
+			"base" : {
+				"range" : "0",
+				"targetModifier" : {
+					"smart" : true
 				},
-				"cost": 30,
-				"power": 50,
-				"battleEffects": {
-					"directDamage": {
-						"type": "core:damage"
+				"cost" : 30,
+				"power" : 50,
+				"battleEffects" : {
+					"directDamage" : {
+						"type" : "core:damage"
 					},
-					"timed": {
-						"type": "core:timed",
-						"bonus": {
-							"defence": {
-								"val": -2,
-								"type": "PRIMARY_SKILL",
-								"subtype": "defence",
-								"duration": "STACK_GETS_TURN"
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"defence" : {
+								"val" : -2,
+								"type" : "PRIMARY_SKILL",
+								"subtype" : "defence",
+								"duration" : "STACK_GETS_TURN"
 							},
-							"attack": {
-								"type": "PRIMARY_SKILL",
-								"subtype": "attack",
-								"val": -2,
-								"duration": "STACK_GETS_TURN"
+							"attack" : {
+								"type" : "PRIMARY_SKILL",
+								"subtype" : "attack",
+								"val" : -2,
+								"duration" : "STACK_GETS_TURN"
 							}
 						}
 					}
 				},
-				"description": "{Divine Execution}\n\nDeals damage to an enemy stack and reduces its Attack and Defense by 2 until its next turn."
+				"description" : "{Divine Execution}\n\nDeals damage to an enemy stack and reduces its Attack and Defense by 2 until its next turn."
 			},
-			"none": {
-				"description": "{Divine Execution}\n\nDeals damage to an enemy stack and reduces its Attack and Defense by 2 until its next turn."
+			"none" : {
+				"description" : "{Divine Execution}\n\nDeals damage to an enemy stack and reduces its Attack and Defense by 2 until its next turn."
 			},
-			"basic": {
-				"description": "{Basic Divine Execution}\n\nDeals damage to an enemy stack and reduces its Attack and Defense by 2 until its next turn."
+			"basic" : {
+				"description" : "{Basic Divine Execution}\n\nDeals damage to an enemy stack and reduces its Attack and Defense by 2 until its next turn."
 			},
-			"advanced": {
-				"description": "{Advanced Divine Execution}\n\nDeals damage to an enemy stack and reduces its Attack and Defense by 3 until its next turn.",
-				"cost": 25,
-				"power": 200,
-				"battleEffects": {
-					"timed": {
-						"bonus": {
-							"defence": {
-								"val": -3
+			"advanced" : {
+				"description" : "{Advanced Divine Execution}\n\nDeals damage to an enemy stack and reduces its Attack and Defense by 3 until its next turn.",
+				"cost" : 25,
+				"power" : 200,
+				"battleEffects" : {
+					"timed" : {
+						"bonus" : {
+							"defence" : {
+								"val" : -3
 							},
-							"attack": {
-								"val": -3
+							"attack" : {
+								"val" : -3
 							}
 						}
 					}
 				}
 			},
-			"expert": {
-				"description": "{Expert Divine Execution}\n\nDeals damage to an enemy stack and reduces its Attack and Defense by 5 until its next turn.",
-				"cost": 25,
-				"power": 400,
-				"battleEffects": {
-					"timed": {
-						"bonus": {
-							"defence": {
-								"val": -5
+			"expert" : {
+				"description" : "{Expert Divine Execution}\n\nDeals damage to an enemy stack and reduces its Attack and Defense by 5 until its next turn.",
+				"cost" : 25,
+				"power" : 400,
+				"battleEffects" : {
+					"timed" : {
+						"bonus" : {
+							"defence" : {
+								"val" : -5
 							},
-							"attack": {
-								"val": -5
+							"attack" : {
+								"val" : -5
 							}
 						}
 					}

@@ -1,78 +1,78 @@
 {
-	"sourceCommit": "63611a1bec73afb3325114e922116b1f556acd4a",
-	"assets": [
+	"sourceCommit" : "63611a1bec73afb3325114e922116b1f556acd4a",
+	"assets" : [
 		{
-			"source": "Sprites/cathedral/adventure-map/town/town-castle.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/adventure-map/town/town-castle.def",
-			"sha256": "b789d72988690d30d5045788a44dfdc33ae4619e12391c70a0329700e471a83f"
+			"source" : "Sprites/cathedral/adventure-map/town/town-castle.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/adventure-map/town/town-castle.def",
+			"sha256" : "b789d72988690d30d5045788a44dfdc33ae4619e12391c70a0329700e471a83f"
 		},
 		{
-			"source": "Sprites/cathedral/adventure-map/town/town-citadel.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/adventure-map/town/town-citadel.def",
-			"sha256": "1dee93f2dc9c968c32a2720c78e3b52ee9f7eb45183e6541df6245b88a0837e1"
+			"source" : "Sprites/cathedral/adventure-map/town/town-citadel.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/adventure-map/town/town-citadel.def",
+			"sha256" : "1dee93f2dc9c968c32a2720c78e3b52ee9f7eb45183e6541df6245b88a0837e1"
 		},
 		{
-			"source": "Sprites/cathedral/adventure-map/town/town-fort.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/adventure-map/town/town-fort.def",
-			"sha256": "53317711a7b58c781696fc42f9a5b7f58c268ed10f74452b11370f6a9cad78c9"
+			"source" : "Sprites/cathedral/adventure-map/town/town-fort.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/adventure-map/town/town-fort.def",
+			"sha256" : "53317711a7b58c781696fc42f9a5b7f58c268ed10f74452b11370f6a9cad78c9"
 		},
 		{
-			"source": "Sprites/cathedral/adventure-map/town/town-village.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/adventure-map/town/town-village.def",
-			"sha256": "ee03054b0b540fbf6b3b0f9cb61d95e56e7ec71bea36f74062f3d35f0ab6e073"
+			"source" : "Sprites/cathedral/adventure-map/town/town-village.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/adventure-map/town/town-village.def",
+			"sha256" : "ee03054b0b540fbf6b3b0f9cb61d95e56e7ec71bea36f74062f3d35f0ab6e073"
 		},
 		{
-			"source": "Sprites/cathedral/adventure-map/town/town-capitol.def",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/adventure-map/town/town-capitol.def",
-			"sha256": "1c7915700ae782ff38b8bff6ac2f8584f454da76ceb8f6bd5ca4fc2519c0480f"
+			"source" : "Sprites/cathedral/adventure-map/town/town-capitol.def",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/adventure-map/town/town-capitol.def",
+			"sha256" : "1c7915700ae782ff38b8bff6ac2f8584f454da76ceb8f6bd5ca4fc2519c0480f"
 		},
 		{
-			"source": "Sprites/cathedral/icons/fort-builded-big.bmp",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/icons/fort-builded-big.png",
-			"sourceSHA256": "db4d3ec9d072424f92c55af440a7821f78e2914649c9c5ea8dec13df966da7ad",
-			"sha256": "aeadb2aca5e99b6967ca640c4d5a8077ac7f5b8b28c31ec95a901a11948572ad"
+			"source" : "Sprites/cathedral/icons/fort-builded-big.bmp",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/icons/fort-builded-big.png",
+			"sourceSHA256" : "db4d3ec9d072424f92c55af440a7821f78e2914649c9c5ea8dec13df966da7ad",
+			"sha256" : "aeadb2aca5e99b6967ca640c4d5a8077ac7f5b8b28c31ec95a901a11948572ad"
 		},
 		{
-			"source": "Sprites/cathedral/icons/fort-builded-small.bmp",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/icons/fort-builded-small.png",
-			"sourceSHA256": "284702731a02b4efba8c1577f0d6d2e4f8ec111c620704276a9ca8f2c049ec66",
-			"sha256": "25ebf71548e49993039faadbc301c61444a1dea28e3ff658204afde08b8066b4"
+			"source" : "Sprites/cathedral/icons/fort-builded-small.bmp",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/icons/fort-builded-small.png",
+			"sourceSHA256" : "284702731a02b4efba8c1577f0d6d2e4f8ec111c620704276a9ca8f2c049ec66",
+			"sha256" : "25ebf71548e49993039faadbc301c61444a1dea28e3ff658204afde08b8066b4"
 		},
 		{
-			"source": "Sprites/cathedral/icons/fort-big.bmp",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/icons/fort-big.png",
-			"sourceSHA256": "ddbb93553b71d6c3d3e2af13c09b84631319ff1915f4ee2a8dac9aae6b803e5d",
-			"sha256": "360a9ff02f38ff7441cccc447d2591cb3b4d1e4ad4b4f08482adf1e8fd1f6b19"
+			"source" : "Sprites/cathedral/icons/fort-big.bmp",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/icons/fort-big.png",
+			"sourceSHA256" : "ddbb93553b71d6c3d3e2af13c09b84631319ff1915f4ee2a8dac9aae6b803e5d",
+			"sha256" : "360a9ff02f38ff7441cccc447d2591cb3b4d1e4ad4b4f08482adf1e8fd1f6b19"
 		},
 		{
-			"source": "Sprites/cathedral/icons/fort-small.bmp",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/icons/fort-small.png",
-			"sourceSHA256": "b4358339625610caa97e2df23a762f435d5e4a2fcce815971d5720e1bda92854",
-			"sha256": "b0419744bf8540cd1a6022ae958e1439713f58f1691a7aedf724006b367e0068"
+			"source" : "Sprites/cathedral/icons/fort-small.bmp",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/icons/fort-small.png",
+			"sourceSHA256" : "b4358339625610caa97e2df23a762f435d5e4a2fcce815971d5720e1bda92854",
+			"sha256" : "b0419744bf8540cd1a6022ae958e1439713f58f1691a7aedf724006b367e0068"
 		},
 		{
-			"source": "Sprites/cathedral/icons/hall-builded-big.bmp",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/icons/hall-builded-big.png",
-			"sourceSHA256": "cf3add4724d81e89c08215b6583e2d768475211e1827f7fef1f447f665b4c2a8",
-			"sha256": "faaf9034e65374b163e8bcea92d19bef16da085d698a510cf1dcf5a4c611e8c6"
+			"source" : "Sprites/cathedral/icons/hall-builded-big.bmp",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/icons/hall-builded-big.png",
+			"sourceSHA256" : "cf3add4724d81e89c08215b6583e2d768475211e1827f7fef1f447f665b4c2a8",
+			"sha256" : "faaf9034e65374b163e8bcea92d19bef16da085d698a510cf1dcf5a4c611e8c6"
 		},
 		{
-			"source": "Sprites/cathedral/icons/hall-builded-small.bmp",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/icons/hall-builded-small.png",
-			"sourceSHA256": "230e0f6da9345a5b18e56c79c729ccce2726d6a68510ef935143bff5802afb7e",
-			"sha256": "477051b196ccc44ba3139a3dfd363610400983d7def71617b4ce0c9493e10932"
+			"source" : "Sprites/cathedral/icons/hall-builded-small.bmp",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/icons/hall-builded-small.png",
+			"sourceSHA256" : "230e0f6da9345a5b18e56c79c729ccce2726d6a68510ef935143bff5802afb7e",
+			"sha256" : "477051b196ccc44ba3139a3dfd363610400983d7def71617b4ce0c9493e10932"
 		},
 		{
-			"source": "Sprites/cathedral/icons/hall-big.bmp",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/icons/hall-big.png",
-			"sourceSHA256": "b49378d4bcd04b193fe097bbfffb13c07084e53dc4b215e038b309150b48aeec",
-			"sha256": "1b7e7a1a1636c61f65e9630c46b6698feda0dd0bcb43246f9234c49d7c33491f"
+			"source" : "Sprites/cathedral/icons/hall-big.bmp",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/icons/hall-big.png",
+			"sourceSHA256" : "b49378d4bcd04b193fe097bbfffb13c07084e53dc4b215e038b309150b48aeec",
+			"sha256" : "1b7e7a1a1636c61f65e9630c46b6698feda0dd0bcb43246f9234c49d7c33491f"
 		},
 		{
-			"source": "Sprites/cathedral/icons/hall-small.bmp",
-			"output": "Mods/classicTownscreen/Content/Sprites/cathedralClassic/icons/hall-small.png",
-			"sourceSHA256": "d7d1515bc5a88bac92a98c142a0d8c1a8f23ba6affa975f405232326301a65e8",
-			"sha256": "e4582268798cd1737daaccbba68e345a2bb7c01ed41f6a5feae2c5e2a1d53dcf"
+			"source" : "Sprites/cathedral/icons/hall-small.bmp",
+			"output" : "Mods/classicTownscreen/Content/Sprites/cathedralClassic/icons/hall-small.png",
+			"sourceSHA256" : "d7d1515bc5a88bac92a98c142a0d8c1a8f23ba6affa975f405232326301a65e8",
+			"sha256" : "e4582268798cd1737daaccbba68e345a2bb7c01ed41f6a5feae2c5e2a1d53dcf"
 		}
 	]
 }
