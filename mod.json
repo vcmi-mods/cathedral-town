@@ -222,5 +222,10 @@
 	],
 	"objects" : [
 		"config/cathedral/dwellings.json"
-	]
+	],
+	"belarusian" : {
+		"translations" : [
+			"translation/belarusian.json"
+		]
+	}
 }
